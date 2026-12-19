@@ -63091,6 +63091,2101 @@ var LINGUA_DAILY = {
     "meaning": "When you're on your way out, leave on good terms: people remember how you left.",
     "culture": "Lebanese and Syrians say it to someone leaving a job, a flat or a group: be generous on your last day. It's a gentle reminder that in small, close-knit communities, your reputation stays behind long after you've gone."
    }
+  },
+  "zh": {
+   "news": [
+    {
+     "topic": "Nóngyè · Běijīng",
+     "source": "https://www.news.cn/politics/leaders/20261218/fa078f12e86647a9a5cb3d041a25d10e/c.html",
+     "levels": {
+      "A": {
+       "text": "Běijīng kāihuì, yào ràng nóngmín duō zhuàn qián.",
+       "script": "北京开会，要让农民多赚钱。",
+       "en": "A meeting in Beijing wants farmers to earn more money.",
+       "gloss": {
+        "kāihuì": "hold a meeting",
+        "yào": "want to",
+        "ràng": "let, make",
+        "nóngmín": "farmers",
+        "duō": "more",
+        "zhuàn": "earn",
+        "qián": "money"
+       }
+      },
+      "B": {
+       "text": "Zhōngyāng nóngcūn gōngzuò huìyì zài Běijīng zhàokāi, yāoqiú míngnián bǎozhàng liángshi gōngyìng, bāngzhù nóngmín zēngjiā shōurù.",
+       "script": "中央农村工作会议在北京召开，要求明年保障粮食供应，帮助农民增加收入。",
+       "en": "The Central Rural Work Conference was held in Beijing and called for a secure grain supply next year and for helping farmers raise their incomes.",
+       "gloss": {
+        "zhōngyāng": "central",
+        "nóngcūn": "rural, countryside",
+        "gōngzuò": "work",
+        "huìyì": "conference, meeting",
+        "zài": "in, at",
+        "zhàokāi": "be held, convene",
+        "yāoqiú": "call for, demand",
+        "míngnián": "next year",
+        "bǎozhàng": "guarantee, secure",
+        "liángshi": "grain, food crops",
+        "gōngyìng": "supply",
+        "bāngzhù": "help",
+        "nóngmín": "farmers",
+        "zēngjiā": "increase",
+        "shōurù": "income"
+       }
+      },
+      "C": {
+       "text": "Wéiqī liǎng tiān de Zhōngyāng nóngcūn gōngzuò huìyì 18 rì zài Jīng bìmù, qiángdiào zhuólì bǎozhàng liángshi děng zhòngyào nóngchǎnpǐn wěndìng gōngjǐ, bìng wājué quán chǎnyèliàn zēngshōu qiánlì.",
+       "script": "为期两天的中央农村工作会议18日在京闭幕，强调着力保障粮食等重要农产品稳定供给，并挖掘全产业链增收潜力。",
+       "en": "The two-day Central Rural Work Conference closed in Beijing on the 18th, stressing efforts to secure a stable supply of grain and other key farm products and to tap the whole industry chain's potential for raising incomes.",
+       "gloss": {
+        "wéiqī": "lasting (a period)",
+        "liǎng": "two",
+        "tiān": "day",
+        "de": "(links describer to noun)",
+        "zhōngyāng": "central",
+        "nóngcūn": "rural",
+        "gōngzuò": "work",
+        "huìyì": "conference",
+        "rì": "day (of the month)",
+        "zài": "in",
+        "jīng": "Beijing (short form)",
+        "bìmù": "close, conclude",
+        "qiángdiào": "stress, emphasise",
+        "zhuólì": "make efforts to",
+        "bǎozhàng": "secure",
+        "liángshi": "grain",
+        "děng": "and other",
+        "zhòngyào": "important",
+        "nóngchǎnpǐn": "farm products",
+        "wěndìng": "stable",
+        "gōngjǐ": "supply",
+        "bìng": "and also",
+        "wājué": "dig out, tap",
+        "quán": "whole",
+        "chǎnyèliàn": "industry chain",
+        "zēngshōu": "raise income",
+        "qiánlì": "potential"
+       }
+      }
+     }
+    }
+   ],
+   "phrases": {
+    "A": [
+     {
+      "topic": "Buying fruit",
+      "situation": "At a fruit stall at the market",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Lǎobǎn, júzi zěnme mài?",
+        "script": "老板，橘子怎么卖？",
+        "en": "Excuse me (boss), how much are the tangerines?",
+        "gloss": {
+         "lǎobǎn": "boss (friendly way to address a stallholder)",
+         "júzi": "tangerines",
+         "zěnme": "how",
+         "mài": "sell"
+        }
+       },
+       {
+        "who": "Seller",
+        "text": "Wǔ kuài yì jīn.",
+        "script": "五块一斤。",
+        "en": "Five yuan a jin (half a kilo).",
+        "gloss": {
+         "wǔ": "five",
+         "kuài": "yuan (spoken)",
+         "yì": "one",
+         "jīn": "jin, 500 grams"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Tián bu tián?",
+        "script": "甜不甜？",
+        "en": "Are they sweet?",
+        "gloss": {
+         "tián": "sweet",
+         "bu": "not (sweet-not-sweet = are they sweet?)"
+        }
+       },
+       {
+        "who": "Seller",
+        "text": "Kěndìng tián! Nǐ cháng yí ge.",
+        "script": "肯定甜！你尝一个。",
+        "en": "Definitely! Try one.",
+        "gloss": {
+         "kěndìng": "definitely",
+         "tián": "sweet",
+         "nǐ": "you",
+         "cháng": "taste, try",
+         "yí": "one",
+         "ge": "(measure word)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Hǎo, gěi wǒ liǎng jīn.",
+        "script": "好，给我两斤。",
+        "en": "OK, give me two jin.",
+        "gloss": {
+         "hǎo": "OK, good",
+         "gěi": "give",
+         "wǒ": "me",
+         "liǎng": "two",
+         "jīn": "jin, 500 grams"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Asking the way to the subway",
+      "situation": "On the street, asking a passer-by",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Qǐngwèn, dìtiězhàn zài nǎr?",
+        "script": "请问，地铁站在哪儿？",
+        "en": "Excuse me, where is the subway station?",
+        "gloss": {
+         "qǐngwèn": "excuse me, may I ask",
+         "dìtiězhàn": "subway station",
+         "zài": "be at",
+         "nǎr": "where"
+        }
+       },
+       {
+        "who": "Passer-by",
+        "text": "Yìzhí zǒu, ránhòu wǎng zuǒ guǎi.",
+        "script": "一直走，然后往左拐。",
+        "en": "Go straight, then turn left.",
+        "gloss": {
+         "yìzhí": "straight on",
+         "zǒu": "walk, go",
+         "ránhòu": "then",
+         "wǎng": "towards",
+         "zuǒ": "left",
+         "guǎi": "turn"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Yuǎn ma?",
+        "script": "远吗？",
+        "en": "Is it far?",
+        "gloss": {
+         "yuǎn": "far",
+         "ma": "(question particle)"
+        }
+       },
+       {
+        "who": "Passer-by",
+        "text": "Bù yuǎn, zǒulù wǔ fēnzhōng.",
+        "script": "不远，走路五分钟。",
+        "en": "Not far, five minutes on foot.",
+        "gloss": {
+         "bù": "not",
+         "yuǎn": "far",
+         "zǒulù": "walk, on foot",
+         "wǔ": "five",
+         "fēnzhōng": "minutes"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Xièxie!",
+        "script": "谢谢！",
+        "en": "Thanks!",
+        "gloss": {
+         "xièxie": "thank you"
+        }
+       }
+      ]
+     }
+    ],
+    "B": [
+     {
+      "topic": "Giving opinions: working from home",
+      "situation": "Chatting with a colleague by the coffee machine",
+      "lines": [
+       {
+        "who": "Colleague",
+        "text": "Hāi, nǐ juéde zài jiā bàngōng zěnmeyàng?",
+        "script": "嗨，你觉得在家办公怎么样？",
+        "en": "Hey, what do you think of working from home?",
+        "gloss": {
+         "hāi": "hey",
+         "nǐ": "you",
+         "juéde": "think, feel",
+         "zài": "at",
+         "jiā": "home",
+         "bàngōng": "do office work",
+         "zěnmeyàng": "how is it"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Shuō shí huà, tǐng shuǎng de, bú yòng jǐ dìtiě.",
+        "script": "说实话，挺爽的，不用挤地铁。",
+        "en": "Honestly, it's pretty great: no squeezing onto the subway.",
+        "gloss": {
+         "shuō": "speak",
+         "shí": "true",
+         "huà": "words (shuō shí huà = honestly)",
+         "tǐng": "quite, pretty",
+         "shuǎng": "great, feels good (slang)",
+         "de": "(particle)",
+         "bú": "not",
+         "yòng": "need",
+         "jǐ": "squeeze",
+         "dìtiě": "subway"
+        }
+       },
+       {
+        "who": "Colleague",
+        "text": "Yě shì. Búguò wǒ zài jiā lǎo xiǎng shuìjiào, hāhā.",
+        "script": "也是。不过我在家老想睡觉，哈哈。",
+        "en": "True. But at home I always want to sleep, haha.",
+        "gloss": {
+         "yě": "also",
+         "shì": "be (yě shì = that's true)",
+         "búguò": "but",
+         "wǒ": "I",
+         "zài": "at",
+         "jiā": "home",
+         "lǎo": "always (spoken)",
+         "xiǎng": "want to",
+         "shuìjiào": "sleep",
+         "hāhā": "haha"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Nà nǐ děi zìlǜ yìdiǎnr a.",
+        "script": "那你得自律一点儿啊。",
+        "en": "Then you've got to be a bit more self-disciplined.",
+        "gloss": {
+         "nà": "then",
+         "nǐ": "you",
+         "děi": "have to",
+         "zìlǜ": "self-disciplined",
+         "yìdiǎnr": "a bit",
+         "a": "(softening particle)"
+        }
+       },
+       {
+        "who": "Colleague",
+        "text": "Ài, shuō qǐlái róngyì, zuò qǐlái nán.",
+        "script": "唉，说起来容易，做起来难。",
+        "en": "Sigh, easier said than done.",
+        "gloss": {
+         "ài": "sigh",
+         "shuō": "say",
+         "qǐlái": "when it comes to (after a verb)",
+         "róngyì": "easy",
+         "zuò": "do",
+         "nán": "hard"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Workplace small talk: the New Year's Day holiday",
+      "situation": "At lunch with a colleague in late December",
+      "lines": [
+       {
+        "who": "Colleague",
+        "text": "Yuándàn fàng jǐ tiān jià, nǐ zhīdào ma?",
+        "script": "元旦放几天假，你知道吗？",
+        "en": "Do you know how many days off we get for New Year's Day?",
+        "gloss": {
+         "yuándàn": "New Year's Day",
+         "fàng": "give (time off)",
+         "jǐ": "how many",
+         "tiān": "days",
+         "jià": "holiday, leave",
+         "nǐ": "you",
+         "zhīdào": "know",
+         "ma": "(question particle)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Bù qīngchu, děng gōngsī tōngzhī ba.",
+        "script": "不清楚，等公司通知吧。",
+        "en": "Not sure, let's wait for the company notice.",
+        "gloss": {
+         "bù": "not",
+         "qīngchu": "clear, sure",
+         "děng": "wait for",
+         "gōngsī": "company",
+         "tōngzhī": "notice",
+         "ba": "(suggestion particle)"
+        }
+       },
+       {
+        "who": "Colleague",
+        "text": "Nǐ yǒu shénme dǎsuan? Chūqù wánr ma?",
+        "script": "你有什么打算？出去玩儿吗？",
+        "en": "Got any plans? Going away somewhere?",
+        "gloss": {
+         "nǐ": "you",
+         "yǒu": "have",
+         "shénme": "what",
+         "dǎsuan": "plan",
+         "chūqù": "go out",
+         "wánr": "have fun",
+         "ma": "(question particle)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Bù le, rén tài duō le. Wǒ jiù zài jiā tǎngpíng.",
+        "script": "不了，人太多了。我就在家躺平。",
+        "en": "Nah, too many people. I'll just lie flat at home.",
+        "gloss": {
+         "bù": "no",
+         "le": "(change / emphasis particle)",
+         "rén": "people",
+         "tài": "too",
+         "duō": "many",
+         "wǒ": "I",
+         "jiù": "just",
+         "zài": "at",
+         "jiā": "home",
+         "tǎngpíng": "lie flat, take it easy (slang)"
+        }
+       },
+       {
+        "who": "Colleague",
+        "text": "Hǎo zhǔyi! Wǒ yě xiǎng tǎng liǎng tiān.",
+        "script": "好主意！我也想躺两天。",
+        "en": "Good idea! I want to lie around for a couple of days too.",
+        "gloss": {
+         "hǎo": "good",
+         "zhǔyi": "idea",
+         "wǒ": "I",
+         "yě": "also",
+         "xiǎng": "want to",
+         "tǎng": "lie down",
+         "liǎng": "two",
+         "tiān": "days"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Nà jiù zhème dìng le, shéi yě bié jiābān!",
+        "script": "那就这么定了，谁也别加班！",
+        "en": "Then it's settled: nobody works overtime!",
+        "gloss": {
+         "nà": "then",
+         "jiù": "just, then",
+         "zhème": "like this",
+         "dìng": "settle, fix",
+         "le": "(done)",
+         "shéi": "anyone",
+         "yě": "(with shéi: nobody)",
+         "bié": "don't",
+         "jiābān": "work overtime"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "quote": {
+    "text": "Sānshí ér lì, sìshí ér bú huò.",
+    "script": "三十而立，四十而不惑。",
+    "en": "At thirty I stood on my own feet; at forty I had no more doubts.",
+    "gloss": {
+     "sānshí": "thirty",
+     "ér": "and then",
+     "lì": "stand (firm)",
+     "sìshí": "forty",
+     "bú": "not",
+     "huò": "be confused, doubt"
+    },
+    "who": "Kǒngzǐ (Confucius)",
+    "when": "5th century BC (Analects 2.4)",
+    "about": "Confucius's short life story of his own learning, from the Analects; 'sānshí ér lì' is still how Chinese people talk about turning thirty."
+   },
+   "lit": {
+    "text": "Zhǐ shàng dé lái zhōng jué qiǎn, jué zhī cǐ shì yào gōng xíng.",
+    "script": "纸上得来终觉浅，绝知此事要躬行。",
+    "en": "What you get from paper always feels shallow in the end; to truly know a thing, you must do it yourself.",
+    "gloss": {
+     "zhǐ": "paper",
+     "shàng": "on",
+     "dé": "get",
+     "lái": "come",
+     "zhōng": "in the end",
+     "jué": "feel (觉); truly, utterly (绝)",
+     "qiǎn": "shallow",
+     "zhī": "know",
+     "cǐ": "this",
+     "shì": "matter, thing",
+     "yào": "must",
+     "gōng": "in person, oneself",
+     "xíng": "do, practise"
+    },
+    "author": "Lù Yóu",
+    "work": "Dōng yè dú shū shì Zǐyù (Reading on a Winter Night, for My Son Ziyu)",
+    "when": "1199",
+    "about": "Written by the Southern Song poet late in 1199 as advice to his youngest son, these two lines are China's favourite saying about learning by doing, quoted in classrooms and speeches alike."
+   },
+   "vocab": {
+    "A": [
+     {
+      "word": "júzi",
+      "wordScript": "橘子",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "tangerine, mandarin orange",
+      "note": "At markets fruit is priced by the jīn (500 g), so ask «júzi zěnme mài?».",
+      "example": "Zhè júzi hěn tián, wǔ kuài yì jīn.",
+      "exScript": "这橘子很甜，五块一斤。",
+      "exampleEn": "These tangerines are very sweet, five yuan a jin.",
+      "exGloss": {
+       "zhè": "this",
+       "júzi": "tangerines",
+       "hěn": "very",
+       "tián": "sweet",
+       "wǔ": "five",
+       "kuài": "yuan (spoken)",
+       "yì": "one",
+       "jīn": "jin, 500 grams"
+      }
+     },
+     {
+      "word": "guǎi",
+      "wordScript": "拐",
+      "pos": "verb",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "to turn (left or right)",
+      "note": "Wǎng zuǒ guǎi, wǎng yòu guǎi: turn left, turn right. Zhuǎn also works, especially in the south.",
+      "example": "Dào hónglǜdēng wǎng yòu guǎi, dìtiězhàn jiù zài nàr.",
+      "exScript": "到红绿灯往右拐，地铁站就在那儿。",
+      "exampleEn": "Turn right at the traffic lights and the subway station is right there.",
+      "exGloss": {
+       "dào": "reach, at",
+       "hónglǜdēng": "traffic lights",
+       "wǎng": "towards",
+       "yòu": "right",
+       "guǎi": "turn",
+       "dìtiězhàn": "subway station",
+       "jiù": "just, right",
+       "zài": "be at",
+       "nàr": "there"
+      }
+     }
+    ],
+    "B": [
+     {
+      "word": "shōurù",
+      "wordScript": "收入",
+      "pos": "noun",
+      "region": "general",
+      "ties": "news",
+      "meaning": "income",
+      "note": "Shōurù gāo / dī: high or low income. In chat people also just say zhuàn de duō, 'earn a lot'.",
+      "example": "Zhèngfǔ xīwàng nóngmín de shōurù míngnián zài zēngjiā yìxiē.",
+      "exScript": "政府希望农民的收入明年再增加一些。",
+      "exampleEn": "The government hopes farmers' incomes will rise a bit more next year.",
+      "exGloss": {
+       "zhèngfǔ": "government",
+       "xīwàng": "hope",
+       "nóngmín": "farmers",
+       "de": "'s",
+       "shōurù": "income",
+       "míngnián": "next year",
+       "zài": "further, again",
+       "zēngjiā": "increase",
+       "yìxiē": "a bit"
+      }
+     },
+     {
+      "word": "tǎngpíng",
+      "wordScript": "躺平",
+      "pos": "slang",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "to 'lie flat': take it easy, opt out of the rat race",
+      "note": "Internet slang since 2021. Said jokingly about a lazy day off, or seriously about refusing endless overwork.",
+      "example": "Fàngjià le, wǒ zhǔnbèi zài jiā tǎngpíng sān tiān.",
+      "exScript": "放假了，我准备在家躺平三天。",
+      "exampleEn": "The holiday's here; I'm planning to lie flat at home for three days.",
+      "exGloss": {
+       "fàngjià": "be on holiday",
+       "le": "(change particle)",
+       "wǒ": "I",
+       "zhǔnbèi": "plan to",
+       "zài": "at",
+       "jiā": "home",
+       "tǎngpíng": "lie flat",
+       "sān": "three",
+       "tiān": "days"
+      }
+     }
+    ],
+    "C": [
+     {
+      "word": "sānshí ér lì",
+      "wordScript": "三十而立",
+      "pos": "idiom",
+      "region": "general",
+      "ties": "quote",
+      "meaning": "at thirty, one stands on one's own feet",
+      "note": "Heard at every 30th birthday, often as a joke: «sānshí ér lì, kě wǒ hái méi lì qǐlái» ('…but I'm not standing yet').",
+      "example": "Tā jīnnián sānshí suì, chángcháng shuō «sānshí ér lì», yào hǎohāor gōngzuò.",
+      "exScript": "他今年三十岁，常常说“三十而立”，要好好儿工作。",
+      "exampleEn": "He turns thirty this year and keeps saying 'at thirty you stand on your own feet', so he wants to work hard.",
+      "exGloss": {
+       "tā": "he",
+       "jīnnián": "this year",
+       "sānshí": "thirty",
+       "suì": "years old",
+       "chángcháng": "often",
+       "shuō": "say",
+       "ér": "and then",
+       "lì": "stand",
+       "yào": "want to",
+       "hǎohāor": "properly, hard",
+       "gōngzuò": "work"
+      }
+     },
+     {
+      "word": "qiǎn",
+      "wordScript": "浅",
+      "pos": "adjective",
+      "region": "general",
+      "ties": "lit",
+      "meaning": "shallow; superficial; light (of colour)",
+      "note": "An everyday word: shuǐ hěn qiǎn 'the water is shallow', qiǎn lánsè 'light blue'. The opposite is shēn.",
+      "example": "Zhǐ kàn shū bú zuò shíyàn, xué dào de dōngxi zǒngshì hěn qiǎn.",
+      "exScript": "只看书不做实验，学到的东西总是很浅。",
+      "exampleEn": "If you only read and never do experiments, what you learn always stays shallow.",
+      "exGloss": {
+       "zhǐ": "only",
+       "kàn": "read, look at",
+       "shū": "books",
+       "bú": "not",
+       "zuò": "do",
+       "shíyàn": "experiments",
+       "xué": "learn",
+       "dào": "(result: reach)",
+       "de": "(that which)",
+       "dōngxi": "things",
+       "zǒngshì": "always",
+       "hěn": "very",
+       "qiǎn": "shallow"
+      }
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "level": "A1",
+     "ref": "phrase1",
+     "q": "At the fruit stall, what does «Tián bu tián?» ask?",
+     "options": [
+      "Are they cheap?",
+      "Are they fresh?",
+      "Are they sweet?",
+      "How many are there?"
+     ],
+     "answer": 2,
+     "why": "Tián means 'sweet'. Saying an adjective, then bu, then the adjective again (tián bu tián) makes a yes/no question: are they sweet?",
+     "lesson": "The price was just mentioned, so 'cheap' is tempting, but cheap is piányi. The doubled pattern always asks about whatever word is doubled."
+    },
+    {
+     "level": "A2",
+     "ref": "news",
+     "q": "In the headline, who should earn more money?",
+     "options": [
+      "People in Beijing",
+      "Farmers",
+      "Teachers",
+      "Shop owners"
+     ],
+     "answer": 1,
+     "why": "Nóngmín means 'farmers': nóng is farming, mín is people. The meeting wants them to zhuàn qián, earn money.",
+     "lesson": "Běijīng comes first in the sentence, so it is easy to think Beijing's people benefit. It only says where the meeting (kāihuì) takes place."
+    },
+    {
+     "level": "B1",
+     "ref": "phrase1",
+     "q": "Tóngshì shuō «shuō qǐlái róngyì, zuò qǐlái nán», tā shì shénme yìsi?",
+     "options": [
+      "Tā bù xǐhuan shuōhuà",
+      "Zǎoshang qǐchuáng hěn nán",
+      "Tā juéde shuìjiào hěn róngyì",
+      "Zài jiā zìlǜ hěn nán zuò dào"
+     ],
+     "answer": 3,
+     "why": "You told her to be self-disciplined; she answers that it's easy to say and hard to do: being disciplined at home is hard to manage.",
+     "lesson": "Qǐlái looks like qǐchuáng, 'get up', so some think of early mornings. After a verb, qǐlái means 'when it comes to': shuō qǐlái, 'when it comes to saying it'."
+    },
+    {
+     "level": "B2",
+     "ref": "news",
+     "q": "Tóutiáo shuō, huìyì yāoqiú míngnián bǎozhàng shénme?",
+     "options": [
+      "Fángjià wěndìng",
+      "Liángshi gōngyìng",
+      "Qìchē chūkǒu",
+      "Dàxué zhāoshēng"
+     ],
+     "answer": 1,
+     "why": "The headline says «bǎozhàng liángshi gōngyìng»: secure the grain supply, along with helping farmers raise incomes.",
+     "lesson": "Bǎozhàng, 'guarantee', turns up with many things in the news, and 'stable housing prices' is a familiar phrase. A rural work conference is about grain and farmers, which is what the headline names."
+    },
+    {
+     "level": "C1",
+     "ref": "lit",
+     "q": "«Jué zhī cǐ shì yào gōng xíng» lǐ, «gōng xíng» shì shénme yìsi?",
+     "options": [
+      "Gōngkāi shuō chūlái",
+      "Hěn máng de gōngzuò",
+      "Qīnzì qù zuò",
+      "Zǒulù qù"
+     ],
+     "answer": 2,
+     "why": "躬 gōng means 'oneself, in person' and 行 xíng 'do': to truly know something you must do it yourself.",
+     "lesson": "Gōng sounds like the gōng in gōngzuò, 'work', or gōngkāi, 'public', and xíng like 'walk', so readers guess 'work' or 'go on foot'. Here 躬 is the self, as in qīnzì."
+    },
+    {
+     "level": "C2",
+     "ref": "quote",
+     "q": "Kǒngzǐ shuō «sìshí ér bú huò», shì shénme yìsi?",
+     "options": [
+      "Dào sìshí suì bú zài mílu",
+      "Sìshí suì bù xiǎng gōngzuò le",
+      "Sìshí suì cái kāishǐ xuéxí",
+      "Sìshí suì shēntǐ bù hǎo le"
+     ],
+     "answer": 0,
+     "why": "惑 huò is 'confusion, doubt'; bú huò is having clear judgement. By forty Confucius was no longer led astray.",
+     "lesson": "A 'not' next to an age makes some readers expect a loss: stopping work, failing health. Bú here cancels confusion, so the line describes a gain."
+    }
+   ],
+   "tip": {
+    "title": "De: the glue before a noun",
+    "text": "To put a description in front of a noun, Mandarin links the two with de (的): wǒ de shū 'my book', hěn guì de yīfu 'very expensive clothes'. Whole clauses go in front the same way: wǒ zuótiān mǎi de shū, 'the book I bought yesterday'. English puts that clause after the noun; Mandarin always puts it before."
+   },
+   "fun": {
+    "kind": "idiom",
+    "region": "general",
+    "text": "Rù xiāng suí sú.",
+    "script": "入乡随俗。",
+    "gloss": {
+     "rù": "enter",
+     "xiāng": "village, countryside",
+     "suí": "follow",
+     "sú": "customs"
+    },
+    "literal": "Enter a village, follow its customs.",
+    "meaning": "When in Rome, do as the Romans do.",
+    "culture": "Chinese hosts say it warmly to visitors trying local food or habits for the first time, and people say it of themselves when they move to a new city and take up its breakfast, dialect words or way of queuing."
+   }
+  },
+  "ru": {
+   "news": [
+    {
+     "topic": "Kultura · Rossiya",
+     "source": "https://tass.ru/obschestvo/28427017",
+     "levels": {
+      "A": {
+       "text": "Gosduma prinimayet zakon: starye zdaniya mozhno stroit snova.",
+       "script": "Госдума принимает закон: старые здания можно строить снова.",
+       "en": "The State Duma passes a law: old buildings can be built again.",
+       "gloss": {
+        "gosduma": "the State Duma (parliament)",
+        "prinimayet": "passes, adopts",
+        "zakon": "law",
+        "starye": "old",
+        "zdaniya": "buildings",
+        "mozhno": "it is allowed, you can",
+        "stroit": "build",
+        "snova": "again"
+       }
+      },
+      "B": {
+       "text": "Gosduma prinyala zakon, kotoryy razreshayet vosstanavlivat utrachennye zdaniya istoricheskikh ansambley.",
+       "script": "Госдума приняла закон, который разрешает восстанавливать утраченные здания исторических ансамблей.",
+       "en": "The State Duma passed a law that allows lost buildings of historic ensembles to be restored.",
+       "gloss": {
+        "gosduma": "the State Duma",
+        "prinyala": "passed",
+        "zakon": "law",
+        "kotoryy": "which",
+        "razreshayet": "allows",
+        "vosstanavlivat": "restore, rebuild",
+        "utrachennye": "lost",
+        "zdaniya": "buildings",
+        "istoricheskikh": "historic",
+        "ansambley": "ensembles (groups of buildings)"
+       }
+      },
+      "C": {
+       "text": "Gosduma prinyala v tretyem chtenii zakon o vossozdanii utrachennykh elementov pamyatnikov i ansambley, kotoryy vstupit v silu 1 sentyabrya 2027 goda.",
+       "script": "Госдума приняла в третьем чтении закон о воссоздании утраченных элементов памятников и ансамблей, который вступит в силу 1 сентября 2027 года.",
+       "en": "The State Duma passed at third reading a law on recreating lost parts of monuments and ensembles, which comes into force on 1 September 2027.",
+       "gloss": {
+        "gosduma": "the State Duma",
+        "prinyala": "passed",
+        "v": "in, into",
+        "tretyem": "third",
+        "chtenii": "reading",
+        "zakon": "law",
+        "o": "on, about",
+        "vossozdanii": "recreation, rebuilding as it was",
+        "utrachennykh": "lost",
+        "elementov": "elements, parts",
+        "pamyatnikov": "monuments",
+        "i": "and",
+        "ansambley": "ensembles",
+        "kotoryy": "which",
+        "vstupit": "will enter",
+        "silu": "force (vstupit v silu = come into force)",
+        "sentyabrya": "of September",
+        "goda": "of the year"
+       }
+      }
+     }
+    }
+   ],
+   "phrases": {
+    "A": [
+     {
+      "topic": "Asking for the Wi-Fi",
+      "situation": "At the counter of a café",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Izvinite, u vas yest vayfay?",
+        "script": "Извините, у вас есть вайфай?",
+        "en": "Excuse me, do you have Wi-Fi?",
+        "gloss": {
+         "izvinite": "excuse me",
+         "u": "at, with",
+         "vas": "you",
+         "yest": "there is (u vas yest = do you have)",
+         "vayfay": "Wi-Fi"
+        }
+       },
+       {
+        "who": "Barista",
+        "text": "Da, konechno. Parol na cheke.",
+        "script": "Да, конечно. Пароль на чеке.",
+        "en": "Yes, of course. The password is on the receipt.",
+        "gloss": {
+         "da": "yes",
+         "konechno": "of course",
+         "parol": "password",
+         "na": "on",
+         "cheke": "receipt"
+        }
+       },
+       {
+        "who": "You",
+        "text": "A gde chek?",
+        "script": "А где чек?",
+        "en": "And where's the receipt?",
+        "gloss": {
+         "a": "and, so",
+         "gde": "where",
+         "chek": "receipt"
+        }
+       },
+       {
+        "who": "Barista",
+        "text": "Vot, pozhaluysta.",
+        "script": "Вот, пожалуйста.",
+        "en": "Here you are.",
+        "gloss": {
+         "vot": "here",
+         "pozhaluysta": "please, here you are"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Spasibo bolshoye!",
+        "script": "Спасибо большое!",
+        "en": "Thanks a lot!",
+        "gloss": {
+         "spasibo": "thank you",
+         "bolshoye": "big (spasibo bolshoye = thanks a lot)"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Buying museum tickets",
+      "situation": "At a museum ticket desk with a child",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Zdravstvuyte! Dva bileta, pozhaluysta.",
+        "script": "Здравствуйте! Два билета, пожалуйста.",
+        "en": "Hello! Two tickets, please.",
+        "gloss": {
+         "zdravstvuyte": "hello (polite)",
+         "dva": "two",
+         "bileta": "tickets",
+         "pozhaluysta": "please"
+        }
+       },
+       {
+        "who": "Cashier",
+        "text": "Vzroslye?",
+        "script": "Взрослые?",
+        "en": "Adults?",
+        "gloss": {
+         "vzroslye": "adult (ones)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Odin vzroslyy i odin detskiy.",
+        "script": "Один взрослый и один детский.",
+        "en": "One adult and one child.",
+        "gloss": {
+         "odin": "one",
+         "vzroslyy": "adult",
+         "i": "and",
+         "detskiy": "child's, for a child"
+        }
+       },
+       {
+        "who": "Cashier",
+        "text": "S vas tysyacha dvesti rubley.",
+        "script": "С вас тысяча двести рублей.",
+        "en": "That's one thousand two hundred roubles.",
+        "gloss": {
+         "s": "from",
+         "vas": "you (s vas = you owe)",
+         "tysyacha": "thousand",
+         "dvesti": "two hundred",
+         "rubley": "roubles"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Mozhno kartoy?",
+        "script": "Можно картой?",
+        "en": "Can I pay by card?",
+        "gloss": {
+         "mozhno": "may I, is it OK",
+         "kartoy": "by card"
+        }
+       },
+       {
+        "who": "Cashier",
+        "text": "Da, prikladyvayte.",
+        "script": "Да, прикладывайте.",
+        "en": "Yes, go ahead and tap it.",
+        "gloss": {
+         "da": "yes",
+         "prikladyvayte": "hold it to the reader, tap"
+        }
+       }
+      ]
+     }
+    ],
+    "B": [
+     {
+      "topic": "At the pharmacy: a cold",
+      "situation": "At a pharmacy counter in winter",
+      "lines": [
+       {
+        "who": "Pharmacist",
+        "text": "Zdravstvuyte, chto vam podskazat?",
+        "script": "Здравствуйте, что вам подсказать?",
+        "en": "Hello, how can I help?",
+        "gloss": {
+         "zdravstvuyte": "hello",
+         "chto": "what",
+         "vam": "to you",
+         "podskazat": "suggest, advise"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Da vot, prostyl, kazhetsya. Gorlo bolit i nos zalozhen.",
+        "script": "Да вот, простыл, кажется. Горло болит и нос заложен.",
+        "en": "Well, I think I've caught a cold. My throat hurts and my nose is blocked.",
+        "gloss": {
+         "da": "well (da vot = well, you see)",
+         "vot": "here, you see",
+         "prostyl": "caught a cold",
+         "kazhetsya": "it seems",
+         "gorlo": "throat",
+         "bolit": "hurts",
+         "i": "and",
+         "nos": "nose",
+         "zalozhen": "blocked"
+        }
+       },
+       {
+        "who": "Pharmacist",
+        "text": "Temperatura yest?",
+        "script": "Температура есть?",
+        "en": "Have you got a temperature?",
+        "gloss": {
+         "temperatura": "temperature, fever",
+         "yest": "is there"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Nu, tak, tridtsat sem i dva.",
+        "script": "Ну, так, тридцать семь и два.",
+        "en": "Well, sort of, thirty-seven point two.",
+        "gloss": {
+         "nu": "well",
+         "tak": "so-so, sort of",
+         "tridtsat": "thirty",
+         "sem": "seven",
+         "i": "and (point)",
+         "dva": "two"
+        }
+       },
+       {
+        "who": "Pharmacist",
+        "text": "Togda vot sprey dlya nosa i ledentsy dlya gorla. I pobolshe chaya s limonom.",
+        "script": "Тогда вот спрей для носа и леденцы для горла. И побольше чая с лимоном.",
+        "en": "Then here's a nasal spray and throat lozenges. And plenty of tea with lemon.",
+        "gloss": {
+         "togda": "then",
+         "vot": "here",
+         "sprey": "spray",
+         "dlya": "for",
+         "nosa": "nose",
+         "i": "and",
+         "ledentsy": "lozenges, boiled sweets",
+         "gorla": "throat",
+         "pobolshe": "more, plenty",
+         "chaya": "tea",
+         "s": "with",
+         "limonom": "lemon"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Ponyal, spasibo. Bez retsepta mozhno?",
+        "script": "Понял, спасибо. Без рецепта можно?",
+        "en": "Got it, thanks. Is that OK without a prescription?",
+        "gloss": {
+         "ponyal": "got it, understood",
+         "spasibo": "thanks",
+         "bez": "without",
+         "retsepta": "prescription",
+         "mozhno": "is it allowed"
+        }
+       },
+       {
+        "who": "Pharmacist",
+        "text": "Da, eto vsyo bez retsepta.",
+        "script": "Да, это всё без рецепта.",
+        "en": "Yes, all of this is over the counter.",
+        "gloss": {
+         "da": "yes",
+         "eto": "this",
+         "vsyo": "all",
+         "bez": "without",
+         "retsepta": "prescription"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Phone call: the landlord raises the rent",
+      "situation": "Your landlord rings you in December",
+      "lines": [
+       {
+        "who": "Landlord",
+        "text": "Alyo, Marina? Slushayte, tut takoye delo...",
+        "script": "Алё, Марина? Слушайте, тут такое дело...",
+        "en": "Hello, Marina? Listen, here's the thing...",
+        "gloss": {
+         "alyo": "hello (on the phone)",
+         "slushayte": "listen",
+         "tut": "here",
+         "takoye": "such",
+         "delo": "matter (tut takoye delo = here's the thing)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Da, slushayu. Chto-to sluchilos?",
+        "script": "Да, слушаю. Что-то случилось?",
+        "en": "Yes, I'm listening. Has something happened?",
+        "gloss": {
+         "da": "yes",
+         "slushayu": "I'm listening",
+         "chto-to": "something",
+         "sluchilos": "happened"
+        }
+       },
+       {
+        "who": "Landlord",
+        "text": "S yanvarya pridyotsya podnyat arendu na pyat tysyach.",
+        "script": "С января придётся поднять аренду на пять тысяч.",
+        "en": "From January I'll have to raise the rent by five thousand.",
+        "gloss": {
+         "s": "from",
+         "yanvarya": "January",
+         "pridyotsya": "will have to",
+         "podnyat": "raise",
+         "arendu": "rent",
+         "na": "by",
+         "pyat": "five",
+         "tysyach": "thousand"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Ogo! Eto zhe pryamo mnogo. A mozhet, khotya by na tri?",
+        "script": "Ого! Это же прямо много. А может, хотя бы на три?",
+        "en": "Whoa! That's really a lot. How about at least just three?",
+        "gloss": {
+         "ogo": "whoa",
+         "eto": "this, that",
+         "zhe": "(emphasis)",
+         "pryamo": "really (spoken)",
+         "mnogo": "a lot",
+         "a": "and, so",
+         "mozhet": "maybe",
+         "khotya": "although (khotya by = at least)",
+         "by": "(khotya by = at least)",
+         "na": "by",
+         "tri": "three"
+        }
+       },
+       {
+        "who": "Landlord",
+        "text": "Nu ne znayu... Vy zhilets khoroshiy, platite vovremya.",
+        "script": "Ну не знаю... Вы жилец хороший, платите вовремя.",
+        "en": "Well, I don't know... You're a good tenant, you pay on time.",
+        "gloss": {
+         "nu": "well",
+         "ne": "not",
+         "znayu": "I know",
+         "vy": "you",
+         "zhilets": "tenant",
+         "khoroshiy": "good",
+         "platite": "you pay",
+         "vovremya": "on time"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Davayte chetyre, i ya prodlyu dogovor na god.",
+        "script": "Давайте четыре, и я продлю договор на год.",
+        "en": "Let's say four, and I'll extend the contract for a year.",
+        "gloss": {
+         "davayte": "let's",
+         "chetyre": "four",
+         "i": "and",
+         "ya": "I",
+         "prodlyu": "will extend",
+         "dogovor": "contract",
+         "na": "for",
+         "god": "year"
+        }
+       },
+       {
+        "who": "Landlord",
+        "text": "Ladno, ugovorili.",
+        "script": "Ладно, уговорили.",
+        "en": "All right, you've talked me into it.",
+        "gloss": {
+         "ladno": "all right",
+         "ugovorili": "you've persuaded (me)"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "quote": {
+    "text": "Govoryat, chto neschastiye khoroshaya shkola: mozhet byt. No schastiye yest luchshiy universitet.",
+    "script": "Говорят, что несчастие хорошая школа: может быть. Но счастие есть лучший университет.",
+    "en": "They say misfortune is a good school: perhaps. But happiness is the best university.",
+    "gloss": {
+     "govoryat": "they say",
+     "chto": "that",
+     "neschastiye": "misfortune",
+     "khoroshaya": "good",
+     "shkola": "school",
+     "mozhet": "may",
+     "byt": "be (mozhet byt = perhaps)",
+     "no": "but",
+     "schastiye": "happiness",
+     "yest": "is",
+     "luchshiy": "best",
+     "universitet": "university"
+    },
+    "who": "Aleksandr Pushkin",
+    "when": "1834, in a letter to his friend Pavel Nashchokin",
+    "about": "Russia's national poet wrote this in a letter to a close friend; Russians quote it to push back on the idea that suffering is what makes people wise."
+   },
+   "lit": {
+    "text": "Poyot zima — aukayet, / Mokhnatyy les bayukayet / Stozvonom sosnyaka.",
+    "script": "Поёт зима — аукает, / Мохнатый лес баюкает / Стозвоном сосняка.",
+    "en": "Winter sings and calls out 'au!', lulling the shaggy forest with the hundredfold ringing of the pines.",
+    "gloss": {
+     "poyot": "sings",
+     "zima": "winter",
+     "aukayet": "calls 'au!'",
+     "mokhnatyy": "shaggy",
+     "les": "forest",
+     "bayukayet": "lulls, rocks to sleep",
+     "stozvonom": "with a hundredfold ringing",
+     "sosnyaka": "of the pine wood"
+    },
+    "author": "Sergey Yesenin",
+    "work": "Poyot zima — aukayet (Winter Sings and Calls)",
+    "when": "early 1910s, published 1914",
+    "about": "One of Yesenin's earliest poems, about sparrows sheltering from a snowstorm; Russian children learn it at primary school, and Sviridov set it to music."
+   },
+   "vocab": {
+    "A": [
+     {
+      "word": "parol",
+      "wordScript": "пароль",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "password",
+      "note": "Masculine. 'Parol ot vayfaya' is the Wi-Fi password; you say ot ('from'), not 'of'.",
+      "example": "Skazhite, pozhaluysta, parol ot vayfaya.",
+      "exScript": "Скажите, пожалуйста, пароль от вайфая.",
+      "exampleEn": "Could you tell me the Wi-Fi password, please?",
+      "exGloss": {
+       "skazhite": "tell (me)",
+       "pozhaluysta": "please",
+       "parol": "password",
+       "ot": "from, for",
+       "vayfaya": "Wi-Fi"
+      }
+     },
+     {
+      "word": "bilet",
+      "wordScript": "билет",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "ticket",
+      "note": "With numbers the ending changes: odin bilet, dva bileta, pyat biletov.",
+      "example": "Odin bilet v muzey stoit pyatsot rubley.",
+      "exScript": "Один билет в музей стоит пятьсот рублей.",
+      "exampleEn": "One museum ticket costs five hundred roubles.",
+      "exGloss": {
+       "odin": "one",
+       "bilet": "ticket",
+       "v": "to, into",
+       "muzey": "museum",
+       "stoit": "costs",
+       "pyatsot": "five hundred",
+       "rubley": "roubles"
+      }
+     }
+    ],
+    "B": [
+     {
+      "word": "prostyt",
+      "wordScript": "простыть",
+      "pos": "verb",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "to catch a cold",
+      "note": "Colloquial; prostuditsya means the same. Past: ya prostyl (man), ya prostyla (woman).",
+      "example": "Ne khodi bez shapki, prostynesh!",
+      "exScript": "Не ходи без шапки, простынешь!",
+      "exampleEn": "Don't go out without a hat, you'll catch a cold!",
+      "exGloss": {
+       "ne": "don't",
+       "khodi": "go, walk around",
+       "bez": "without",
+       "shapki": "hat",
+       "prostynesh": "you'll catch a cold"
+      }
+     },
+     {
+      "word": "arenda",
+      "wordScript": "аренда",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "rent; renting",
+      "note": "Snimat kvartiru is to rent a flat as a tenant; sdavat is to let it out. Arenda is the deal and the money.",
+      "example": "Arenda v etom rayone vyrosla, no do metro pyat minut.",
+      "exScript": "Аренда в этом районе выросла, но до метро пять минут.",
+      "exampleEn": "Rents in this area have gone up, but it's five minutes to the metro.",
+      "exGloss": {
+       "arenda": "rent",
+       "v": "in",
+       "etom": "this",
+       "rayone": "district",
+       "vyrosla": "has gone up",
+       "no": "but",
+       "do": "to, as far as",
+       "metro": "metro",
+       "pyat": "five",
+       "minut": "minutes"
+      }
+     }
+    ],
+    "C": [
+     {
+      "word": "vossozdat",
+      "wordScript": "воссоздать",
+      "pos": "verb",
+      "region": "general",
+      "ties": "news",
+      "meaning": "to recreate, rebuild something as it was",
+      "note": "Used for buildings, but also for recipes, costumes or a period atmosphere in a film. Noun: vossozdaniye.",
+      "example": "Khram reshili vossozdat po starym chertezham.",
+      "exScript": "Храм решили воссоздать по старым чертежам.",
+      "exampleEn": "They decided to rebuild the church from the old drawings.",
+      "exGloss": {
+       "khram": "church, temple",
+       "reshili": "decided",
+       "vossozdat": "recreate",
+       "po": "from, according to",
+       "starym": "old",
+       "chertezham": "drawings, plans"
+      }
+     },
+     {
+      "word": "aukatsya",
+      "wordScript": "аукаться",
+      "pos": "verb",
+      "region": "general",
+      "ties": "lit",
+      "meaning": "to call 'au!' to each other so as not to get lost",
+      "note": "Yesenin's aukat is the old poetic form; today people say aukatsya, above all when picking mushrooms in a forest.",
+      "example": "V lesu my vsyo vremya aukalis, chtoby ne poteryatsya.",
+      "exScript": "В лесу мы всё время аукались, чтобы не потеряться.",
+      "exampleEn": "In the forest we kept calling 'au!' to each other so we wouldn't get lost.",
+      "exGloss": {
+       "v": "in",
+       "lesu": "forest",
+       "my": "we",
+       "vsyo": "all",
+       "vremya": "time (vsyo vremya = the whole time)",
+       "aukalis": "called 'au!' to each other",
+       "chtoby": "so that",
+       "ne": "not",
+       "poteryatsya": "get lost"
+      }
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "level": "A1",
+     "ref": "phrase1",
+     "q": "In the café, where is the Wi-Fi password?",
+     "options": [
+      "On the wall",
+      "On the receipt",
+      "On the menu",
+      "On the table"
+     ],
+     "answer": 1,
+     "why": "The barista says «Parol na cheke»: chek is the till receipt.",
+     "lesson": "Chek looks like the English 'cheque', so it seems an odd thing to find in a café. In Russian shops and cafés a chek is simply the receipt."
+    },
+    {
+     "level": "A2",
+     "ref": "phrase2",
+     "q": "At the ticket desk, what does «Mozhno kartoy?» mean?",
+     "options": [
+      "Can I see a map?",
+      "Is there a discount?",
+      "Can I pay by card?",
+      "Where is the cloakroom?"
+     ],
+     "answer": 2,
+     "why": "Karta is a bank card, and the -oy ending means 'with, by': kartoy, 'by card'.",
+     "lesson": "Karta also means 'map', so 'Can I see a map?' pulls people in. At a till, and with the -oy ending, it is always about paying."
+    },
+    {
+     "level": "B1",
+     "ref": "phrase1",
+     "q": "Chto znachit «nos zalozhen»?",
+     "options": [
+      "Nos ne dyshit, on zabit",
+      "Nos krasnyy ot moroza",
+      "Nos bolit ot udara",
+      "Nos khorosho chuvstvuyet zapakhi"
+     ],
+     "answer": 0,
+     "why": "Zalozhen means 'blocked': your nose is stuffed up and you can't breathe through it.",
+     "lesson": "Zalozhit also means 'to pawn' or 'to tuck away', so learners picture something hidden or hurt. With nos or ushi it simply means blocked up."
+    },
+    {
+     "level": "B2",
+     "ref": "news",
+     "q": "Kakiye zdaniya razreshayet vosstanavlivat novyy zakon?",
+     "options": [
+      "Lyubye starye doma v tsentre",
+      "Zdaniya, kotorye seychas stroyatsya",
+      "Utrachennye zdaniya istoricheskikh ansambley",
+      "Tolko shkoly i bolnitsy"
+     ],
+     "answer": 2,
+     "why": "The headline says the law allows «vosstanavlivat utrachennye zdaniya istoricheskikh ansambley»: lost buildings that belonged to historic ensembles.",
+     "lesson": "Utrachennye, 'lost', is easily read as just 'old', which makes 'any old houses' look right. Utrachennyy means the building no longer exists and has to be rebuilt."
+    },
+    {
+     "level": "C1",
+     "ref": "lit",
+     "q": "Chto delayet zima v pervoy stroke Yesenina?",
+     "options": [
+      "Molchit i spit",
+      "Plachet i stonet",
+      "Tantsuyet i smeyotsya",
+      "Poyot i aukayet"
+     ],
+     "answer": 3,
+     "why": "«Poyot zima — aukayet»: winter sings and calls 'au!', the cry people use to find each other in a forest.",
+     "lesson": "A snowstorm sounds like weeping or moaning, so 'plachet' is tempting. Aukat comes from the cry 'au!', so it is calling out, not crying."
+    },
+    {
+     "level": "C2",
+     "ref": "quote",
+     "q": "Chto, po slovam Pushkina, «luchshiy universitet»?",
+     "options": [
+      "Neschastiye",
+      "Schastiye",
+      "Chteniye",
+      "Puteshestviye"
+     ],
+     "answer": 1,
+     "why": "Pushkin allows that misfortune may be a good school («mozhet byt»), then turns it round with «no»: happiness is the best university.",
+     "lesson": "Neschastiye comes first and sits next to an education word, so quick readers stop there. The «no», 'but', is where his real claim begins."
+    }
+   ],
+   "tip": {
+    "title": "Gender: look at the last letter",
+    "text": "Every Russian noun is masculine, feminine or neuter, and the ending usually tells you which: most nouns ending in a consonant are masculine (stol, 'table'), in -a or -ya feminine (lampa, 'lamp'), in -o or -ye neuter (okno, 'window'). Adjectives change to match: novyy stol, novaya lampa, novoye okno."
+   },
+   "fun": {
+    "kind": "saying",
+    "region": "general",
+    "text": "Delu vremya, potekhe chas.",
+    "script": "Делу время, потехе час.",
+    "gloss": {
+     "delu": "for business, for work",
+     "vremya": "time",
+     "potekhe": "for fun, for amusement",
+     "chas": "an hour"
+    },
+    "literal": "Time for work, an hour for fun.",
+    "meaning": "Work comes first; fun gets its own set time.",
+    "culture": "An old saying parents still use to mean 'homework first, then cartoons', and bosses use for 'back to work'. It is also a good reminder that Russians value a proper rest once the work is really done."
+   }
+  },
+  "fa": {
+   "news": [
+    {
+     "topic": "Eghtesaad · Iraan",
+     "source": "https://www.mehrnews.com/news/7047677/",
+     "levels": {
+      "A": {
+       "text": "Dowlat be kaarmandaan va baazneshastegaan se milyun tomaan midahad.",
+       "script": "دولت به کارمندان و بازنشستگان سه میلیون تومان می‌دهد.",
+       "en": "The government gives employees and retirees three million tomans.",
+       "gloss": {
+        "dowlat": "government",
+        "be": "to",
+        "kaarmandaan": "employees",
+        "va": "and",
+        "baazneshastegaan": "retirees",
+        "se": "three",
+        "milyun": "million",
+        "tomaan": "toman (ten rials)",
+        "midahad": "gives"
+       }
+      },
+      "B": {
+       "text": "Saazmaan-e barnaame va budje bakhshnaame-ye kamak-e ma'ishati-ye se milyun tomaani-ye kaarkonaan va baazneshastegaan raa eblaagh kard.",
+       "script": "سازمان برنامه و بودجه بخشنامهٔ کمک معیشتی سه میلیون تومانی کارکنان و بازنشستگان را ابلاغ کرد.",
+       "en": "The Plan and Budget Organization issued the order for a three-million-toman living-cost allowance for staff and retirees.",
+       "gloss": {
+        "saazmaan-e": "organisation (of)",
+        "barnaame": "plan, programme",
+        "va": "and",
+        "budje": "budget",
+        "bakhshnaame-ye": "official circular (for)",
+        "kamak-e": "help, aid",
+        "ma'ishati-ye": "living-cost, for daily living",
+        "se": "three",
+        "milyun": "million",
+        "tomaani-ye": "of ... tomans",
+        "kaarkonaan": "staff, employees",
+        "baazneshastegaan": "retirees",
+        "raa": "(object marker)",
+        "eblaagh": "official notice, issuing",
+        "kard": "did (eblaagh kard = issued)"
+       }
+      },
+      "C": {
+       "text": "Bar asaas-e bakhshnaame-ye saazmaan-e barnaame va budje, kamak-e refaahi-ye se milyun tomaani dar chahaar maah-e paayaani-ye saal-e 1405 be kaarkonaan va baazneshastegaan pardaakht mishavad.",
+       "script": "بر اساس بخشنامهٔ سازمان برنامه و بودجه، کمک رفاهی سه میلیون تومانی در چهار ماه پایانی سال ۱۴۰۵ به کارکنان و بازنشستگان پرداخت می‌شود.",
+       "en": "Under a circular from the Plan and Budget Organization, a three-million-toman welfare allowance will be paid to staff and retirees in the last four months of the year 1405.",
+       "gloss": {
+        "bar": "on",
+        "asaas-e": "basis (bar asaas-e = based on)",
+        "bakhshnaame-ye": "circular (of)",
+        "saazmaan-e": "organisation (of)",
+        "barnaame": "plan",
+        "va": "and",
+        "budje": "budget",
+        "kamak-e": "aid",
+        "refaahi-ye": "welfare",
+        "se": "three",
+        "milyun": "million",
+        "tomaani": "toman (worth)",
+        "dar": "in",
+        "chahaar": "four",
+        "maah-e": "month",
+        "paayaani-ye": "final, last",
+        "saal-e": "year (of)",
+        "be": "to",
+        "kaarkonaan": "staff",
+        "baazneshastegaan": "retirees",
+        "pardaakht": "payment",
+        "mishavad": "becomes (pardaakht mishavad = is paid)"
+       }
+      }
+     }
+    }
+   ],
+   "phrases": {
+    "A": [
+     {
+      "topic": "Hotel check-in",
+      "situation": "At the front desk of a hotel in Shiraz",
+      "region": "Shiraz",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Salaam, man rezerv daaram, be esm-e Saaraa Ahmadi.",
+        "script": "سلام، من رزرو دارم، به اسم سارا احمدی.",
+        "en": "Hello, I have a booking, in the name of Sara Ahmadi.",
+        "gloss": {
+         "salaam": "hello",
+         "man": "I",
+         "rezerv": "booking, reservation",
+         "daaram": "I have",
+         "be": "in, to",
+         "esm-e": "name (of)"
+        }
+       },
+       {
+        "who": "Receptionist",
+        "text": "Khosh oomadin! Kaart-e shenaasaayi-tun ro lotfan.",
+        "script": "خوش اومدین! کارت شناسایی‌تون رو لطفاً.",
+        "en": "Welcome! Your ID card, please.",
+        "gloss": {
+         "khosh": "good, well",
+         "oomadin": "you came (spoken for aamadid; khosh oomadin = welcome)",
+         "kaart-e": "card",
+         "shenaasaayi-tun": "your identification",
+         "ro": "(object marker, spoken for raa)",
+         "lotfan": "please"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Befarmaayin. Sobhune daare?",
+        "script": "بفرمایین. صبحونه داره؟",
+        "en": "Here you are. Does it include breakfast?",
+        "gloss": {
+         "befarmaayin": "here you are (spoken for befarmaayid)",
+         "sobhune": "breakfast (spoken for sobhaane)",
+         "daare": "does it have (spoken for daarad)"
+        }
+       },
+       {
+        "who": "Receptionist",
+        "text": "Bale, az haft taa dah. Otaagh-etun tabaghe-ye sevvom-e.",
+        "script": "بله، از هفت تا ده. اتاقتون طبقهٔ سومه.",
+        "en": "Yes, from seven to ten. Your room is on the third floor.",
+        "gloss": {
+         "bale": "yes",
+         "az": "from",
+         "haft": "seven",
+         "taa": "until, to",
+         "dah": "ten",
+         "otaagh-etun": "your room",
+         "tabaghe-ye": "floor",
+         "sevvom-e": "is the third (spoken -e for ast)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Mersi, kheyli mamnun.",
+        "script": "مرسی، خیلی ممنون.",
+        "en": "Thanks, thank you very much.",
+        "gloss": {
+         "mersi": "thanks",
+         "kheyli": "very",
+         "mamnun": "grateful, thank you"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Greetings: meeting a friend's mother",
+      "situation": "Arriving at a friend's home in Tehran",
+      "lines": [
+       {
+        "who": "Friend",
+        "text": "Maamaan, in Mehdi-e, dustam.",
+        "script": "مامان، این مهدیه، دوستم.",
+        "en": "Mum, this is Mehdi, my friend.",
+        "gloss": {
+         "maamaan": "mum",
+         "in": "this",
+         "mehdi-e": "is Mehdi (spoken -e for ast)",
+         "dustam": "my friend"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Salaam khaanum, haal-etun chetor-e?",
+        "script": "سلام خانم، حالتون چطوره؟",
+        "en": "Hello, madam, how are you?",
+        "gloss": {
+         "salaam": "hello",
+         "khaanum": "madam (spoken for khaanom)",
+         "haal-etun": "your health, how you are",
+         "chetor-e": "how is it (spoken for chetor ast)"
+        }
+       },
+       {
+        "who": "Mother",
+        "text": "Mersi pesaram, khosh oomadi. Befarmaa tu.",
+        "script": "مرسی پسرم، خوش اومدی. بفرما تو.",
+        "en": "Thank you, dear, welcome. Please come in.",
+        "gloss": {
+         "mersi": "thanks",
+         "pesaram": "my son (warm way older people address a young man)",
+         "khosh": "good, well",
+         "oomadi": "you came (spoken; khosh oomadi = welcome)",
+         "befarmaa": "please (go ahead)",
+         "tu": "in, inside"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Mamnun, zahmat nakeshin.",
+        "script": "ممنون، زحمت نکشین.",
+        "en": "Thank you, please don't go to any trouble.",
+        "gloss": {
+         "mamnun": "thank you",
+         "zahmat": "trouble",
+         "nakeshin": "don't take (spoken for nakeshid)"
+        }
+       },
+       {
+        "who": "Mother",
+        "text": "Che zahmati? Chaay mikhori?",
+        "script": "چه زحمتی؟ چای می‌خوری؟",
+        "en": "What trouble? Will you have some tea?",
+        "gloss": {
+         "che": "what",
+         "zahmati": "trouble",
+         "chaay": "tea",
+         "mikhori": "will you drink, do you have"
+        }
+       }
+      ]
+     }
+    ],
+    "B": [
+     {
+      "topic": "Haggling for a scarf at the bazaar",
+      "situation": "At a stall in Tehran's Grand Bazaar",
+      "region": "Tehran",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Aaghaa, in shaal chand-e?",
+        "script": "آقا، این شال چنده؟",
+        "en": "Sir, how much is this scarf?",
+        "gloss": {
+         "aaghaa": "sir",
+         "in": "this",
+         "shaal": "scarf, shawl",
+         "chand-e": "how much is it (spoken)"
+        }
+       },
+       {
+        "who": "Seller",
+        "text": "Ghaabel nadaare! Haftsad hezaar.",
+        "script": "قابل نداره! هفتصد هزار.",
+        "en": "It's yours for nothing! (politeness) Seven hundred thousand.",
+        "gloss": {
+         "ghaabel": "worthy",
+         "nadaare": "doesn't have (spoken; ghaabel nadaare = it's not worthy of you, a ta'arof)",
+         "haftsad": "seven hundred",
+         "hezaar": "thousand"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Vaay, che geroon! Ye kam takhfif bedin dige.",
+        "script": "وای، چه گرون! یه کم تخفیف بدین دیگه.",
+        "en": "Wow, that's expensive! Come on, give me a bit of a discount.",
+        "gloss": {
+         "vaay": "wow, oh",
+         "che": "how",
+         "geroon": "expensive (spoken for geraan)",
+         "ye": "a",
+         "kam": "little",
+         "takhfif": "discount",
+         "bedin": "give (spoken for bedahid)",
+         "dige": "come on (spoken filler)"
+        }
+       },
+       {
+        "who": "Seller",
+        "text": "Jens-esh aali-e, khaanum. Baashe, sheshsad-o panjaah.",
+        "script": "جنسش عالیه، خانم. باشه، ششصد و پنجاه.",
+        "en": "The material is excellent, madam. OK, six hundred and fifty.",
+        "gloss": {
+         "jens-esh": "its material, its quality",
+         "aali-e": "is excellent (spoken)",
+         "khaanum": "madam",
+         "baashe": "OK",
+         "sheshsad-o": "six hundred and",
+         "panjaah": "fifty"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Punsad bedin, do taa mibaram.",
+        "script": "پونصد بدین، دو تا می‌برم.",
+        "en": "Make it five hundred and I'll take two.",
+        "gloss": {
+         "punsad": "five hundred (spoken for paansad)",
+         "bedin": "give (spoken)",
+         "do": "two",
+         "taa": "(counting word)",
+         "mibaram": "I'll take"
+        }
+       },
+       {
+        "who": "Seller",
+        "text": "Khob, baashe, mobaarak-e!",
+        "script": "خب، باشه، مبارکه!",
+        "en": "Well, all right, enjoy them!",
+        "gloss": {
+         "khob": "well",
+         "baashe": "OK",
+         "mobaarak-e": "congratulations, enjoy it (spoken)"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Telling a friend about a trip to Isfahan",
+      "situation": "Back at work after a weekend away",
+      "lines": [
+       {
+        "who": "Friend",
+        "text": "Che khabar? Safar-e Esfahaan chetor bud?",
+        "script": "چه خبر؟ سفر اصفهان چطور بود؟",
+        "en": "What's new? How was the Isfahan trip?",
+        "gloss": {
+         "che": "what",
+         "khabar": "news",
+         "safar-e": "trip (to)",
+         "chetor": "how",
+         "bud": "was"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Vaay, aali bud! Shab raftim Si-o-se pol, kheyli sholugh bud.",
+        "script": "وای، عالی بود! شب رفتیم سی‌وسه‌پل، خیلی شلوغ بود.",
+        "en": "Oh, it was great! At night we went to Si-o-se Pol; it was really crowded.",
+        "gloss": {
+         "vaay": "oh",
+         "aali": "great",
+         "bud": "was",
+         "shab": "at night",
+         "raftim": "we went",
+         "kheyli": "very",
+         "sholugh": "crowded, busy"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Gaz ham kharidi?",
+        "script": "گز هم خریدی؟",
+        "en": "Did you buy gaz too?",
+        "gloss": {
+         "gaz": "gaz (Isfahan's pistachio nougat)",
+         "ham": "also",
+         "kharidi": "did you buy"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Aare baabaa, se jaabe! Ye dune-sh ham maal-e to-e.",
+        "script": "آره بابا، سه جعبه! یه دونه‌ش هم مال توئه.",
+        "en": "Yeah, man, three boxes! And one of them is yours.",
+        "gloss": {
+         "aare": "yeah",
+         "baabaa": "man, come on (filler; literally dad)",
+         "se": "three",
+         "jaabe": "boxes (spoken for ja'be)",
+         "ye": "one",
+         "dune-sh": "one of them (spoken)",
+         "ham": "also",
+         "maal-e": "belonging to",
+         "to-e": "is you (spoken)"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Ey vaay, chera zahmat keshidi!",
+        "script": "ای وای، چرا زحمت کشیدی!",
+        "en": "Oh no, you shouldn't have!",
+        "gloss": {
+         "ey": "oh",
+         "vaay": "oh (ey vaay = oh my)",
+         "chera": "why",
+         "zahmat": "trouble",
+         "keshidi": "you took"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Ghaabel-e to ro nadaare. Daf'e-ye ba'd baa ham berim.",
+        "script": "قابل تو رو نداره. دفعهٔ بعد با هم بریم.",
+        "en": "It's nothing. Next time let's go together.",
+        "gloss": {
+         "ghaabel-e": "worthy of",
+         "to": "you",
+         "ro": "(object marker, spoken)",
+         "nadaare": "doesn't have (spoken)",
+         "daf'e-ye": "time (occasion)",
+         "ba'd": "next, after",
+         "baa": "with",
+         "ham": "each other (baa ham = together)",
+         "berim": "let's go (spoken)"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "quote": {
+    "text": "Daanaa cho table-ye attaar-ast, khaamush o honarnamaay; va naadaan khod tabl-e ghaazi, bolandaavaaz o miyaantohi.",
+    "script": "دانا چو طبلهٔ عطارست، خاموش و هنرنمای؛ و نادان خود طبل غازی، بلندآواز و میان‌تهی.",
+    "en": "The wise man is like a perfumer's box, silent yet showing its worth; the fool is like a war drum, loud and hollow inside.",
+    "gloss": {
+     "daanaa": "the wise man",
+     "cho": "like",
+     "table-ye": "box, cabinet (of)",
+     "attaar-ast": "is a perfumer-apothecary's",
+     "khaamush": "silent",
+     "o": "and",
+     "honarnamaay": "showing its worth",
+     "va": "and",
+     "naadaan": "the ignorant man",
+     "khod": "indeed, himself",
+     "tabl-e": "drum (of)",
+     "ghaazi": "warrior",
+     "bolandaavaaz": "loud",
+     "miyaantohi": "hollow inside"
+    },
+    "who": "Sa'di",
+    "when": "13th century (Golestaan, chapter 8)",
+    "about": "The poet of Shiraz closes his Golestaan with short maxims like this one, which Iranians still quote to praise quiet ability over noisy show."
+   },
+   "lit": {
+    "text": "Sohbat-e hokkaam zolmat-e shab-e Yaldaast / nur ze khorshid juy, bu ke baraayad.",
+    "script": "صحبت حکام ظلمت شب یلداست / نور ز خورشید جوی بو که برآید",
+    "en": "The company of rulers is the darkness of Yalda night; seek light from the sun, and perhaps it will rise.",
+    "gloss": {
+     "sohbat-e": "company (of)",
+     "hokkaam": "rulers",
+     "zolmat-e": "darkness (of)",
+     "shab-e": "night (of)",
+     "yaldaast": "is Yalda (the longest night)",
+     "nur": "light",
+     "ze": "from",
+     "khorshid": "sun",
+     "juy": "seek",
+     "bu": "perhaps (classical; bu ke = may it be that)",
+     "ke": "that",
+     "baraayad": "it rises"
+    },
+    "author": "Haafez (Hafez)",
+    "work": "Divaan-e Haafez, the ghazal 'Bar sar-e aanam ke gar ze dast baraayad'",
+    "when": "14th century",
+    "about": "This couplet is the most quoted Hafez line in the days before Shab-e Yalda, the winter-solstice night when families sit up together and open the Divan of Hafez for a fortune."
+   },
+   "vocab": {
+    "A": [
+     {
+      "word": "otaagh",
+      "wordScript": "اتاق",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "room",
+      "note": "Otaagh-e khaab is a bedroom; otaagh-e paziraayi is the living room for guests.",
+      "example": "Otaagh-e man tabaghe-ye dovvom-e, panjare-sh ru be baagh-e.",
+      "exScript": "اتاق من طبقهٔ دومه، پنجره‌ش رو به باغه.",
+      "exampleEn": "My room is on the second floor; its window faces the garden.",
+      "exGloss": {
+       "otaagh-e": "room (of)",
+       "man": "me",
+       "tabaghe-ye": "floor",
+       "dovvom-e": "is the second (spoken)",
+       "panjare-sh": "its window",
+       "ru": "face",
+       "be": "to (ru be = facing)",
+       "baagh-e": "is the garden (spoken)"
+      }
+     },
+     {
+      "word": "pesaram",
+      "wordScript": "پسرم",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "my son; dear (to a young man)",
+      "note": "Older people call any young man pesaram warmly; to a young woman they say dokhtaram, 'my daughter'.",
+      "example": "Pedarbozorg goft: «Pesaram, biyaa pish-e man beshin.»",
+      "exScript": "پدربزرگ گفت: «پسرم، بیا پیش من بشین.»",
+      "exampleEn": "Grandpa said, 'Come and sit by me, son.'",
+      "exGloss": {
+       "pedarbozorg": "grandfather",
+       "goft": "said",
+       "pesaram": "my son",
+       "biyaa": "come",
+       "pish-e": "beside",
+       "man": "me",
+       "beshin": "sit (spoken for beneshin)"
+      }
+     }
+    ],
+    "B": [
+     {
+      "word": "takhfif",
+      "wordScript": "تخفیف",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "discount",
+      "note": "Takhfif daadan, 'to give a discount'; shops advertise «haraaj» for a sale.",
+      "example": "Age naghd bedin, dah darsad takhfif midam.",
+      "exScript": "اگه نقد بدین، ده درصد تخفیف می‌دم.",
+      "exampleEn": "If you pay cash, I'll give you ten percent off.",
+      "exGloss": {
+       "age": "if (spoken for agar)",
+       "naghd": "cash",
+       "bedin": "you give (spoken)",
+       "dah": "ten",
+       "darsad": "percent",
+       "takhfif": "discount",
+       "midam": "I give (spoken for midaham)"
+      }
+     },
+     {
+      "word": "baazneshaste",
+      "wordScript": "بازنشسته",
+      "pos": "noun / adjective",
+      "region": "general",
+      "ties": "news",
+      "meaning": "retired; a retiree",
+      "note": "Baazneshaste shodan, 'to retire'; baazneshastegi is retirement or a pension.",
+      "example": "Pedaram baazneshaste-ye aamuzesh o parvaresh-e.",
+      "exScript": "پدرم بازنشستهٔ آموزش و پرورشه.",
+      "exampleEn": "My father is a retired state-school teacher.",
+      "exGloss": {
+       "pedaram": "my father",
+       "baazneshaste-ye": "retired (from)",
+       "aamuzesh": "education",
+       "o": "and",
+       "parvaresh-e": "is upbringing (aamuzesh o parvaresh = the education ministry, state schools)"
+      }
+     }
+    ],
+    "C": [
+     {
+      "word": "khaamush",
+      "wordScript": "خاموش",
+      "pos": "adjective",
+      "region": "general",
+      "ties": "quote",
+      "meaning": "silent; switched off",
+      "note": "In speech it is mostly about lights and devices: cheraagh ro khaamush kon, 'turn off the light'. For a quiet person people say saaket.",
+      "example": "Pirmard khaamush neshaste bud, vali har chi goft por az hekmat bud.",
+      "exScript": "پیرمرد خاموش نشسته بود، ولی هر چی گفت پر از حکمت بود.",
+      "exampleEn": "The old man sat silent, but everything he said was full of wisdom.",
+      "exGloss": {
+       "pirmard": "old man",
+       "khaamush": "silent",
+       "neshaste": "seated",
+       "bud": "was",
+       "vali": "but",
+       "har": "every",
+       "chi": "what (spoken for che)",
+       "goft": "said",
+       "por": "full",
+       "az": "of",
+       "hekmat": "wisdom"
+      }
+     },
+     {
+      "word": "Shab-e Yaldaa",
+      "wordScript": "شب یلدا",
+      "pos": "noun",
+      "region": "general",
+      "ties": "lit",
+      "meaning": "Yalda night, the longest night of the year",
+      "note": "Falls on about 21 December; families stay up late with pomegranates, watermelon, nuts and Hafez. In Afghanistan it is also called Shab-e Chelle.",
+      "example": "Shab-e Yaldaa hame khune-ye maamaanbozorg jam' mishim, anaar o hendune mikhorim.",
+      "exScript": "شب یلدا همه خونهٔ مامان‌بزرگ جمع می‌شیم، انار و هندونه می‌خوریم.",
+      "exampleEn": "On Yalda night we all gather at Grandma's and eat pomegranates and watermelon.",
+      "exGloss": {
+       "shab-e": "night (of)",
+       "yaldaa": "Yalda",
+       "hame": "all, everyone",
+       "khune-ye": "house (of) (spoken for khaane)",
+       "maamaanbozorg": "grandma",
+       "jam'": "gathered",
+       "jam": "gathered",
+       "mishim": "we become (spoken; jam' mishim = we gather)",
+       "anaar": "pomegranate",
+       "o": "and",
+       "hendune": "watermelon (spoken for hendevaane)",
+       "mikhorim": "we eat"
+      }
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "level": "A1",
+     "ref": "phrase1",
+     "q": "At the hotel, what does the receptionist ask for?",
+     "options": [
+      "Your phone number",
+      "Your ID card",
+      "Your bank card",
+      "Your room key"
+     ],
+     "answer": 1,
+     "why": "«Kaart-e shenaasaayi» is an identity card; shenaasaayi comes from shenaakhtan, 'to know, recognise'.",
+     "lesson": "Kaart sounds like 'card', and hotels often want a bank card, so that answer pulls. The word after kaart-e tells you which card: shenaasaayi means identification."
+    },
+    {
+     "level": "A2",
+     "ref": "phrase2",
+     "q": "What does the mother mean by «Befarmaa tu»?",
+     "options": [
+      "Please sit down",
+      "Help yourself to tea",
+      "Goodbye",
+      "Please come in"
+     ],
+     "answer": 3,
+     "why": "Tu means 'in, inside', and befarmaa is a polite 'please': please come in.",
+     "lesson": "Befarmaa on its own can mean 'sit down', 'help yourself' or 'here you are', which is why those answers tempt. The word after it decides, and tu means inside."
+    },
+    {
+     "level": "B1",
+     "ref": "phrase1",
+     "q": "Vaghti forushande mige «Ghaabel nadaare», chi mikhaad bege?",
+     "options": [
+      "Pul nemikhaad, shaal majaani-e",
+      "Ta'aarof mikone; ba'd gheymat ro mige",
+      "Shaal kharaab-e",
+      "Shaal forushi nist"
+     ],
+     "answer": 1,
+     "why": "It is ta'arof, ritual politeness, 'it isn't worthy of you'. He names the price straight after: haftsad hezaar.",
+     "lesson": "Taken literally it sounds like 'it's free', and some visitors really try to walk off with the item. It is a courtesy formula; the next words are always the price."
+    },
+    {
+     "level": "B2",
+     "ref": "news",
+     "q": "Tu khabar, ki bakhshnaame ro eblaagh kard?",
+     "options": [
+      "Majles",
+      "Bank-e markazi",
+      "Saazmaan-e barnaame va budje",
+      "Vezaarat-e aamuzesh o parvaresh"
+     ],
+     "answer": 2,
+     "why": "The headline says «Saazmaan-e barnaame va budje … eblaagh kard»: the Plan and Budget Organization issued the circular.",
+     "lesson": "Majles is where new pay rules usually come from, so it is the reflex answer. A bakhshnaame, though, is an instruction from a government body to its offices, here the one that controls the budget."
+    },
+    {
+     "level": "C1",
+     "ref": "lit",
+     "q": "Dar beyt-e Haafez, «bu ke baraayad» yaani chi?",
+     "options": [
+      "Buy-e khosh miaayad",
+      "Shaayad khorshid baraayad",
+      "Hatman fardaa miaayad",
+      "Baad miaayad"
+     ],
+     "answer": 1,
+     "why": "In classical Persian «bu ke» means 'may it be that, perhaps'; baraayad is 'it rises', so: perhaps the sun will rise.",
+     "lesson": "Today bu means 'smell', so readers hear 'a scent arrives'. In older poetry bu ke expresses a hope, like modern shaayad."
+    },
+    {
+     "level": "C2",
+     "ref": "quote",
+     "q": "Sa'di naadaan raa be chi tashbih mikone?",
+     "options": [
+      "Be tabl-e ghaazi: bolandaavaaz va miyaantohi",
+      "Be table-ye attaar: khaamush va honarnamaay",
+      "Be cheraagh-e khaamush",
+      "Be derakht-e bibaar"
+     ],
+     "answer": 0,
+     "why": "The fool is the war drum, loud and hollow inside; the perfumer's box, quiet but full, is the wise man.",
+     "lesson": "Table and tabl look and sound almost the same, so readers swap the two images. Table is the perfumer's box of treasures; tabl is the empty drum."
+    }
+   ],
+   "tip": {
+    "title": "The little -i: saying 'a'",
+    "text": "Farsi has no word for 'the': a bare noun is usually definite or general. To say 'a', add -i to the end: ketaab 'book', ketaabi 'a book'. In speech people often put ye, 'one', in front instead or as well: ye ketaab, ye ketaabi."
+   },
+   "fun": {
+    "kind": "idiom",
+    "region": "general",
+    "text": "Del be daryaa zadan.",
+    "script": "دل به دریا زدن.",
+    "gloss": {
+     "del": "heart",
+     "be": "to, into",
+     "daryaa": "sea",
+     "zadan": "to strike, to throw"
+    },
+    "literal": "To throw your heart into the sea.",
+    "meaning": "To take the plunge: to go ahead with something risky after hesitating.",
+    "culture": "Iranians use it for big leaps such as moving abroad, proposing or opening a shop: «Del-o zadam be daryaa», 'I took the plunge'. The sea stands for the frightening unknown, and jumping in anyway is the courage the idiom praises."
+   }
   }
  }
 };
