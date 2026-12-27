@@ -1,4624 +1,6 @@
 /* Written by bin/ingest-day.js — don't edit by hand.
    Freshly researched days, keyed by local date. Pruned to the last 14. */
 var LINGUA_DAILY = {
- "2026-12-13": {
-  "es": {
-   "news": [
-    {
-     "topic": "Pensiones · España",
-     "source": "https://www.elconfidencialdigital.com/dinero/pensiones-smi-2027-que-queda-aprobar/202612082212291509290.html",
-     "levels": {
-      "A": {
-       "text": "En 2027 las pensiones van a subir más o menos un 3,5 %.",
-       "en": "In 2027 pensions are going to go up by about 3.5%.",
-       "gloss": {
-        "pensiones": "pensions",
-        "subir": "to go up, rise",
-        "más o menos": "more or less"
-       }
-      },
-      "B": {
-       "text": "Según las previsiones, las pensiones subirán cerca de un 3,5 % en 2027; la cifra final se sabrá el 15 de diciembre.",
-       "en": "According to forecasts, pensions will rise by around 3.5% in 2027; the final figure will be known on 15 December.",
-       "gloss": {
-        "según": "according to",
-        "previsiones": "forecasts",
-        "pensiones": "pensions",
-        "subirán": "will rise",
-        "cerca": "close, around (cerca de)",
-        "cifra": "figure, number",
-        "final": "final",
-        "sabrá": "will be known (se sabrá)",
-        "diciembre": "December"
-       }
-      },
-      "C": {
-       "text": "El Gobierno en funciones prevé aprobar por real decreto-ley la revalorización de las pensiones en cuanto el IPC de noviembre, que se publica el 15 de diciembre, fije la cifra definitiva, que rondaría el 3,5 % para las contributivas.",
-       "en": "The caretaker government plans to approve the pension uprating by royal decree-law as soon as November's CPI, published on 15 December, sets the final figure, which would be around 3.5% for contributory pensions.",
-       "gloss": {
-        "gobierno": "government",
-        "funciones": "functions (en funciones: caretaker, acting)",
-        "prevé": "plans, foresees",
-        "aprobar": "to approve",
-        "real": "royal",
-        "decreto-ley": "decree-law",
-        "revalorización": "uprating, increase in value",
-        "pensiones": "pensions",
-        "cuanto": "as soon as (en cuanto)",
-        "ipc": "CPI (consumer price index)",
-        "noviembre": "November",
-        "publica": "is published (se publica)",
-        "diciembre": "December",
-        "fije": "sets, fixes (subjunctive)",
-        "cifra": "figure",
-        "definitiva": "final, definitive",
-        "rondaría": "would be around",
-        "contributivas": "contributory (pensions)"
-       }
-      }
-     }
-    }
-   ],
-   "phrases": {
-    "A": [
-     {
-      "topic": "Asking the time and the day",
-      "situation": "At a bus stop in Mexico City",
-      "region": "México",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Disculpe, ¿qué hora es?",
-        "en": "Excuse me, what time is it?",
-        "gloss": {
-         "disculpe": "excuse me (formal)",
-         "qué": "what",
-         "hora": "hour, time"
-        }
-       },
-       {
-        "who": "Woman",
-        "text": "Son las cinco y media.",
-        "en": "It's half past five.",
-        "gloss": {
-         "media": "half"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Gracias. ¿Y el camión pasa los domingos?",
-        "en": "Thanks. And does the bus come on Sundays?",
-        "gloss": {
-         "gracias": "thanks",
-         "camión": "bus (Mexico)",
-         "pasa": "comes by, passes",
-         "domingos": "Sundays"
-        }
-       },
-       {
-        "who": "Woman",
-        "text": "Sí, pero los domingos pasa cada media hora.",
-        "en": "Yes, but on Sundays it comes every half hour.",
-        "gloss": {
-         "domingos": "Sundays",
-         "pasa": "comes by",
-         "media": "half",
-         "hora": "hour"
-        }
-       },
-       {
-        "who": "You",
-        "text": "¡Perfecto! Muchas gracias.",
-        "en": "Perfect! Thanks a lot.",
-        "gloss": {
-         "perfecto": "perfect",
-         "muchas": "many",
-         "gracias": "thanks"
-        }
-       },
-       {
-        "who": "Woman",
-        "text": "De nada, joven.",
-        "en": "You're welcome, young man.",
-        "gloss": {
-         "nada": "nothing (de nada: you're welcome)",
-         "joven": "young man (polite address)"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Buying stamps at the estanco",
-      "situation": "At a tobacconist's in Seville, which also sells stamps",
-      "region": "España",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Hola, buenas. ¿Tiene sellos?",
-        "en": "Hi there. Do you have stamps?",
-        "gloss": {
-         "hola": "hello",
-         "buenas": "hi (short for buenas tardes)",
-         "tiene": "do you have (formal)",
-         "sellos": "stamps"
-        }
-       },
-       {
-        "who": "Shopkeeper",
-        "text": "Sí. ¿Para dónde?",
-        "en": "Yes. Where to?",
-        "gloss": {
-         "dónde": "where"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Para Estados Unidos. Son tres postales.",
-        "en": "To the United States. It's three postcards.",
-        "gloss": {
-         "estados": "states",
-         "unidos": "united",
-         "postales": "postcards"
-        }
-       },
-       {
-        "who": "Shopkeeper",
-        "text": "Vale, son cuatro euros con cincuenta.",
-        "en": "OK, that's four euros fifty.",
-        "gloss": {
-         "vale": "OK (Spain)",
-         "euros": "euros",
-         "cincuenta": "fifty"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Aquí tiene. ¿Dónde está el buzón?",
-        "en": "Here you are. Where's the postbox?",
-        "gloss": {
-         "tiene": "you have (aquí tiene: here you are)",
-         "dónde": "where",
-         "buzón": "postbox, mailbox"
-        }
-       },
-       {
-        "who": "Shopkeeper",
-        "text": "Ahí fuera, a la derecha.",
-        "en": "Just outside, on the right.",
-        "gloss": {
-         "ahí": "there",
-         "fuera": "outside",
-         "derecha": "right"
-        }
-       }
-      ]
-     }
-    ],
-    "B": [
-     {
-      "topic": "Voice note: running late",
-      "situation": "You send a WhatsApp voice note to a friend waiting at a taquería in Guadalajara",
-      "region": "México",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Güey, ¿qué onda? Oye, voy tarde, el tráfico está de locos.",
-        "en": "Dude, what's up? Listen, I'm running late, the traffic is insane.",
-        "gloss": {
-         "güey": "dude (Mexico)",
-         "qué": "what",
-         "onda": "wave, vibe (¿qué onda?: what's up?)",
-         "oye": "listen, hey",
-         "voy": "I'm going",
-         "tarde": "late",
-         "tráfico": "traffic",
-         "locos": "crazy (de locos: insane)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Llego como en veinte minutos, ¿va?",
-        "en": "I'll be there in about twenty minutes, OK?",
-        "gloss": {
-         "llego": "I arrive",
-         "veinte": "twenty",
-         "minutos": "minutes",
-         "va": "OK? (Mexico, short for ¿va que va?)"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "No hay bronca, aquí te espero.",
-        "en": "No problem, I'll wait for you here.",
-        "gloss": {
-         "bronca": "problem, hassle (Mexico)",
-         "espero": "I wait"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Pero apúrale, que ya pedí los tacos.",
-        "en": "But hurry up, I've already ordered the tacos.",
-        "gloss": {
-         "apúrale": "hurry up (Mexico)",
-         "pedí": "I ordered",
-         "tacos": "tacos"
-        }
-       },
-       {
-        "who": "You",
-        "text": "¡Sale! No te los acabes todos.",
-        "en": "Deal! Don't eat them all.",
-        "gloss": {
-         "sale": "deal, OK (Mexico)",
-         "acabes": "finish (subjunctive)"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Jaja, no prometo nada.",
-        "en": "Haha, I'm not promising anything.",
-        "gloss": {
-         "jaja": "haha",
-         "prometo": "I promise",
-         "nada": "nothing, anything"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Deciding where to spend Christmas Eve",
-      "situation": "A brother and sister in Madrid talk about Nochebuena",
-      "region": "España",
-      "lines": [
-       {
-        "who": "Sister",
-        "text": "Oye, ¿este año la Nochebuena dónde la hacemos?",
-        "en": "Hey, where are we doing Christmas Eve this year?",
-        "gloss": {
-         "oye": "hey, listen",
-         "nochebuena": "Christmas Eve",
-         "dónde": "where",
-         "hacemos": "we do"
-        }
-       },
-       {
-        "who": "Brother",
-        "text": "Pues en casa de los abuelos, como siempre, ¿no?",
-        "en": "Well, at our grandparents' place, as always, right?",
-        "gloss": {
-         "pues": "well",
-         "casa": "house, home",
-         "abuelos": "grandparents"
-        }
-       },
-       {
-        "who": "Sister",
-        "text": "Ya, pero el piso es enano y somos quince.",
-        "en": "Yeah, but the flat is tiny and there are fifteen of us.",
-        "gloss": {
-         "piso": "flat, apartment (Spain)",
-         "enano": "tiny (lit. dwarf)",
-         "somos": "we are",
-         "quince": "fifteen"
-        }
-       },
-       {
-        "who": "Brother",
-        "text": "Bueno, nos apretamos un poco y listo.",
-        "en": "Well, we squeeze up a bit and that's that.",
-        "gloss": {
-         "bueno": "well, OK",
-         "apretamos": "we squeeze (nos apretamos: we squeeze up)",
-         "listo": "ready, done (y listo: and that's it)"
-        }
-       },
-       {
-        "who": "Sister",
-        "text": "Vale, pero yo llevo el turrón, que el año pasado nadie se acordó.",
-        "en": "OK, but I'm bringing the turrón, because last year nobody remembered.",
-        "gloss": {
-         "vale": "OK (Spain)",
-         "yo": "I",
-         "llevo": "I bring",
-         "turrón": "turrón (Spanish Christmas nougat)",
-         "pasado": "last, past",
-         "nadie": "nobody",
-         "acordó": "remembered (se acordó)"
-        }
-       },
-       {
-        "who": "Brother",
-        "text": "Hecho. Y yo pongo el vino.",
-        "en": "Done. And I'll bring the wine.",
-        "gloss": {
-         "hecho": "done, deal",
-         "yo": "I",
-         "pongo": "I put; I provide",
-         "vino": "wine"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   "quote": {
-    "text": "A la tarde te examinarán en el amor.",
-    "en": "In the evening you will be examined on love.",
-    "gloss": {
-     "tarde": "evening, afternoon (here: the evening of life)",
-     "examinarán": "they will examine",
-     "amor": "love"
-    },
-    "who": "San Juan de la Cruz",
-    "when": "c. 1580s (Dichos de luz y amor)",
-    "about": "The Carmelite mystic and poet wrote this among his short maxims; it says that at the end of life only how we loved will count, and it is still one of the most quoted lines in Spanish spirituality."
-   },
-   "lit": {
-    "text": "Para vivir no quiero / islas, palacios, torres. / ¡Qué alegría más alta: / vivir en los pronombres!",
-    "en": "To live I don't want / islands, palaces, towers. / What higher joy: / to live in pronouns!",
-    "gloss": {
-     "vivir": "to live",
-     "quiero": "I want",
-     "islas": "islands",
-     "palacios": "palaces",
-     "torres": "towers",
-     "qué": "what",
-     "alegría": "joy",
-     "alta": "high",
-     "pronombres": "pronouns"
-    },
-    "author": "Pedro Salinas",
-    "work": "La voz a ti debida",
-    "when": "1933",
-    "about": "Salinas, of the Generation of '27, wrote this book-length love poem in which love strips away names and possessions until only 'I' and 'you' are left; it is one of the most loved love poems in Spanish."
-   },
-   "vocab": {
-    "A": [
-     {
-      "word": "la hora",
-      "article": "la",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "hour; time (on the clock)",
-      "note": "¿Qué hora es? asks the time; ¿A qué hora…? asks when something happens.",
-      "example": "¿A qué hora pasa el camión?",
-      "exampleEn": "What time does the bus come?",
-      "exGloss": {
-       "qué": "what",
-       "hora": "time, hour",
-       "pasa": "comes by",
-       "camión": "bus (Mexico)"
-      }
-     },
-     {
-      "word": "el sello",
-      "article": "el",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "stamp (postage)",
-      "note": "Spain says el sello; in Mexico you'll also hear el timbre, and in much of Latin America la estampilla.",
-      "example": "Necesito un sello para esta postal.",
-      "exampleEn": "I need a stamp for this postcard.",
-      "exGloss": {
-       "necesito": "I need",
-       "sello": "stamp",
-       "postal": "postcard"
-      }
-     },
-     {
-      "word": "subir",
-      "pos": "verb",
-      "region": "general",
-      "ties": "news",
-      "meaning": "to go up, rise; to climb",
-      "note": "Regular -ir verb; the opposite is bajar. Subir al autobús = to get on the bus.",
-      "example": "Este año las pensiones suben un poco.",
-      "exampleEn": "This year pensions go up a little.",
-      "exGloss": {
-       "pensiones": "pensions",
-       "suben": "go up"
-      }
-     }
-    ],
-    "B": [
-     {
-      "word": "la bronca",
-      "article": "la",
-      "pos": "slang",
-      "region": "México",
-      "ties": "phrase1",
-      "meaning": "problem, hassle",
-      "note": "No hay bronca = no problem. In Spain la bronca is a telling-off or a row (echar la bronca); there people say no pasa nada.",
-      "example": "No hay bronca, te espero en la taquería.",
-      "exampleEn": "No problem, I'll wait for you at the taco place.",
-      "exGloss": {
-       "bronca": "problem",
-       "espero": "I wait",
-       "taquería": "taco restaurant"
-      }
-     },
-     {
-      "word": "apretarse",
-      "pos": "verb",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "to squeeze up, squash together",
-      "note": "Stem-changing e→ie: me aprieto, nos apretamos. Apretarse el cinturón = to tighten one's belt.",
-      "example": "Si nos apretamos un poco, cabemos todos en la mesa.",
-      "exampleEn": "If we squeeze up a bit, we all fit at the table.",
-      "exGloss": {
-       "si": "if",
-       "apretamos": "we squeeze",
-       "cabemos": "we fit",
-       "mesa": "table"
-      }
-     },
-     {
-      "word": "la previsión",
-      "article": "la",
-      "pos": "noun",
-      "region": "general",
-      "ties": "news",
-      "meaning": "forecast, projection",
-      "note": "Plural las previsiones. Also for weather: la previsión del tiempo.",
-      "example": "Según las previsiones, mi pensión subirá en enero.",
-      "exampleEn": "According to the forecasts, my pension will go up in January.",
-      "exGloss": {
-       "según": "according to",
-       "previsiones": "forecasts",
-       "pensión": "pension",
-       "subirá": "will go up",
-       "enero": "January"
-      }
-     }
-    ],
-    "C": [
-     {
-      "word": "rondar",
-      "pos": "verb",
-      "region": "general",
-      "ties": "news",
-      "meaning": "to be around, hover around (a figure)",
-      "note": "Regular. Ronda los cuarenta = he's about forty. The older sense is to roam the streets at night, as serenading students (la tuna) still do.",
-      "example": "La subida de las pensiones rondará el 3,5 %.",
-      "exampleEn": "The pension rise will be around 3.5%.",
-      "exGloss": {
-       "subida": "rise",
-       "pensiones": "pensions",
-       "rondará": "will be around"
-      }
-     },
-     {
-      "word": "examinarse",
-      "pos": "verb",
-      "region": "general",
-      "ties": "quote",
-      "meaning": "to take an exam (examinar: to examine)",
-      "note": "In Spain examinarse de algo = to sit an exam in something; in Mexico people more often say presentar un examen.",
-      "example": "Mañana me examino del carné de conducir.",
-      "exampleEn": "Tomorrow I'm taking my driving test.",
-      "exGloss": {
-       "examino": "I take an exam",
-       "carné": "licence, card",
-       "conducir": "to drive"
-      }
-     },
-     {
-      "word": "la alegría",
-      "article": "la",
-      "pos": "noun",
-      "region": "general",
-      "ties": "lit",
-      "meaning": "joy, happiness",
-      "note": "¡Qué alegría! = how lovely! (on seeing someone or hearing good news). Adjective: alegre.",
-      "example": "¡Qué alegría verte por aquí!",
-      "exampleEn": "How lovely to see you here!",
-      "exGloss": {
-       "qué": "what, how",
-       "alegría": "joy",
-       "verte": "to see you"
-      }
-     }
-    ]
-   },
-   "quiz": [
-    {
-     "level": "A1",
-     "ref": "phrase1",
-     "q": "At the bus stop, the woman says «Son las cinco y media». What time is it?",
-     "options": [
-      "5:15",
-      "6:30",
-      "5:30",
-      "7:05"
-     ],
-     "answer": 2,
-     "why": "«Cinco» is five and «y media» is 'and a half', so it's half past five.",
-     "lesson": "«Media» and «cuarto» both split the hour; «y cuarto» would be quarter past, and learners who half-remember the pair often pick 5:15."
-    },
-    {
-     "level": "A2",
-     "ref": "news",
-     "q": "The headline says pensions «van a subir». What will happen to them?",
-     "options": [
-      "They will go down",
-      "They will go up",
-      "They will stay the same",
-      "They will be stopped"
-     ],
-     "answer": 1,
-     "why": "«Subir» means to go up; «van a subir» is 'are going to go up'.",
-     "lesson": "«Van» comes from ir, 'to go', and some readers think of something leaving or ending; ir a + infinitive is simply the everyday future."
-    },
-    {
-     "level": "B1",
-     "ref": "phrase1",
-     "q": "En la nota de voz, el amigo dice «No hay bronca». ¿Qué quiere decir?",
-     "options": [
-      "Hay un problema serio",
-      "Está enfadado",
-      "No pasa nada",
-      "Ya no quedan tacos"
-     ],
-     "answer": 2,
-     "why": "En México «bronca» es 'problema', así que «no hay bronca» significa 'no pasa nada, tranquilo'.",
-     "lesson": "En España «bronca» es una pelea o una regañina, y por eso parece que el amigo está enfadado; en México la palabra solo significa 'problema'."
-    },
-    {
-     "level": "B2",
-     "ref": "vocab2",
-     "q": "«Si nos apretamos un poco, cabemos todos.» ¿Qué significa «apretarse» aquí?",
-     "options": [
-      "Darse prisa",
-      "Ponerse más juntos para dejar sitio",
-      "Abrazarse",
-      "Gastar menos dinero"
-     ],
-     "answer": 1,
-     "why": "«Apretarse» es juntarse físicamente para que quepa más gente.",
-     "lesson": "La expresión «apretarse el cinturón» habla de ahorrar, y eso empuja a pensar en dinero; sin «el cinturón», el verbo es puramente físico."
-    },
-    {
-     "level": "C1",
-     "ref": "news",
-     "q": "Según el titular, ¿qué hace falta para fijar la cifra definitiva de la subida?",
-     "options": [
-      "El dato del IPC de noviembre",
-      "La investidura de un nuevo presidente",
-      "Un acuerdo con los sindicatos",
-      "La aprobación de los presupuestos"
-     ],
-     "answer": 0,
-     "why": "El titular dice que se aprobará «en cuanto el IPC de noviembre […] fije la cifra definitiva».",
-     "lesson": "Con un Gobierno «en funciones», es fácil suponer que todo espera al nuevo presidente; pero «en cuanto» + subjuntivo ata la decisión a un dato estadístico, no a la política."
-    },
-    {
-     "level": "C2",
-     "ref": "lit",
-     "q": "En los versos de Salinas, «vivir en los pronombres» significa sobre todo…",
-     "options": [
-      "Vivir rodeado de lujo",
-      "Hablar con una gramática perfecta",
-      "Vivir solo, sin nadie",
-      "Vivir el amor como un simple 'yo' y 'tú', sin nada más"
-     ],
-     "answer": 3,
-     "why": "Salinas rechaza islas, palacios y torres: la alegría más alta es el amor reducido al 'yo' y al 'tú'.",
-     "lesson": "«Pronombres» suena a clase de gramática y empuja a una lectura literal; en La voz a ti debida es la imagen de un amor desnudo de nombres, cargos y cosas."
-    }
-   ],
-   "tip": {
-    "title": "Lo + adjective: 'the … thing'",
-    "text": "Put lo before a masculine singular adjective and it becomes an idea: lo bueno (the good thing), lo raro (the strange part). Lo bueno es que no llueve = The good thing is it isn't raining. With que it means 'how': No sabes lo cansada que estoy = You don't know how tired I am — and here the adjective agrees with the person."
-   },
-   "fun": {
-    "kind": "idiom",
-    "region": "España",
-    "text": "Tirar la casa por la ventana.",
-    "gloss": {
-     "tirar": "to throw",
-     "casa": "house",
-     "ventana": "window"
-    },
-    "literal": "To throw the house out of the window.",
-    "meaning": "To splash out, spend lavishly on a celebration.",
-    "culture": "You hear it constantly in December, when Spanish families splash out on seafood, turrón and lottery tickets. A popular explanation links it to lottery winners who threw their old furniture out to make room for the new."
-   }
-  },
-  "de": {
-   "news": [
-    {
-     "topic": "Verkehr · Bayern",
-     "source": "https://beg.bahnland-bayern.de/de/pressemitteilungen/Fahrplanwechsel-im-Bahnland-Bayern-Das-aendert-sich-im-Fahrplanjahr-2027",
-     "levels": {
-      "A": {
-       "text": "Heute gibt es in Bayern einen neuen Fahrplan für die Züge.",
-       "en": "Today there is a new timetable for the trains in Bavaria.",
-       "gloss": {
-        "gibt": "gives (es gibt: there is)",
-        "fahrplan": "timetable",
-        "züge": "trains"
-       }
-      },
-      "B": {
-       "text": "Am Sonntag hat in Bayern der neue Fahrplan begonnen, und auf der Linie RB 42 fahren nun erstmals regelmäßig Wasserstoffzüge.",
-       "en": "On Sunday the new timetable began in Bavaria, and on the RB 42 line hydrogen trains now run regularly for the first time.",
-       "gloss": {
-        "sonntag": "Sunday",
-        "fahrplan": "timetable",
-        "begonnen": "begun",
-        "linie": "line",
-        "rb": "RB (Regionalbahn, regional train)",
-        "fahren": "run, travel",
-        "nun": "now",
-        "erstmals": "for the first time",
-        "regelmäßig": "regularly",
-        "wasserstoffzüge": "hydrogen trains"
-       }
-      },
-      "C": {
-       "text": "Mit dem Fahrplanwechsel am Sonntag fahren laut der Bayerischen Eisenbahngesellschaft auf der Linie RB 42 erstmals regelmäßig Wasserstoffzüge, während im Oberland ein neuer Verkehrsvertrag das bisherige Angebot unverändert fortschreibt.",
-       "en": "With Sunday's timetable change, hydrogen trains run regularly on the RB 42 line for the first time, according to the Bavarian Railway Company, while in the Oberland a new transport contract continues the existing service unchanged.",
-       "gloss": {
-        "fahrplanwechsel": "timetable change",
-        "sonntag": "Sunday",
-        "fahren": "run",
-        "laut": "according to",
-        "eisenbahngesellschaft": "railway company",
-        "linie": "line",
-        "rb": "RB (Regionalbahn, regional train)",
-        "erstmals": "for the first time",
-        "regelmäßig": "regularly",
-        "wasserstoffzüge": "hydrogen trains",
-        "verkehrsvertrag": "transport contract",
-        "bisherige": "existing, previous",
-        "angebot": "service, offer",
-        "unverändert": "unchanged",
-        "fortschreibt": "continues, carries forward",
-        "neuer": "new"
-       }
-      }
-     }
-    }
-   ],
-   "phrases": {
-    "A": [
-     {
-      "topic": "Talking about your family",
-      "situation": "Chatting with your landlady on the stairs in Rosenheim",
-      "region": "Bayern",
-      "lines": [
-       {
-        "who": "Landlady",
-        "text": "Grüß Gott! Haben Sie Kinder?",
-        "en": "Hello! Do you have children?",
-        "gloss": {
-         "grüß": "greet (Grüß Gott: hello, southern)",
-         "gott": "God",
-         "kinder": "children"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ja, zwei: einen Sohn und eine Tochter.",
-        "en": "Yes, two: a son and a daughter.",
-        "gloss": {
-         "ja": "yes",
-         "sohn": "son",
-         "tochter": "daughter"
-        }
-       },
-       {
-        "who": "Landlady",
-        "text": "Mei, schön! Wie alt sind sie?",
-        "en": "Oh, lovely! How old are they?",
-        "gloss": {
-         "mei": "oh my (Bavarian)",
-         "schön": "nice, lovely",
-         "alt": "old"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Der Bub ist sieben, das Madl ist vier.",
-        "en": "The boy is seven, the girl is four.",
-        "gloss": {
-         "bub": "boy (southern German)",
-         "sieben": "seven",
-         "madl": "girl (Bavarian)"
-        }
-       },
-       {
-        "who": "Landlady",
-        "text": "Meine Enkel sind auch so klein.",
-        "en": "My grandchildren are that little too.",
-        "gloss": {
-         "enkel": "grandchildren",
-         "klein": "small, little"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Days and times: arranging to meet",
-      "situation": "Making a date with a new acquaintance in Graz",
-      "region": "Österreich",
-      "lines": [
-       {
-        "who": "Friend",
-        "text": "Hast du am Donnerstag Zeit?",
-        "en": "Are you free on Thursday?",
-        "gloss": {
-         "hast": "have",
-         "donnerstag": "Thursday",
-         "zeit": "time"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Am Donnerstag nicht, aber am Freitag schon.",
-        "en": "Not on Thursday, but on Friday, yes.",
-        "gloss": {
-         "donnerstag": "Thursday",
-         "freitag": "Friday"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Passt! Um wie viel Uhr?",
-        "en": "Great! What time?",
-        "gloss": {
-         "passt": "fits (passt!: OK, great)",
-         "viel": "much",
-         "uhr": "o'clock, clock"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Um halb sieben beim Hauptplatz?",
-        "en": "At half past six at the main square?",
-        "gloss": {
-         "halb": "half",
-         "sieben": "seven",
-         "hauptplatz": "main square"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Super, dann bis Freitag. Baba!",
-        "en": "Great, see you Friday then. Bye!",
-        "gloss": {
-         "super": "great",
-         "freitag": "Friday",
-         "baba": "bye (Austrian, casual)"
-        }
-       }
-      ]
-     }
-    ],
-    "B": [
-     {
-      "topic": "Complaining politely in a restaurant",
-      "situation": "Your roast pork arrives lukewarm at a Munich Wirtshaus",
-      "region": "Bayern",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Entschuldigung, der Schweinsbraten is leider a bissl kalt.",
-        "en": "Excuse me, the roast pork is a bit cold, I'm afraid.",
-        "gloss": {
-         "entschuldigung": "excuse me",
-         "schweinsbraten": "roast pork",
-         "is": "is (Bavarian)",
-         "leider": "unfortunately",
-         "a": "a (Bavarian)",
-         "bissl": "bit (Bavarian)",
-         "kalt": "cold"
-        }
-       },
-       {
-        "who": "Waitress",
-        "text": "Ach geh, wirklich? Des tut ma leid.",
-        "en": "Oh no, really? I'm sorry.",
-        "gloss": {
-         "ach": "oh",
-         "geh": "go (ach geh: oh come on, really?)",
-         "wirklich": "really",
-         "des": "that (Bavarian)",
-         "tut": "does",
-         "ma": "me (Bavarian for mir)",
-         "leid": "sorrow (tut mir leid: I'm sorry)"
-        }
-       },
-       {
-        "who": "Waitress",
-        "text": "Soll i Eahna an neuen bringen?",
-        "en": "Shall I bring you a new one?",
-        "gloss": {
-         "soll": "shall",
-         "i": "I (Bavarian)",
-         "eahna": "you (formal, Bavarian for Ihnen)",
-         "an": "a (Bavarian for einen)",
-         "bringen": "bring"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ja, des wär super, danke. Und vielleicht no a Soß dazu?",
-        "en": "Yes, that would be great, thanks. And maybe some more gravy with it?",
-        "gloss": {
-         "ja": "yes",
-         "des": "that (Bavarian)",
-         "wär": "would be",
-         "super": "great",
-         "danke": "thanks",
-         "vielleicht": "maybe",
-         "no": "more, still (Bavarian for noch)",
-         "a": "a (Bavarian)",
-         "soß": "sauce, gravy (Bavarian for Soße)",
-         "dazu": "with it"
-        }
-       },
-       {
-        "who": "Waitress",
-        "text": "Freilich, kommt sofort. Und des Bier geht aufs Haus.",
-        "en": "Of course, coming right up. And the beer is on the house.",
-        "gloss": {
-         "freilich": "of course (Bavarian)",
-         "kommt": "comes",
-         "sofort": "right away",
-         "des": "the, that (Bavarian)",
-         "bier": "beer",
-         "geht": "goes",
-         "aufs": "on the",
-         "haus": "house"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Mei, des is aber nett!",
-        "en": "Oh, that's really kind!",
-        "gloss": {
-         "mei": "oh my (Bavarian)",
-         "des": "that (Bavarian)",
-         "is": "is (Bavarian)",
-         "nett": "kind, nice"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Giving opinions about a film",
-      "situation": "Leaving a cinema in Vienna with a friend",
-      "region": "Österreich",
-      "lines": [
-       {
-        "who": "Friend",
-        "text": "Und, wie hat er dir gefallen?",
-        "en": "So, how did you like it?",
-        "gloss": {
-         "gefallen": "pleased (wie hat er dir gefallen: how did you like it)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ehrlich gesagt, der Anfang war ur fad.",
-        "en": "To be honest, the beginning was super boring.",
-        "gloss": {
-         "ehrlich": "honestly",
-         "gesagt": "said",
-         "anfang": "beginning",
-         "ur": "really, super (Austrian slang)",
-         "fad": "boring (Austrian)"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Echt? Ich fand ihn eigentlich voll spannend.",
-        "en": "Really? I actually found it really gripping.",
-        "gloss": {
-         "echt": "really",
-         "fand": "found",
-         "ihn": "him, it",
-         "eigentlich": "actually",
-         "voll": "totally (colloquial)",
-         "spannend": "exciting, gripping"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Na ja, das Ende war eh gut, das geb ich zu.",
-        "en": "Well, the ending was good anyway, I'll admit that.",
-        "gloss": {
-         "na": "well",
-         "ja": "yes (na ja: well)",
-         "ende": "ending",
-         "eh": "anyway (Austrian)",
-         "gut": "good",
-         "geb": "give (zugeben: admit)"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Siehst du! Nächstes Mal suchst aber du den Film aus.",
-        "en": "See! But next time you pick the film.",
-        "gloss": {
-         "siehst": "see",
-         "nächstes": "next",
-         "mal": "time",
-         "suchst": "look (aussuchen: choose)",
-         "film": "film"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Abgemacht!",
-        "en": "Deal!",
-        "gloss": {
-         "abgemacht": "agreed, deal"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   "quote": {
-    "text": "Die Politik bedeutet ein starkes langsames Bohren von harten Brettern mit Leidenschaft und Augenmaß zugleich.",
-    "en": "Politics means a strong, slow boring of hard boards, with passion and a sense of proportion at the same time.",
-    "gloss": {
-     "politik": "politics",
-     "bedeutet": "means",
-     "starkes": "strong",
-     "langsames": "slow",
-     "bohren": "boring, drilling",
-     "harten": "hard",
-     "brettern": "boards, planks",
-     "leidenschaft": "passion",
-     "augenmaß": "sense of proportion, judgement",
-     "zugleich": "at the same time"
-    },
-    "who": "Max Weber",
-    "when": "1919",
-    "about": "The sociologist closed his Munich lecture 'Politik als Beruf' with this line; 'dicke Bretter bohren' has since become the standard German phrase for patient, unglamorous political work."
-   },
-   "lit": {
-    "text": "Spieglein, Spieglein an der Wand, / wer ist die Schönste im ganzen Land?",
-    "en": "Mirror, mirror on the wall, / who is the fairest in all the land?",
-    "gloss": {
-     "spieglein": "little mirror",
-     "wand": "wall",
-     "wer": "who",
-     "schönste": "most beautiful, fairest",
-     "ganzen": "whole",
-     "land": "land, country"
-    },
-    "author": "Brüder Grimm (Jacob and Wilhelm Grimm)",
-    "work": "Schneewittchen (Kinder- und Hausmärchen)",
-    "when": "1812",
-    "about": "The queen's question to her magic mirror in the Grimms' 'Snow White' is probably the best-known rhyme in German, and the brothers' fairy-tale collection is still read to almost every German-speaking child."
-   },
-   "vocab": {
-    "A": [
-     {
-      "word": "der Enkel",
-      "article": "der",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "grandson; (plural) grandchildren",
-      "note": "Plural die Enkel. Granddaughter = die Enkelin; die Enkelkinder = grandchildren in general.",
-      "example": "Am Sonntag kommen meine Enkel zum Mittagessen.",
-      "exampleEn": "On Sunday my grandchildren are coming for lunch.",
-      "exGloss": {
-       "sonntag": "Sunday",
-       "kommen": "come",
-       "enkel": "grandchildren",
-       "mittagessen": "lunch"
-      }
-     },
-     {
-      "word": "Baba!",
-      "pos": "interjection",
-      "region": "Österreich",
-      "ties": "phrase2",
-      "meaning": "Bye! (casual)",
-      "note": "Austrian, especially Viennese, for friends and family. Standard German: Tschüss!; in Bavaria: Pfiat di! or Servus!",
-      "example": "Bis Freitag dann, baba!",
-      "exampleEn": "See you Friday then, bye!",
-      "exGloss": {
-       "freitag": "Friday",
-       "baba": "bye (Austrian)"
-      }
-     },
-     {
-      "word": "der Fahrplan",
-      "article": "der",
-      "pos": "noun",
-      "region": "general",
-      "ties": "news",
-      "meaning": "timetable (trains, buses)",
-      "note": "Plural die Fahrpläne. Der Fahrplanwechsel = the yearly timetable change in December.",
-      "example": "Ich schaue schnell auf den Fahrplan: Der Zug kommt um acht.",
-      "exampleEn": "I'll quickly check the timetable: the train comes at eight.",
-      "exGloss": {
-       "schaue": "look",
-       "schnell": "quickly",
-       "fahrplan": "timetable",
-       "zug": "train",
-       "kommt": "comes",
-       "acht": "eight"
-      }
-     }
-    ],
-    "B": [
-     {
-      "word": "freilich",
-      "pos": "adverb",
-      "region": "Bayern",
-      "ties": "phrase1",
-      "meaning": "of course, sure",
-      "note": "Very Bavarian, often shortened to freili; standard German says natürlich or klar. In northern written German it means 'admittedly'.",
-      "example": "Magst no a Bier? – Freilich!",
-      "exampleEn": "Want another beer? – Sure!",
-      "exGloss": {
-       "magst": "do you want (Bavarian)",
-       "no": "another, more (Bavarian)",
-       "a": "a (Bavarian)",
-       "bier": "beer",
-       "freilich": "of course"
-      }
-     },
-     {
-      "word": "fad",
-      "pos": "adjective",
-      "region": "Österreich",
-      "ties": "phrase2",
-      "meaning": "boring, dull",
-      "note": "Austrian and Bavarian; standard German: langweilig. Mir is fad = I'm bored. Elsewhere fade means bland food.",
-      "example": "Der Film war so fad, ich bin fast eingeschlafen.",
-      "exampleEn": "The film was so boring I almost fell asleep.",
-      "exGloss": {
-       "film": "film",
-       "fad": "boring",
-       "fast": "almost",
-       "eingeschlafen": "fallen asleep",
-       "bin": "am"
-      }
-     },
-     {
-      "word": "erstmals",
-      "pos": "adverb",
-      "region": "general",
-      "ties": "news",
-      "meaning": "for the first time",
-      "note": "A little formal, typical of news; in speech people say zum ersten Mal.",
-      "example": "Heuer fahre ich erstmals mit dem Zug in den Skiurlaub.",
-      "exampleEn": "This year I'm going on a ski holiday by train for the first time.",
-      "exGloss": {
-       "heuer": "this year (southern)",
-       "fahre": "travel, go",
-       "erstmals": "for the first time",
-       "zug": "train",
-       "skiurlaub": "ski holiday"
-      }
-     }
-    ],
-    "C": [
-     {
-      "word": "unverändert",
-      "pos": "adjective",
-      "region": "general",
-      "ties": "news",
-      "meaning": "unchanged",
-      "note": "Common in news and weather reports: Die Preise bleiben unverändert.",
-      "example": "Am Wochenende bleibt das Wetter unverändert grau.",
-      "exampleEn": "At the weekend the weather stays grey, unchanged.",
-      "exGloss": {
-       "wochenende": "weekend",
-       "bleibt": "stays",
-       "wetter": "weather",
-       "unverändert": "unchanged",
-       "grau": "grey"
-      }
-     },
-     {
-      "word": "dicke Bretter bohren",
-      "pos": "idiom",
-      "region": "general",
-      "ties": "quote",
-      "meaning": "to tackle a long, hard job patiently",
-      "note": "Grew out of Weber's 'Bohren von harten Brettern'; today people say dicke (thick) Bretter far more often than harte.",
-      "example": "Bei der Rentenreform muss die Regierung dicke Bretter bohren.",
-      "exampleEn": "With pension reform the government has a long, hard slog ahead.",
-      "exGloss": {
-       "rentenreform": "pension reform",
-       "regierung": "government",
-       "dicke": "thick",
-       "bretter": "boards",
-       "bohren": "drill, bore"
-      }
-     },
-     {
-      "word": "das Spieglein",
-      "article": "das",
-      "pos": "noun",
-      "region": "general",
-      "ties": "lit",
-      "meaning": "little mirror",
-      "note": "Diminutive of der Spiegel with -lein, which sounds fairy-tale or old-fashioned now; everyday speech uses der kleine Spiegel or Spiegelchen. All -lein and -chen words are neuter.",
-      "example": "Oma hat immer ein Spieglein in der Handtasche.",
-      "exampleEn": "Grandma always has a little mirror in her handbag.",
-      "exGloss": {
-       "oma": "grandma",
-       "spieglein": "little mirror",
-       "handtasche": "handbag"
-      }
-     }
-    ]
-   },
-   "quiz": [
-    {
-     "level": "A1",
-     "ref": "phrase2",
-     "q": "In the Graz scene, they agree to meet «um halb sieben». What time is that?",
-     "options": [
-      "7:30",
-      "6:30",
-      "6:00",
-      "7:00"
-     ],
-     "answer": 1,
-     "why": "Halb sieben means halfway to seven, so 6:30.",
-     "lesson": "In British English 'half seven' means 7:30, so English speakers jump an hour ahead; German counts the half towards the coming hour."
-    },
-    {
-     "level": "A2",
-     "ref": "news",
-     "q": "The headline says «einen neuen Fahrplan für die Züge». What is new?",
-     "options": [
-      "A station",
-      "A ticket price",
-      "A timetable",
-      "A train to Austria"
-     ],
-     "answer": 2,
-     "why": "Fahrplan is a timetable: fahren (travel) + Plan (plan, schedule).",
-     "lesson": "Fahr- reminds English speakers of 'fare', so a ticket price looks likely; the -plan part tells you it's the schedule."
-    },
-    {
-     "level": "B1",
-     "ref": "phrase1",
-     "q": "Die Kellnerin sagt «Des Bier geht aufs Haus». Was bedeutet das?",
-     "options": [
-      "Das Bier wird nach Hause geliefert",
-      "Der Gast muss das Bier nicht bezahlen",
-      "Das Bier ist aus",
-      "Das Bier ist hausgebraut"
-     ],
-     "answer": 1,
-     "why": "«Etwas geht aufs Haus» heißt: Das Lokal zahlt, es ist gratis.",
-     "lesson": "«Haus» klingt nach 'nach Hause' oder 'Hausbier'; gemeint ist aber das Gasthaus, das die Rechnung übernimmt."
-    },
-    {
-     "level": "B2",
-     "ref": "vocab2",
-     "q": "Jemand in Wien sagt: «Mir is so fad.» Was meint die Person?",
-     "options": [
-      "Mir ist schlecht",
-      "Ich bin müde",
-      "Das Essen schmeckt nach nichts",
-      "Mir ist langweilig"
-     ],
-     "answer": 3,
-     "why": "In Österreich und Bayern heißt «fad» langweilig; «mir is fad» = ich langweile mich.",
-     "lesson": "Im Hochdeutschen beschreibt «fade» Essen ohne Geschmack, deshalb lockt diese Antwort; bei Menschen, Filmen und Abenden meint der Süden aber langweilig."
-    },
-    {
-     "level": "C1",
-     "ref": "news",
-     "q": "Was ändert sich laut der Meldung im Oberland?",
-     "options": [
-      "Ein neuer Vertrag, aber das Angebot bleibt gleich",
-      "Die Züge fahren seltener",
-      "Dort fahren jetzt Wasserstoffzüge",
-      "Die Strecke wird geschlossen"
-     ],
-     "answer": 0,
-     "why": "Ein neuer Verkehrsvertrag «schreibt das bisherige Angebot unverändert fort»: neuer Vertrag, gleiches Angebot.",
-     "lesson": "Weil im selben Satz von Wasserstoffzügen die Rede ist, überträgt man die Neuerung leicht aufs Oberland; «während» stellt die beiden Fälle aber einander gegenüber."
-    },
-    {
-     "level": "C2",
-     "ref": "quote",
-     "q": "Was meint Weber mit «Augenmaß» in seinem Satz über die Politik?",
-     "options": [
-      "Gutes Sehvermögen",
-      "Den Sinn für das richtige Maß und die Wirklichkeit",
-      "Misstrauen gegenüber Gegnern",
-      "Schnelle Entscheidungen"
-     ],
-     "answer": 1,
-     "why": "Augenmaß ist das Gefühl für Proportionen: Leidenschaft allein genügt nicht, es braucht nüchternes Urteil.",
-     "lesson": "Im Wort steckt «Auge», darum denkt man ans Sehen; gemeint ist die Fähigkeit, Dinge realistisch abzuwägen, als Gegengewicht zur Leidenschaft."
-    }
-   ],
-   "tip": {
-    "title": "Um … zu: 'in order to'",
-    "text": "To say why you do something, use um … zu with the infinitive at the very end: Ich spare, um ein Auto zu kaufen. With separable verbs zu slips inside: um früh aufzustehen. If the two parts have different subjects, switch to damit: Ich spare, damit meine Tochter studieren kann."
-   },
-   "fun": {
-    "kind": "joke",
-    "region": "general",
-    "text": "Was sagt der große Stift zum kleinen Stift? – Wachs mal, Stift!",
-    "gloss": {
-     "was": "what",
-     "sagt": "says",
-     "große": "big",
-     "stift": "pencil; (slang) kid, apprentice",
-     "kleinen": "little",
-     "wachs": "grow",
-     "mal": "(softening particle)"
-    },
-    "literal": "What does the big pencil say to the little pencil? – Grow up a bit, pencil!",
-    "meaning": "A pun: «Wachs mal, Stift!» sounds exactly like «Wachsmalstift», a wax crayon.",
-    "culture": "A classic playground joke in Germany, Austria and Switzerland: every kindergarten child has a box of Wachsmalstifte, so the pun works for all ages. «Stift» is also old slang for a youngster or an apprentice."
-   }
-  },
-  "it": {
-   "news": [
-    {
-     "topic": "Fisco · Italia",
-     "source": "https://www.laleggepertutti.it/857759_irpef-giovani-il-mef-propone-un-taglio-del-30-dellimponibile",
-     "levels": {
-      "A": {
-       "text": "Il governo vuole meno tasse per i giovani con un lavoro fisso.",
-       "en": "The government wants lower taxes for young people with a permanent job.",
-       "gloss": {
-        "governo": "government",
-        "vuole": "wants",
-        "meno": "less, fewer",
-        "tasse": "taxes",
-        "giovani": "young people",
-        "lavoro": "job, work",
-        "fisso": "fixed, permanent"
-       }
-      },
-      "B": {
-       "text": "Il ministero dell'Economia ha proposto un taglio dell'Irpef per gli under 30 assunti a tempo indeterminato.",
-       "en": "The Ministry of Economy has proposed an income-tax cut for under-30s hired on permanent contracts.",
-       "gloss": {
-        "ministero": "ministry",
-        "economia": "economy",
-        "proposto": "proposed",
-        "taglio": "cut",
-        "irpef": "Irpef (Italian personal income tax)",
-        "under": "under (under 30: people under thirty)",
-        "assunti": "hired",
-        "tempo": "time",
-        "indeterminato": "indefinite (a tempo indeterminato: permanent)"
-       }
-      },
-      "C": {
-       "text": "Il Mef ha riscritto lo sconto fiscale per i giovani: l'imponibile Irpef scenderebbe del 30% per gli under 30 assunti a tempo indeterminato nel 2026 e nel 2027, con un reddito fino a 40mila euro.",
-       "en": "The Economy Ministry has rewritten the tax break for young people: taxable income for Irpef would fall by 30% for under-30s hired on permanent contracts in 2026 and 2027, with an income of up to 40,000 euros.",
-       "gloss": {
-        "mef": "Mef (Ministry of Economy and Finance)",
-        "riscritto": "rewritten",
-        "sconto": "discount, break",
-        "fiscale": "tax, fiscal",
-        "giovani": "young people",
-        "imponibile": "taxable income",
-        "irpef": "Irpef (personal income tax)",
-        "scenderebbe": "would fall",
-        "under": "under (under 30: under-thirties)",
-        "assunti": "hired",
-        "tempo": "time",
-        "indeterminato": "indefinite (a tempo indeterminato: permanent)",
-        "reddito": "income",
-        "fino": "up to (fino a)",
-        "mila": "thousand",
-        "euro": "euros"
-       }
-      }
-     }
-    }
-   ],
-   "phrases": {
-    "A": [
-     {
-      "topic": "Hotel check-in",
-      "situation": "Arriving at a small hotel in Bologna",
-      "region": "Italia",
-      "lines": [
-       {
-        "who": "Receptionist",
-        "text": "Buonasera! Ha una prenotazione?",
-        "en": "Good evening! Do you have a booking?",
-        "gloss": {
-         "buonasera": "good evening",
-         "prenotazione": "booking, reservation"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Sì, a nome Miller, per due notti.",
-        "en": "Yes, under the name Miller, for two nights.",
-        "gloss": {
-         "sì": "yes",
-         "nome": "name",
-         "due": "two",
-         "notti": "nights"
-        }
-       },
-       {
-        "who": "Receptionist",
-        "text": "Perfetto. Un documento, per favore.",
-        "en": "Perfect. Some ID, please.",
-        "gloss": {
-         "perfetto": "perfect",
-         "documento": "ID document",
-         "favore": "favour (per favore: please)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ecco il passaporto. A che ora è la colazione?",
-        "en": "Here's my passport. What time is breakfast?",
-        "gloss": {
-         "ecco": "here is",
-         "passaporto": "passport",
-         "ora": "hour, time",
-         "colazione": "breakfast"
-        }
-       },
-       {
-        "who": "Receptionist",
-        "text": "Dalle sette alle dieci. Ecco la chiave: camera dodici.",
-        "en": "From seven to ten. Here's the key: room twelve.",
-        "gloss": {
-         "dalle": "from the",
-         "sette": "seven",
-         "alle": "to the",
-         "dieci": "ten",
-         "ecco": "here is",
-         "chiave": "key",
-         "camera": "room",
-         "dodici": "twelve"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Buying roast chestnuts: paying and numbers",
-      "situation": "At a street stall in Naples on a cold evening",
-      "region": "Italia (Napoli)",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Buonasera, quanto costa un cartoccio?",
-        "en": "Good evening, how much is a paper cone?",
-        "gloss": {
-         "buonasera": "good evening",
-         "quanto": "how much",
-         "costa": "costs",
-         "cartoccio": "paper cone (of chestnuts)"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "Tre euro quello piccolo, cinque quello grande.",
-        "en": "Three euros the small one, five the big one.",
-        "gloss": {
-         "tre": "three",
-         "euro": "euros",
-         "quello": "that one",
-         "piccolo": "small",
-         "cinque": "five",
-         "grande": "big"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Uno grande, per favore.",
-        "en": "A big one, please.",
-        "gloss": {
-         "grande": "big",
-         "favore": "favour (per favore: please)"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "Ecco qua, sono caldissime!",
-        "en": "Here you go, they're piping hot!",
-        "gloss": {
-         "ecco": "here is",
-         "qua": "here",
-         "caldissime": "very hot"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ho solo venti euro, va bene?",
-        "en": "I've only got twenty euros, is that OK?",
-        "gloss": {
-         "ho": "I have",
-         "solo": "only",
-         "venti": "twenty",
-         "euro": "euros",
-         "va": "goes (va bene: OK)",
-         "bene": "well"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "Nessun problema. Quindici di resto.",
-        "en": "No problem. Fifteen change.",
-        "gloss": {
-         "nessun": "no",
-         "problema": "problem",
-         "quindici": "fifteen",
-         "resto": "change (money back)"
-        }
-       }
-      ]
-     }
-    ],
-    "B": [
-     {
-      "topic": "Giving opinions about a TV series",
-      "situation": "Two colleagues chat on Monday morning in a Milan office",
-      "region": "Italia",
-      "lines": [
-       {
-        "who": "Giulia",
-        "text": "Allora, hai visto l'ultima puntata?",
-        "en": "So, did you see the last episode?",
-        "gloss": {
-         "allora": "so, well",
-         "hai": "you have",
-         "visto": "seen",
-         "ultima": "last",
-         "puntata": "episode"
-        }
-       },
-       {
-        "who": "Marco",
-        "text": "Sì, ma boh, secondo me il finale non ha senso.",
-        "en": "Yes, but I dunno, if you ask me the ending makes no sense.",
-        "gloss": {
-         "sì": "yes",
-         "boh": "dunno, meh",
-         "secondo": "according to (secondo me: in my opinion)",
-         "finale": "ending",
-         "senso": "sense",
-         "me": "me"
-        }
-       },
-       {
-        "who": "Giulia",
-        "text": "Dai, ma che dici? È stato pazzesco!",
-        "en": "Come on, what are you talking about? It was amazing!",
-        "gloss": {
-         "dai": "come on",
-         "dici": "you say",
-         "stato": "been",
-         "pazzesco": "crazy, amazing"
-        }
-       },
-       {
-        "who": "Marco",
-        "text": "Mah, troppo prevedibile. L'avevo capito dalla prima stagione.",
-        "en": "Meh, too predictable. I'd guessed it since the first season.",
-        "gloss": {
-         "mah": "meh, well",
-         "troppo": "too",
-         "prevedibile": "predictable",
-         "avevo": "I had",
-         "capito": "understood",
-         "dalla": "from the",
-         "prima": "first",
-         "stagione": "season"
-        }
-       },
-       {
-        "who": "Giulia",
-        "text": "Vabbè, sei il solito critico.",
-        "en": "Oh well, you're the usual critic.",
-        "gloss": {
-         "vabbè": "oh well, fine",
-         "sei": "you are",
-         "solito": "usual",
-         "critico": "critic"
-        }
-       },
-       {
-        "who": "Marco",
-        "text": "Comunque la musica era bellissima, questo sì.",
-        "en": "Anyway, the music was beautiful, I'll give you that.",
-        "gloss": {
-         "comunque": "anyway",
-         "musica": "music",
-         "era": "was",
-         "bellissima": "very beautiful",
-         "sì": "yes (questo sì: that much is true)"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "At the doctor's",
-      "situation": "Seeing your GP (medico di base) about a cough that won't go away",
-      "region": "Italia",
-      "lines": [
-       {
-        "who": "Doctor",
-        "text": "Allora, cosa ci porta qui?",
-        "en": "So, what brings you here?",
-        "gloss": {
-         "allora": "so",
-         "cosa": "what",
-         "porta": "brings",
-         "qui": "here"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ho una tosse che non mi passa da una settimana.",
-        "en": "I've had a cough that won't go away for a week.",
-        "gloss": {
-         "ho": "I have",
-         "tosse": "cough",
-         "passa": "goes away",
-         "settimana": "week"
-        }
-       },
-       {
-        "who": "Doctor",
-        "text": "E la febbre?",
-        "en": "And any fever?",
-        "gloss": {
-         "febbre": "fever"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Un po', ieri sera avevo trentotto.",
-        "en": "A bit, last night I had thirty-eight.",
-        "gloss": {
-         "po": "bit (un po': a bit)",
-         "ieri": "yesterday",
-         "sera": "evening",
-         "avevo": "I had",
-         "trentotto": "thirty-eight"
-        }
-       },
-       {
-        "who": "Doctor",
-        "text": "Vediamo… Niente di grave, è solo un'influenza.",
-        "en": "Let's see… Nothing serious, it's just flu.",
-        "gloss": {
-         "vediamo": "let's see",
-         "niente": "nothing",
-         "grave": "serious",
-         "solo": "only, just",
-         "influenza": "flu"
-        }
-       },
-       {
-        "who": "Doctor",
-        "text": "Le prescrivo uno sciroppo e tre giorni di riposo.",
-        "en": "I'll prescribe you a syrup and three days' rest.",
-        "gloss": {
-         "prescrivo": "I prescribe",
-         "sciroppo": "syrup",
-         "tre": "three",
-         "giorni": "days",
-         "riposo": "rest"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Grazie, dottore. Mi serve il certificato per il lavoro?",
-        "en": "Thanks, doctor. Do I need a certificate for work?",
-        "gloss": {
-         "grazie": "thanks",
-         "dottore": "doctor",
-         "serve": "is needed (mi serve: I need)",
-         "certificato": "certificate",
-         "lavoro": "work"
-        }
-       },
-       {
-        "who": "Doctor",
-        "text": "Certo, lo mando io all'INPS.",
-        "en": "Of course, I'll send it to INPS myself.",
-        "gloss": {
-         "certo": "of course",
-         "lo": "it",
-         "mando": "I send",
-         "inps": "INPS (national social security institute)"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   "quote": {
-    "text": "Per quanto riguarda l'educazione dei figli, penso che si debbano insegnar loro non le piccole virtù, ma le grandi.",
-    "en": "As for bringing up children, I think we should teach them not the little virtues, but the great ones.",
-    "gloss": {
-     "quanto": "as much (per quanto riguarda: as regards)",
-     "riguarda": "concerns",
-     "educazione": "upbringing, education",
-     "figli": "children",
-     "penso": "I think",
-     "debbano": "must (subjunctive)",
-     "insegnar": "teach",
-     "piccole": "little",
-     "virtù": "virtues",
-     "grandi": "great"
-    },
-    "who": "Natalia Ginzburg",
-    "when": "1962 (Le piccole virtù)",
-    "about": "The novelist opened her essay on raising children with this line, going on to prefer generosity to thrift and courage to caution; Italian parents and teachers still quote it."
-   },
-   "lit": {
-    "text": "C'è un'ape che se posa / su un bottone de rosa: / lo succhia e se ne va… / Tutto sommato, la felicità / è una piccola cosa.",
-    "en": "There's a bee that lands / on a rosebud: / it sips it and flies off… / All things considered, happiness / is a little thing.",
-    "gloss": {
-     "ape": "bee",
-     "se": "itself (Roman dialect for si)",
-     "posa": "lands, settles",
-     "bottone": "bud (lit. button)",
-     "de": "of (Roman dialect for di)",
-     "rosa": "rose",
-     "lo": "it",
-     "succhia": "sucks, sips",
-     "ne": "from there (se ne va: goes away)",
-     "va": "goes",
-     "tutto": "all",
-     "sommato": "added up (tutto sommato: all in all)",
-     "felicità": "happiness",
-     "piccola": "little",
-     "cosa": "thing"
-    },
-    "author": "Trilussa (Carlo Alberto Salustri)",
-    "work": "Felicità",
-    "when": "early 20th century",
-    "about": "Rome's great dialect poet wrote this tiny poem with the lightest touch; its closing line has become a proverb about finding happiness in small moments."
-   },
-   "vocab": {
-    "A": [
-     {
-      "word": "la colazione",
-      "article": "la",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "breakfast",
-      "note": "Fare colazione = to have breakfast. Many Italians just have a cappuccino and a cornetto.",
-      "example": "Domani facciamo colazione in hotel alle otto.",
-      "exampleEn": "Tomorrow we're having breakfast at the hotel at eight.",
-      "exGloss": {
-       "domani": "tomorrow",
-       "facciamo": "we do, have",
-       "colazione": "breakfast",
-       "hotel": "hotel",
-       "alle": "at the",
-       "otto": "eight"
-      }
-     },
-     {
-      "word": "il resto",
-      "article": "il",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "change (money back); the rest",
-      "note": "Tenga il resto = keep the change.",
-      "example": "Ecco il resto: due euro.",
-      "exampleEn": "Here's your change: two euros.",
-      "exGloss": {
-       "ecco": "here is",
-       "resto": "change",
-       "due": "two",
-       "euro": "euros"
-      }
-     }
-    ],
-    "B": [
-     {
-      "word": "dai",
-      "pos": "interjection",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "come on!",
-      "note": "From dare (to give), but as a reaction it means come on, go on, or no way! Dai, dai! = come on, hurry!",
-      "example": "Dai, vieni anche tu al cinema stasera!",
-      "exampleEn": "Come on, come to the cinema with us tonight!",
-      "exGloss": {
-       "dai": "come on",
-       "vieni": "come",
-       "cinema": "cinema",
-       "stasera": "tonight"
-      }
-     },
-     {
-      "word": "il taglio",
-      "article": "il",
-      "pos": "noun",
-      "region": "general",
-      "ties": "news",
-      "meaning": "cut (of taxes, prices, hair)",
-      "note": "From tagliare. Il taglio delle tasse = tax cut; at the hairdresser un taglio = a haircut.",
-      "example": "Con il taglio delle tasse, a fine mese mi restano cento euro in più.",
-      "exampleEn": "With the tax cut, I have a hundred euros more left at the end of the month.",
-      "exGloss": {
-       "taglio": "cut",
-       "tasse": "taxes",
-       "fine": "end",
-       "mese": "month",
-       "restano": "remain",
-       "cento": "hundred",
-       "euro": "euros"
-      }
-     }
-    ],
-    "C": [
-     {
-      "word": "il reddito",
-      "article": "il",
-      "pos": "noun",
-      "region": "general",
-      "ties": "news",
-      "meaning": "income",
-      "note": "Reddito annuo = yearly income; la dichiarazione dei redditi = tax return.",
-      "example": "Con questo reddito non riesco a pagare l'affitto a Milano.",
-      "exampleEn": "On this income I can't manage to pay the rent in Milan.",
-      "exGloss": {
-       "reddito": "income",
-       "riesco": "I manage",
-       "pagare": "to pay",
-       "affitto": "rent"
-      }
-     },
-     {
-      "word": "tutto sommato",
-      "pos": "idiom",
-      "region": "general",
-      "ties": "lit",
-      "meaning": "all things considered, all in all",
-      "note": "Very common in speech: Com'è andata? – Tutto sommato bene.",
-      "example": "Tutto sommato, la vacanza è andata bene.",
-      "exampleEn": "All in all, the holiday went well.",
-      "exGloss": {
-       "tutto": "all",
-       "sommato": "added up",
-       "vacanza": "holiday",
-       "andata": "gone",
-       "bene": "well"
-      }
-     }
-    ]
-   },
-   "quiz": [
-    {
-     "level": "A1",
-     "ref": "phrase1",
-     "q": "At the hotel, you ask «A che ora è la colazione?» What are you asking?",
-     "options": [
-      "Where breakfast is",
-      "What time breakfast is",
-      "How much breakfast costs",
-      "Whether breakfast is included"
-     ],
-     "answer": 1,
-     "why": "«A che ora» means 'at what time', and la colazione is breakfast.",
-     "lesson": "«Ora» also means 'now', so some learners read it as 'is breakfast now?'; with «a che» in front it always asks the time."
-    },
-    {
-     "level": "A2",
-     "ref": "phrase2",
-     "q": "The chestnut seller says «Quindici di resto». What does he mean?",
-     "options": [
-      "It costs fifteen euros",
-      "There are fifteen chestnuts left",
-      "Here's fifteen euros change",
-      "Come back in fifteen minutes"
-     ],
-     "answer": 2,
-     "why": "Resto is the change: you paid twenty for a five-euro cone, so fifteen comes back.",
-     "lesson": "«Resto» looks like 'rest', which suggests something left over; with money it's always the change you get back."
-    },
-    {
-     "level": "B1",
-     "ref": "phrase1",
-     "q": "Marco dice «boh, secondo me il finale non ha senso». Che cosa pensa del finale?",
-     "options": [
-      "Gli è piaciuto moltissimo",
-      "Non l'ha visto",
-      "Lo trova poco logico",
-      "Lo vuole rivedere"
-     ],
-     "answer": 2,
-     "why": "«Non ha senso» = non è logico: a Marco il finale non convince.",
-     "lesson": "«Boh» di solito vuol dire 'non lo so', e così sembra che Marco non abbia visto la puntata; qui è solo un'esitazione prima di un giudizio negativo."
-    },
-    {
-     "level": "B2",
-     "ref": "news",
-     "q": "Secondo la notizia, chi avrebbe il taglio dell'Irpef?",
-     "options": [
-      "Gli under 30 assunti a tempo indeterminato",
-      "Tutti i lavoratori",
-      "I pensionati",
-      "Gli studenti universitari"
-     ],
-     "answer": 0,
-     "why": "La notizia parla di un taglio «per gli under 30 assunti a tempo indeterminato».",
-     "lesson": "«Giovani» fa pensare agli studenti; ma la misura riguarda chi ha già un contratto stabile, non chi studia."
-    },
-    {
-     "level": "C1",
-     "ref": "vocab2",
-     "q": "«Tutto sommato, la vacanza è andata bene.» Che cosa significa «tutto sommato»?",
-     "options": [
-      "Soprattutto",
-      "Sommando i costi",
-      "All'improvviso",
-      "Considerando tutto, alla fine"
-     ],
-     "answer": 3,
-     "why": "«Tutto sommato» = considerato tutto, nel complesso.",
-     "lesson": "Il verbo «sommare» richiama i numeri e i conti, e spinge verso 'sommando i costi'; nell'espressione il calcolo è solo una metafora del bilancio finale."
-    },
-    {
-     "level": "C2",
-     "ref": "quote",
-     "q": "Secondo la Ginzburg, che cosa bisogna insegnare ai figli?",
-     "options": [
-      "Il risparmio e la prudenza",
-      "Le grandi virtù, non le piccole",
-      "Le buone maniere a tavola",
-      "L'obbedienza ai genitori"
-     ],
-     "answer": 1,
-     "why": "La frase dice di insegnare «non le piccole virtù, ma le grandi».",
-     "lesson": "Risparmio e prudenza suonano come virtù da insegnare, e lo sono; ma nel saggio sono proprio le 'piccole', che la Ginzburg mette in secondo piano: la frase si regge sul contrasto «non… ma»."
-    }
-   ],
-   "tip": {
-    "title": "Verbs in -are: the present tense",
-    "text": "Most Italian verbs end in -are and follow one pattern. Drop -are and add -o, -i, -a, -iamo, -ate, -ano: parlare → parlo, parli, parla, parliamo, parlate, parlano. Because the ending already shows who is speaking, Italians usually leave out io and tu: Parlo italiano = I speak Italian."
-   },
-   "fun": {
-    "kind": "idiom",
-    "region": "Italia",
-    "text": "Avere le mani bucate.",
-    "gloss": {
-     "avere": "to have",
-     "mani": "hands",
-     "bucate": "with holes in them"
-    },
-    "literal": "To have hands with holes in them.",
-    "meaning": "To spend money too easily; to be a spendthrift.",
-    "culture": "Often said with a smile in December, when presents for every aunt and cousin drain the wallet. The opposite is «avere il braccino corto» (to have a short little arm): being stingy."
-   }
-  },
-  "ar": {
-   "news": [
-    {
-     "topic": "Sinaa'a · al-Su'uudiyya",
-     "source": "https://sabq.org/article/495kr7n",
-     "levels": {
-      "A": {
-       "text": "Al-intaaj as-sinaa'ii fi as-Su'uudiyya yartafi' 2.1 bil-mi'a.",
-       "script": "الإنتاج الصناعي في السعودية يرتفع 2.1 بالمئة.",
-       "en": "Industrial production in Saudi Arabia goes up 2.1 percent.",
-       "gloss": {
-        "al-intaaj": "production",
-        "as-sinaa'ii": "industrial",
-        "as-su'uudiyya": "Saudi Arabia",
-        "yartafi": "rises, goes up",
-        "bil-mi'a": "percent"
-       }
-      },
-      "B": {
-       "text": "Qaalat hay'at al-ihsaa' inna al-intaaj as-sinaa'ii irtafa'a 2.1 bil-mi'a fi Uktuubar muqaaranatan bi-Uktuubar 2025.",
-       "script": "قالت هيئة الإحصاء إن الإنتاج الصناعي ارتفع 2.1 بالمئة في أكتوبر مقارنةً بأكتوبر 2025.",
-       "en": "The statistics authority said industrial production rose 2.1 percent in October compared with October 2025.",
-       "gloss": {
-        "qaalat": "said (she/it)",
-        "hay'at": "authority (of)",
-        "al-ihsaa": "statistics",
-        "inna": "that",
-        "al-intaaj": "production",
-        "as-sinaa'ii": "industrial",
-        "irtafa'a": "rose",
-        "bil-mi'a": "percent",
-        "uktuubar": "October",
-        "muqaaranatan": "compared",
-        "bi-uktuubar": "with October"
-       }
-      },
-      "C": {
-       "text": "Afaadat al-hay'a al-aamma lil-ihsaa' bi-anna ar-raqm al-qiyaasii lil-intaaj as-sinaa'ii irtafa'a bi-nisbat 2.1 bil-mi'a fi Uktuubar 2026 alaa asaas sanawii, madfuu'an bi-numuww at-ta'diin wa-imdaadaat al-miyaah, fi hiin taraaja'at as-sinaa'a at-tahwiiliyya.",
-       "script": "أفادت الهيئة العامة للإحصاء بأن الرقم القياسي للإنتاج الصناعي ارتفع بنسبة 2.1% في أكتوبر 2026 على أساس سنوي، مدفوعاً بنمو التعدين وإمدادات المياه، في حين تراجعت الصناعة التحويلية.",
-       "en": "The General Authority for Statistics reported that the industrial production index rose 2.1 percent year on year in October 2026, driven by growth in mining and water supply, while manufacturing declined.",
-       "gloss": {
-        "afaadat": "reported",
-        "al-hay'a": "the authority",
-        "al-aamma": "general",
-        "lil-ihsaa": "for statistics",
-        "bi-anna": "that",
-        "ar-raqm": "the number",
-        "al-qiyaasii": "standard (ar-raqm al-qiyaasii: index)",
-        "lil-intaaj": "of production",
-        "as-sinaa'ii": "industrial",
-        "irtafa'a": "rose",
-        "bi-nisbat": "by a rate of",
-        "bil-mi'a": "percent",
-        "uktuubar": "October",
-        "alaa": "on",
-        "asaas": "basis",
-        "sanawii": "annual (alaa asaas sanawii: year on year)",
-        "madfuu'an": "driven",
-        "bi-numuww": "by growth",
-        "at-ta'diin": "mining",
-        "wa-imdaadaat": "and supplies",
-        "al-miyaah": "water",
-        "hiin": "time (fi hiin: while)",
-        "taraaja'at": "declined",
-        "as-sinaa'a": "industry",
-        "at-tahwiiliyya": "manufacturing (lit. transformative)"
-       }
-      }
-     }
-    }
-   ],
-   "phrases": {
-    "A": [
-     {
-      "topic": "Talking about the weather",
-      "situation": "Chatting with a shopkeeper in Beirut on a rainy morning",
-      "region": "Lebanon",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Sabaah al-khayr! Shu hal-ta's!",
-        "script": "صباح الخير! شو هالطقس!",
-        "en": "Good morning! What weather!",
-        "gloss": {
-         "sabaah": "morning",
-         "al-khayr": "the good",
-         "shu": "what (Lebanese)",
-         "hal-ta's": "this weather"
-        }
-       },
-       {
-        "who": "Shopkeeper",
-        "text": "Sabaah in-nuur! Fii bard ktiir il-yom.",
-        "script": "صباح النور! في برد كتير اليوم.",
-        "en": "Good morning! It's very cold today.",
-        "gloss": {
-         "sabaah": "morning",
-         "in-nuur": "the light (reply to sabaah al-khayr)",
-         "fii": "there is",
-         "bard": "cold",
-         "ktiir": "very, a lot",
-         "il-yom": "today"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Eh, w-am bitshatti kamaan.",
-        "script": "إيه، وعم بتشتي كمان.",
-        "en": "Yes, and it's raining too.",
-        "gloss": {
-         "eh": "yes (Lebanese)",
-         "w-am": "and (is) -ing (Lebanese 'am marks ongoing action)",
-         "bitshatti": "it rains (Lebanese)",
-         "kamaan": "too, also"
-        }
-       },
-       {
-        "who": "Shopkeeper",
-        "text": "Bukra bitsahhi, in shaa' Allah.",
-        "script": "بكرا بتصحّي، إن شاء الله.",
-        "en": "Tomorrow it'll clear up, God willing.",
-        "gloss": {
-         "bukra": "tomorrow",
-         "bitsahhi": "it clears up (Lebanese)",
-         "in": "if",
-         "shaa": "wills",
-         "allah": "God"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Yalla, ma'a s-salaame!",
-        "script": "يلا، مع السلامة!",
-        "en": "OK then, goodbye!",
-        "gloss": {
-         "yalla": "OK then, come on",
-         "s-salaame": "safety (ma'a s-salaame: goodbye)"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Talking about your family",
-      "situation": "A neighbour in Cairo asks about your family",
-      "region": "Egypt",
-      "lines": [
-       {
-        "who": "Neighbour",
-        "text": "Inta mitgawwiz?",
-        "script": "إنت متجوز؟",
-        "en": "Are you married?",
-        "gloss": {
-         "inta": "you (m.)",
-         "mitgawwiz": "married (m., Egyptian)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Aywa, w-andi bint w-walad.",
-        "script": "أيوه، وعندي بنت وولد.",
-        "en": "Yes, and I have a girl and a boy.",
-        "gloss": {
-         "aywa": "yes (Egyptian)",
-         "w-andi": "and I have",
-         "bint": "girl, daughter",
-         "w-walad": "and a boy"
-        }
-       },
-       {
-        "who": "Neighbour",
-        "text": "Ma shaa' Allah! Umruhum kaam sana?",
-        "script": "ما شاء الله! عمرهم كام سنة؟",
-        "en": "How lovely! How old are they?",
-        "gloss": {
-         "shaa": "willed (ma shaa' Allah: what God has willed; said in admiration)",
-         "allah": "God",
-         "umruhum": "their age",
-         "kaam": "how many (Egyptian)",
-         "ma": "what"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Il-bint sitta, w-il-walad arba'a.",
-        "script": "البنت ستة، والولد أربعة.",
-        "en": "The girl is six and the boy is four.",
-        "gloss": {
-         "il-bint": "the girl",
-         "sitta": "six",
-         "w-il-walad": "and the boy",
-         "arba'a": "four"
-        }
-       },
-       {
-        "who": "Neighbour",
-        "text": "Rabbina yikhalliihum!",
-        "script": "ربنا يخليهم!",
-        "en": "God keep them!",
-        "gloss": {
-         "rabbina": "our Lord, God",
-         "yikhalliihum": "keep them"
-        }
-       }
-      ]
-     }
-    ],
-    "B": [
-     {
-      "topic": "Telling a friend about your weekend",
-      "situation": "Sunday morning at a Riyadh office",
-      "region": "Saudi",
-      "lines": [
-       {
-        "who": "Friend",
-        "text": "Hala! Wish sawwayt fil-wiikand?",
-        "script": "هلا! وش سويت في الويكند؟",
-        "en": "Hey! What did you do at the weekend?",
-        "gloss": {
-         "hala": "hi (Gulf)",
-         "wish": "what (Saudi)",
-         "sawwayt": "you did",
-         "fil-wiikand": "at the weekend"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ruht ma'a ahli al-Ula, wallah kaanat tijannin!",
-        "script": "رحت مع أهلي العُلا، والله كانت تجنن!",
-        "en": "I went to AlUla with my family, honestly it was amazing!",
-        "gloss": {
-         "ruht": "I went",
-         "ahli": "my family",
-         "wallah": "I swear, honestly",
-         "tijannin": "amazing (lit. drives you crazy)"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Ya bakhtak! Wish sawwaytu hnaak?",
-        "script": "يا بختك! وش سويتو هناك؟",
-        "en": "Lucky you! What did you do there?",
-        "gloss": {
-         "ya": "oh",
-         "bakhtak": "your luck (ya bakhtak: lucky you)",
-         "wish": "what (Saudi)",
-         "sawwaytu": "you (pl.) did",
-         "hnaak": "there"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Tamashshayna fil-barr, w-bil-leel sharibna gahwa ala n-naar.",
-        "script": "تمشينا في البر، وبالليل شربنا قهوة على النار.",
-        "en": "We went walking in the desert, and at night we drank coffee by the fire.",
-        "gloss": {
-         "tamashshayna": "we went walking",
-         "fil-barr": "in the open desert",
-         "w-bil-leel": "and at night",
-         "sharibna": "we drank",
-         "gahwa": "coffee (Saudi pronunciation)",
-         "ala": "on, by",
-         "n-naar": "the fire"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Zain! Bas ma kaan fiih bard?",
-        "script": "زين! بس ما كان فيه برد؟",
-        "en": "Nice! But wasn't it cold?",
-        "gloss": {
-         "zain": "good, nice (Gulf)",
-         "bas": "but",
-         "kaan": "was",
-         "fiih": "there is",
-         "bard": "cold",
-         "ma": "not"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Illa, bard shadiid bil-leel, bas yistaahil.",
-        "script": "إلا، برد شديد بالليل، بس يستاهل.",
-        "en": "Oh it was, really cold at night, but worth it.",
-        "gloss": {
-         "illa": "oh yes it was (contradicting a negative, Gulf)",
-         "bard": "cold",
-         "shadiid": "severe, intense",
-         "bil-leel": "at night",
-         "bas": "but",
-         "yistaahil": "it's worth it"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Chatting with a neighbour",
-      "situation": "On the stairs of a Cairo apartment building",
-      "region": "Egypt",
-      "lines": [
-       {
-        "who": "Neighbour",
-        "text": "Izzayyak ya ustaaz? Il-asansiir atlaan taani!",
-        "script": "إزيك يا أستاذ؟ الأسانسير عطلان تاني!",
-        "en": "How are you, sir? The lift is broken again!",
-        "gloss": {
-         "izzayyak": "how are you (Egyptian)",
-         "ya": "oh (vocative)",
-         "ustaaz": "sir (lit. professor)",
-         "il-asansiir": "the lift",
-         "atlaan": "broken",
-         "taani": "again"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ya saatir! Ana saakin fid-door is-saabi'.",
-        "script": "يا ساتر! أنا ساكن في الدور السابع.",
-        "en": "Oh no! I live on the seventh floor.",
-        "gloss": {
-         "ya": "oh",
-         "saatir": "protector (ya saatir: good grief)",
-         "saakin": "living",
-         "fid-door": "on the floor",
-         "is-saabi": "the seventh"
-        }
-       },
-       {
-        "who": "Neighbour",
-        "text": "Ma'lish, il-bawwaab bi'uul il-mihandis gayy bukra.",
-        "script": "معلش، البواب بيقول المهندس جاي بكرة.",
-        "en": "Never mind, the doorman says the engineer is coming tomorrow.",
-        "gloss": {
-         "ma'lish": "never mind",
-         "il-bawwaab": "the doorman",
-         "bi'uul": "says",
-         "il-mihandis": "the engineer, repairman",
-         "gayy": "coming",
-         "bukra": "tomorrow"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ya rabb! Ana ti'ibt min is-sillim.",
-        "script": "يا رب! أنا تعبت من السلم.",
-        "en": "Oh Lord! I'm worn out from the stairs.",
-        "gloss": {
-         "ya": "oh",
-         "rabb": "Lord",
-         "ti'ibt": "I got tired",
-         "is-sillim": "the stairs"
-        }
-       },
-       {
-        "who": "Neighbour",
-        "text": "Ta'aala ishrab shaay andi lamma tirtaah.",
-        "script": "تعالى اشرب شاي عندي لما ترتاح.",
-        "en": "Come and have tea at mine while you rest.",
-        "gloss": {
-         "ta'aala": "come",
-         "ishrab": "drink",
-         "shaay": "tea",
-         "andi": "at my place",
-         "lamma": "while, until",
-         "tirtaah": "you rest"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Mutashakkir awi, marra tanya in shaa' Allah.",
-        "script": "متشكر أوي، مرة تانية إن شاء الله.",
-        "en": "Thanks so much, another time, God willing.",
-        "gloss": {
-         "mutashakkir": "thankful (thanks)",
-         "awi": "very (Egyptian)",
-         "marra": "time",
-         "tanya": "another",
-         "in": "if",
-         "shaa": "wills",
-         "allah": "God"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   "quote": {
-    "text": "Al-hikma saahibat ash-sharii'a wal-ukht ar-radii'a.",
-    "script": "الحكمة صاحبة الشريعة والأخت الرضيعة.",
-    "en": "Philosophy is the companion of the religious law and its foster sister.",
-    "gloss": {
-     "al-hikma": "wisdom, philosophy",
-     "saahibat": "companion (of)",
-     "ash-sharii'a": "the religious law",
-     "wal-ukht": "and the sister",
-     "ar-radii'a": "nursed at the same breast (foster)"
-    },
-    "who": "Ibn Rushd (Averroes)",
-    "when": "c. 1179 (Fasl al-Maqal)",
-    "about": "The Andalusian philosopher and judge argued in his Decisive Treatise that reason and revelation cannot truly conflict; this image of philosophy as religion's foster sister is still cited in Arab debates about faith and science."
-   },
-   "lit": {
-    "text": "Idhaa al-mar'u lam yadnas mina al-lu'mi irduhu, fa-kullu ridaa'in yartadiihi jamiilu.",
-    "script": "إذا المرءُ لم يَدنَسْ من اللؤمِ عِرضُهُ فكلُّ رداءٍ يرتديه جميلُ",
-    "en": "If a man's honour is not stained by meanness, then every cloak he wears looks fine.",
-    "gloss": {
-     "idhaa": "if",
-     "al-mar'u": "a man, a person",
-     "yadnas": "is stained",
-     "mina": "from, by",
-     "al-lu'mi": "meanness, baseness",
-     "irduhu": "his honour",
-     "fa-kullu": "then every",
-     "ridaa'in": "cloak, garment",
-     "yartadiihi": "he wears it",
-     "jamiilu": "beautiful, fine"
-    },
-    "author": "al-Samaw'al ibn Adiya",
-    "work": "Lamiyyat al-Samaw'al",
-    "when": "6th century",
-    "about": "The opening line of a pre-Islamic ode of pride by a poet whose name became a byword for loyalty; its point, that character and not clothing makes a person, is still taught in Arab schools."
-   },
-   "vocab": {
-    "A": [
-     {
-      "word": "bard",
-      "wordScript": "برد",
-      "pos": "noun",
-      "region": "Lebanon",
-      "ties": "phrase1",
-      "meaning": "cold (weather)",
-      "note": "The same word in every dialect and MSA. Fii bard = it's cold; bardaan = I feel cold (all regions).",
-      "example": "Fii bard ktiir bil-layl.",
-      "exScript": "في برد كتير بالليل.",
-      "exampleEn": "It's very cold at night.",
-      "exGloss": {
-       "fii": "there is",
-       "bard": "cold",
-       "ktiir": "very, a lot",
-       "bil-layl": "at night"
-      }
-     },
-     {
-      "word": "mitgawwiz",
-      "wordScript": "متجوز",
-      "pos": "adjective",
-      "region": "Egypt",
-      "ties": "phrase2",
-      "meaning": "married (m.); mitgawwiza (f.)",
-      "note": "Lebanese: mjawwaz; Saudi: mitzawwij; MSA: mutazawwij.",
-      "example": "Akhuuya mitgawwiz w-andu walad.",
-      "exScript": "أخويا متجوز وعنده ولد.",
-      "exampleEn": "My brother is married and has a son.",
-      "exGloss": {
-       "akhuuya": "my brother",
-       "mitgawwiz": "married",
-       "w-andu": "and he has",
-       "walad": "boy, son"
-      }
-     }
-    ],
-    "B": [
-     {
-      "word": "wish",
-      "wordScript": "وش",
-      "pos": "question word",
-      "region": "Saudi",
-      "ties": "phrase1",
-      "meaning": "what?",
-      "note": "Saudi and Gulf, also heard as ish. Egyptian: eh; Lebanese: shu; MSA: maadhaa / maa.",
-      "example": "Wish tabgha tishrab?",
-      "exScript": "وش تبغى تشرب؟",
-      "exampleEn": "What do you want to drink?",
-      "exGloss": {
-       "wish": "what",
-       "tabgha": "you want (Saudi)",
-       "tishrab": "to drink"
-      }
-     },
-     {
-      "word": "atlaan",
-      "wordScript": "عطلان",
-      "pos": "adjective",
-      "region": "Egypt",
-      "ties": "phrase2",
-      "meaning": "broken, out of order",
-      "note": "Feminine atlaana. Lebanese: m'atta'al or kharbaan; Saudi: kharbaan; MSA: mu'attal.",
-      "example": "It-tilifoon atlaan min imbaarih.",
-      "exScript": "التليفون عطلان من امبارح.",
-      "exampleEn": "The phone has been broken since yesterday.",
-      "exGloss": {
-       "it-tilifoon": "the phone",
-       "atlaan": "broken",
-       "imbaarih": "yesterday (Egyptian)"
-      }
-     }
-    ],
-    "C": [
-     {
-      "word": "irtafa'a",
-      "wordScript": "ارتفع",
-      "pos": "verb",
-      "region": "Standard (MSA)",
-      "ties": "news",
-      "meaning": "rose, went up",
-      "note": "Present yartafi'. In speech, prices 'ghilyit' (got dearer) in Egypt and the Levant; Saudis also say 'zaadat'.",
-      "example": "Irtafa'at as'aar al-khubz haadhaa ash-shahr.",
-      "exScript": "ارتفعت أسعار الخبز هذا الشهر.",
-      "exampleEn": "Bread prices went up this month.",
-      "exGloss": {
-       "irtafa'at": "rose (f.)",
-       "as'aar": "prices",
-       "al-khubz": "bread",
-       "haadhaa": "this",
-       "ash-shahr": "month"
-      }
-     },
-     {
-      "word": "jamiil",
-      "wordScript": "جميل",
-      "pos": "adjective",
-      "region": "Standard (MSA)",
-      "ties": "lit",
-      "meaning": "beautiful, fine; (as a noun) a kindness, a favour",
-      "note": "Feminine jamiila. Egyptian says gamiil; 'ana mish hansa gamiilak' = I won't forget your kindness.",
-      "example": "Haadhaa al-fustaan jamiil jiddan.",
-      "exScript": "هذا الفستان جميل جداً.",
-      "exampleEn": "This dress is very beautiful.",
-      "exGloss": {
-       "haadhaa": "this",
-       "al-fustaan": "the dress",
-       "jamiil": "beautiful",
-       "jiddan": "very"
-      }
-     }
-    ]
-   },
-   "quiz": [
-    {
-     "level": "A1",
-     "ref": "phrase1",
-     "q": "In the Beirut scene, the shopkeeper says «Fii bard ktiir il-yom». What is he talking about?",
-     "options": [
-      "The rain",
-      "The cold",
-      "The heat",
-      "The wind"
-     ],
-     "answer": 1,
-     "why": "Bard means cold; fii bard ktiir = it's very cold.",
-     "lesson": "The scene also mentions rain, so 'rain' is tempting; but rain is the verb bitshatti, while bard is always the cold."
-    },
-    {
-     "level": "A2",
-     "ref": "vocab2",
-     "q": "Your Egyptian neighbour asks «Inta mitgawwiz?». What do they want to know?",
-     "options": [
-      "Whether you work",
-      "Where you live",
-      "Whether you have a car",
-      "Whether you are married"
-     ],
-     "answer": 3,
-     "why": "Mitgawwiz means married (from gawaaz, marriage, with the Egyptian g).",
-     "lesson": "Egyptian g stands where other Arabs say j, so learners who know zawaaj/jawaaz from elsewhere may not recognise the word at all and guess something everyday like work."
-    },
-    {
-     "level": "B1",
-     "ref": "phrase1",
-     "q": "Fil-wiikand, is-saahib gaal «wallah kaanat tijannin». Wish ya'ni?",
-     "options": [
-      "Ar-rihla kaanat mumti'a marra",
-      "Ar-rihla kaanat mukhiifa",
-      "Ahlu kaanu za'laaniin",
-      "Ar-rihla kaanat tawiila w-mut'iba"
-     ],
-     "answer": 0,
-     "why": "«Tijannin» fil-lahja ya'ni 'raa'i'a marra': huwa mabsuut min ar-rihla.",
-     "lesson": "Al-fi'l «jannan» ya'ni 'khalla waahid majnuun', fa-yibaan innu shii sayyi'; bas fil-kalaam al-yawmi huwa madh."
-    },
-    {
-     "level": "B2",
-     "ref": "phrase2",
-     "q": "Il-gaar gaal «Il-asansiir atlaan taani!». Ya'ni eh?",
-     "options": [
-      "Il-asansiir gidiid",
-      "Il-asansiir ba'iid",
-      "Il-asansiir khirib marra kamaan",
-      "Fii asansiir taani"
-     ],
-     "answer": 2,
-     "why": "«Atlaan» = mish shaghghaal, w-«taani» hina ya'ni marra kamaan.",
-     "lesson": "«Taani» kamaan ya'ni 'tani / second', fa-fii naas yifhamu innu fii asansiir taani; bas ba'd sifa zayy «atlaan» ma'naaha 'again'."
-    },
-    {
-     "level": "C1",
-     "ref": "news",
-     "q": "Hasab al-khabar, ayy qitaa' taraaja'a fii Uktuubar?",
-     "options": [
-      "At-ta'diin",
-      "Imdaadaat al-miyaah",
-      "As-sinaa'a at-tahwiiliyya",
-      "Al-kahrabaa'"
-     ],
-     "answer": 2,
-     "why": "Al-khabar yaquul «fi hiin taraaja'at as-sinaa'a at-tahwiiliyya».",
-     "lesson": "At-ta'diin wal-miyaah madhkuuraan awwalan fa-yalfitaan an-nazar; laakin «madfuu'an bi-» tadullu alaa sabab al-irtifaa', laa at-taraaju'."
-    },
-    {
-     "level": "C2",
-     "ref": "lit",
-     "q": "Fii bayt al-Samaw'al, mataa yakuunu «kullu ridaa'in» jamiilan?",
-     "options": [
-      "Idhaa kaana ghaaliyan",
-      "Idhaa lam yatadannas irdu al-mar'i bil-lu'm",
-      "Idhaa kaana jadiidan",
-      "Idhaa labisahu fii al-iid"
-     ],
-     "answer": 1,
-     "why": "Ash-shart huwa «idhaa al-mar'u lam yadnas mina al-lu'mi irduhu»: al-akhlaaq hiya allatii tujammil al-libaas.",
-     "lesson": "Kalimat «ridaa'» tajurru al-qaari' ilaa al-libaas wa-thamanih; laakin ash-shaa'ir yaquul al-aks: al-libaas laa yuhimm, ash-sharaf huwa al-mi'yaar."
-    }
-   ],
-   "tip": {
-    "title": "My, your: endings on the noun",
-    "text": "Arabic says 'my' and 'your' with endings: bayt (house) → bayti (my house), baytak (your house, to a man), baytik (to a woman). If the noun ends in -a, a t appears before the ending: sayyaara (car) → sayyaarti (my car), sayyaartak (your car)."
-   },
-   "fun": {
-    "kind": "saying",
-    "region": "Saudi",
-    "text": "Al-jaar qabl ad-daar.",
-    "script": "الجار قبل الدار.",
-    "gloss": {
-     "al-jaar": "the neighbour",
-     "ad-daar": "the house"
-    },
-    "literal": "The neighbour before the house.",
-    "meaning": "Choose your neighbours before you choose your home.",
-    "culture": "Said all over the Arab world and much loved in Saudi Arabia, where being a good neighbour is a point of honour; people quote it when house-hunting to mean the street matters more than the rooms."
-   }
-  },
-  "zh": {
-   "news": [
-    {
-     "topic": "Yīliáo · Zhōngguó",
-     "source": "http://society.people.com.cn/n1/2026/1212/c1008-40850079.html",
-     "levels": {
-      "A": {
-       "text": "Míngnián jūmín yībǎo měi rén háishi jiāo sìbǎi yuán.",
-       "script": "明年居民医保每人还是交四百元。",
-       "en": "Next year residents' medical insurance still costs 400 yuan per person.",
-       "gloss": {
-        "míngnián": "next year",
-        "jūmín": "residents",
-        "yībǎo": "medical insurance",
-        "měi": "each, every",
-        "háishi": "still",
-        "jiāo": "to pay (a fee)",
-        "sìbǎi": "four hundred",
-        "yuán": "yuan (unit of money)"
-       }
-      },
-      "B": {
-       "text": "Guójiā Yībǎojú shuō, èr líng èr qī nián jūmín yībǎo de gèrén jiāofèi biāozhǔn shì sìbǎi yuán, yǐjīng sān nián méi zhǎng le.",
-       "script": "国家医保局说，2027年居民医保的个人缴费标准是400元，已经三年没涨了。",
-       "en": "The National Healthcare Security Administration said residents' individual medical insurance contribution in 2027 is 400 yuan, unchanged for three years now.",
-       "gloss": {
-        "guójiā": "national, the state",
-        "yībǎojú": "healthcare security administration",
-        "shuō": "to say",
-        "èr": "two",
-        "líng": "zero",
-        "qī": "seven",
-        "jūmín": "residents",
-        "yībǎo": "medical insurance",
-        "gèrén": "individual",
-        "jiāofèi": "paying a fee, contribution",
-        "biāozhǔn": "standard, rate",
-        "sìbǎi": "four hundred",
-        "yuán": "yuan",
-        "yǐjīng": "already",
-        "sān": "three",
-        "méi": "not (have)",
-        "zhǎng": "to rise (of prices)"
-       }
-      },
-      "C": {
-       "text": "Guójiā Yībǎojú zài Quánguó Yīliáo Bǎozhàng Gōngzuò Huìyì shang xuānbù, èr líng èr qī nián jūmín yībǎo gèrén jiāofèi biāozhǔn wéichí sìbǎi yuán bú biàn, tóngshí xīnbǎn yàopǐn mùlù xīnzēng yìbǎi líng qī zhǒng yàopǐn.",
-       "script": "国家医保局在全国医疗保障工作会议上宣布，2027年居民医保个人缴费标准维持400元不变，同时新版药品目录新增107种药品。",
-       "en": "At the national healthcare security work conference, the National Healthcare Security Administration announced that residents' individual medical insurance contribution will stay at 400 yuan in 2027, while the new drug list adds 107 medicines.",
-       "gloss": {
-        "guójiā": "national",
-        "yībǎojú": "healthcare security administration",
-        "quánguó": "nationwide",
-        "yīliáo": "medical care",
-        "bǎozhàng": "security, protection",
-        "gōngzuò": "work",
-        "huìyì": "meeting, conference",
-        "shang": "at, on",
-        "xuānbù": "to announce",
-        "èr": "two",
-        "líng": "zero",
-        "qī": "seven",
-        "jūmín": "residents",
-        "yībǎo": "medical insurance",
-        "gèrén": "individual",
-        "jiāofèi": "contribution, fee",
-        "biāozhǔn": "standard, rate",
-        "wéichí": "to keep, maintain",
-        "sìbǎi": "four hundred",
-        "yuán": "yuan",
-        "biàn": "to change",
-        "tóngshí": "at the same time",
-        "xīnbǎn": "new edition",
-        "yàopǐn": "medicines, drugs",
-        "mùlù": "list, catalogue",
-        "xīnzēng": "to add",
-        "yìbǎi": "one hundred",
-        "zhǒng": "kind (measure word)"
-       }
-      }
-     }
-    }
-   ],
-   "phrases": {
-    "A": [
-     {
-      "topic": "At a convenience store",
-      "situation": "Buying water and bread at the corner shop",
-      "region": "general",
-      "lines": [
-       {
-        "who": "Clerk",
-        "text": "Nín hǎo, huānyíng guānglín!",
-        "script": "您好，欢迎光临！",
-        "en": "Hello, welcome!",
-        "gloss": {
-         "nín": "you (polite)",
-         "hǎo": "good (nín hǎo = hello)",
-         "huānyíng": "welcome",
-         "guānglín": "your presence (shop greeting)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Wǒ yào yì píng shuǐ hé yí ge miànbāo.",
-        "script": "我要一瓶水和一个面包。",
-        "en": "I'd like a bottle of water and a bread roll.",
-        "gloss": {
-         "yào": "want",
-         "píng": "bottle",
-         "shuǐ": "water",
-         "miànbāo": "bread, bread roll"
-        }
-       },
-       {
-        "who": "Clerk",
-        "text": "Yào dàizi ma?",
-        "script": "要袋子吗？",
-        "en": "Do you need a bag?",
-        "gloss": {
-         "yào": "want, need",
-         "dàizi": "bag"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Bú yào, xièxie. Duōshao qián?",
-        "script": "不要，谢谢。多少钱？",
-        "en": "No thanks. How much is it?",
-        "gloss": {
-         "yào": "want",
-         "xièxie": "thanks",
-         "duōshao": "how much",
-         "qián": "money"
-        }
-       },
-       {
-        "who": "Clerk",
-        "text": "Yígòng shíwǔ kuài.",
-        "script": "一共十五块。",
-        "en": "Fifteen yuan altogether.",
-        "gloss": {
-         "yígòng": "altogether",
-         "shíwǔ": "fifteen",
-         "kuài": "yuan (spoken)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Gěi nín.",
-        "script": "给您。",
-        "en": "Here you go.",
-        "gloss": {
-         "gěi": "to give",
-         "nín": "you (polite)"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Time and days: museum opening hours",
-      "situation": "At the museum gate on a Monday",
-      "region": "general",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Qǐngwèn, bówùguǎn jīntiān kāi mén ma?",
-        "script": "请问，博物馆今天开门吗？",
-        "en": "Excuse me, is the museum open today?",
-        "gloss": {
-         "qǐngwèn": "excuse me (may I ask)",
-         "bówùguǎn": "museum",
-         "kāi": "to open",
-         "mén": "door (kāi mén = to be open)"
-        }
-       },
-       {
-        "who": "Guard",
-        "text": "Duìbuqǐ, xīngqīyī bìguǎn.",
-        "script": "对不起，星期一闭馆。",
-        "en": "Sorry, it's closed on Mondays.",
-        "gloss": {
-         "duìbuqǐ": "sorry",
-         "xīngqīyī": "Monday",
-         "bìguǎn": "closed (of a museum or library)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Míngtiān jǐ diǎn kāi mén?",
-        "script": "明天几点开门？",
-        "en": "What time does it open tomorrow?",
-        "gloss": {
-         "jǐ": "how many, what",
-         "diǎn": "o'clock",
-         "kāi": "to open",
-         "mén": "door"
-        }
-       },
-       {
-        "who": "Guard",
-        "text": "Shàngwǔ jiǔ diǎn dào xiàwǔ wǔ diǎn.",
-        "script": "上午九点到下午五点。",
-        "en": "From nine in the morning to five in the afternoon.",
-        "gloss": {
-         "shàngwǔ": "morning",
-         "jiǔ": "nine",
-         "diǎn": "o'clock",
-         "dào": "to, until",
-         "xiàwǔ": "afternoon",
-         "wǔ": "five"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Hǎo, xièxie! Míngtiān jiàn.",
-        "script": "好，谢谢！明天见。",
-        "en": "OK, thanks! See you tomorrow.",
-        "gloss": {
-         "hǎo": "OK, good",
-         "xièxie": "thanks",
-         "jiàn": "to see"
-        }
-       }
-      ]
-     }
-    ],
-    "B": [
-     {
-      "topic": "Changing plans: postponing dinner",
-      "situation": "A friend calls about tonight's dinner",
-      "region": "general",
-      "lines": [
-       {
-        "who": "Friend",
-        "text": "Wéi, wǎnshang de fàn hái chī ma? Wǒ dìng hǎo wèizi le.",
-        "script": "喂，晚上的饭还吃吗？我订好位子了。",
-        "en": "Hello? Are we still on for dinner tonight? I've booked a table.",
-        "gloss": {
-         "wéi": "hello (on the phone)",
-         "wǎnshang": "evening",
-         "fàn": "meal",
-         "hái": "still",
-         "chī": "to eat",
-         "dìng": "to book",
-         "hǎo": "done (result ending)",
-         "wèizi": "seat, table"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Āiyā, zhēn bù hǎoyìsi, wǒ jīntiān děi jiābān, kǒngpà gǎn bú guòqù le.",
-        "script": "哎呀，真不好意思，我今天得加班，恐怕赶不过去了。",
-        "en": "Oh no, I'm really sorry, I have to work late today, I'm afraid I won't make it.",
-        "gloss": {
-         "āiyā": "oh no",
-         "zhēn": "really",
-         "hǎoyìsi": "(bù hǎoyìsi = sorry, embarrassed)",
-         "děi": "have to",
-         "jiābān": "to work overtime",
-         "kǒngpà": "I'm afraid",
-         "gǎn": "to hurry",
-         "guòqù": "over there (gǎn bú guòqù = can't make it)"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Méi shìr, nà gǎi tiān ba. Zhōumò zěnmeyàng?",
-        "script": "没事儿，那改天吧。周末怎么样？",
-        "en": "No worries, another day then. How about the weekend?",
-        "gloss": {
-         "méi": "not have (méi shìr = no worries)",
-         "shìr": "matter (méi shìr = no worries; -r is northern)",
-         "nà": "then",
-         "gǎi": "to change",
-         "tiān": "day (gǎi tiān = some other day)",
-         "zhōumò": "weekend",
-         "zěnmeyàng": "how about"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Xīngqīliù wǎnshang xíng bu xíng? Wǒ qǐngkè, suàn péizuì.",
-        "script": "星期六晚上行不行？我请客，算赔罪。",
-        "en": "Does Saturday evening work? My treat, to make up for it.",
-        "gloss": {
-         "xīngqīliù": "Saturday",
-         "wǎnshang": "evening",
-         "xíng": "OK, will do",
-         "bu": "not (xíng bu xíng = does it work?)",
-         "qǐngkè": "to treat (pay for others)",
-         "suàn": "to count as",
-         "péizuì": "to apologise, make amends"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Hāhā, nà wǒ kě bú kèqi le! Wǒ gǎi yíxià yùdìng.",
-        "script": "哈哈，那我可不客气了！我改一下预订。",
-        "en": "Haha, then I won't hold back! I'll change the booking.",
-        "gloss": {
-         "hāhā": "haha",
-         "nà": "then",
-         "kě": "really (emphasis)",
-         "kèqi": "polite, holding back",
-         "gǎi": "to change",
-         "yíxià": "a bit, quickly",
-         "yùdìng": "booking"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Xíng, nà jiù zhèyàng. Xīngqīliù jiàn!",
-        "script": "行，那就这样。星期六见！",
-        "en": "Great, it's settled. See you Saturday!",
-        "gloss": {
-         "xíng": "OK",
-         "nà": "then",
-         "zhèyàng": "like this (nà jiù zhèyàng = that's settled)",
-         "xīngqīliù": "Saturday",
-         "jiàn": "to see"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Giving opinions: a new film",
-      "situation": "Talking with a friend over coffee",
-      "region": "general",
-      "lines": [
-       {
-        "who": "Friend",
-        "text": "Nǐ kàn le nà bù xīn diànyǐng méiyǒu? Juéde zěnmeyàng?",
-        "script": "你看了那部新电影没有？觉得怎么样？",
-        "en": "Have you seen that new film? What did you think?",
-        "gloss": {
-         "kàn": "to watch",
-         "bù": "measure word for films",
-         "xīn": "new",
-         "diànyǐng": "film",
-         "juéde": "to feel, think",
-         "zěnmeyàng": "how"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Kàn le. Shuō shíhuà, yìbān ba, yǒudiǎnr cháng.",
-        "script": "看了。说实话，一般吧，有点儿长。",
-        "en": "I have. To be honest, it's so-so, a bit long.",
-        "gloss": {
-         "kàn": "to watch",
-         "shuō": "to say",
-         "shíhuà": "the truth (shuō shíhuà = honestly)",
-         "yìbān": "ordinary, so-so",
-         "yǒudiǎnr": "a bit (northern -r)",
-         "cháng": "long"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Zhēn de? Wǎngshang dōu shuō tèbié hǎokàn.",
-        "script": "真的？网上都说特别好看。",
-        "en": "Really? Everyone online says it's great.",
-        "gloss": {
-         "zhēn": "real",
-         "wǎngshang": "online",
-         "shuō": "to say",
-         "tèbié": "especially, really",
-         "hǎokàn": "good to watch"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Huàmiàn tǐng piàoliang, jiùshì jiéwěi yǒudiǎnr làn.",
-        "script": "画面挺漂亮，就是结尾有点儿烂。",
-        "en": "The visuals are pretty nice, it's just that the ending is a bit rubbish.",
-        "gloss": {
-         "huàmiàn": "picture, visuals",
-         "tǐng": "quite",
-         "piàoliang": "beautiful",
-         "jiùshì": "it's just that",
-         "jiéwěi": "ending",
-         "yǒudiǎnr": "a bit",
-         "làn": "rubbish, rotten (slang)"
-        }
-       },
-       {
-        "who": "Friend",
-        "text": "Hā, nǐ yāoqiú tài gāo le ba!",
-        "script": "哈，你要求太高了吧！",
-        "en": "Ha, your standards are too high!",
-        "gloss": {
-         "hā": "ha",
-         "yāoqiú": "demands, standards",
-         "tài": "too",
-         "gāo": "high"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Kěnéng ba. Nǐ zìjǐ qù kànkan, ránhòu gàosu wǒ.",
-        "script": "可能吧。你自己去看看，然后告诉我。",
-        "en": "Maybe. Go and see it yourself, then tell me.",
-        "gloss": {
-         "kěnéng": "maybe",
-         "zìjǐ": "yourself",
-         "kànkan": "take a look",
-         "ránhòu": "then",
-         "gàosu": "to tell"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   "quote": {
-    "text": "Zǐ fēi yú, ān zhī yú zhī lè?",
-    "script": "子非鱼，安知鱼之乐？",
-    "en": "You are not a fish; how do you know the joy of fish?",
-    "gloss": {
-     "zǐ": "you (classical, respectful)",
-     "fēi": "are not",
-     "yú": "fish",
-     "ān": "how (classical)",
-     "zhī": "to know; also 'of' (yú zhī lè = the fish's joy)",
-     "lè": "joy, happiness"
-    },
-    "who": "Huìzǐ (Hui Shi), in the Zhuāngzǐ",
-    "when": "4th century BC",
-    "about": "In the 'Autumn Floods' chapter of the Zhuangzi, Zhuangzi and his friend Huizi watch fish from a bridge over the Hao river; when Zhuangzi says the fish are happy, Huizi fires back this line, and «zǐ fēi yú» is still shorthand for 'you can't know how someone else feels'."
-   },
-   "lit": {
-    "text": "Yuè luò wū tí shuāng mǎn tiān, jiāng fēng yú huǒ duì chóu mián.",
-    "script": "月落乌啼霜满天，江枫渔火对愁眠。",
-    "en": "The moon sets, crows caw, frost fills the sky; by river maples and fishing-boat lights I lie with my sorrow, sleepless.",
-    "gloss": {
-     "yuè": "moon",
-     "luò": "to set, fall",
-     "wū": "crow",
-     "tí": "to caw, cry",
-     "shuāng": "frost",
-     "mǎn": "to fill",
-     "tiān": "sky",
-     "jiāng": "river",
-     "fēng": "maple",
-     "yú": "fishing",
-     "huǒ": "fire, lights",
-     "duì": "facing",
-     "chóu": "sorrow, worry",
-     "mián": "to sleep"
-    },
-    "author": "Zhāng Jì",
-    "work": "Fēng Qiáo yè bó (Night Mooring by Maple Bridge)",
-    "when": "8th century",
-    "about": "Written by a traveller moored at Maple Bridge outside Suzhou, whose next lines hear the midnight bell of Hanshan Temple; it is one of the best-known Tang quatrains and made the temple famous with readers ever since."
-   },
-   "vocab": {
-    "A": [
-     {
-      "word": "miànbāo",
-      "wordScript": "面包",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "bread, a bread roll",
-      "note": "In China miànbāo usually means soft, often sweet bakery bread, eaten for breakfast or as a snack rather than with meals.",
-      "example": "Zǎoshang wǒ chī miànbāo, hē niúnǎi.",
-      "exScript": "早上我吃面包，喝牛奶。",
-      "exampleEn": "In the morning I eat bread and drink milk.",
-      "exGloss": {
-       "zǎoshang": "morning",
-       "chī": "to eat",
-       "miànbāo": "bread",
-       "hē": "to drink",
-       "niúnǎi": "milk"
-      }
-     },
-     {
-      "word": "kāi mén",
-      "wordScript": "开门",
-      "pos": "verb phrase",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "to be open (for business); literally 'open the door'",
-      "note": "The opposite is guān mén, 'to close'. Shops, banks and museums all kāi mén.",
-      "example": "Zhè jiā shāngdiàn jǐ diǎn kāi mén?",
-      "exScript": "这家商店几点开门？",
-      "exampleEn": "What time does this shop open?",
-      "exGloss": {
-       "jiā": "measure word for shops",
-       "shāngdiàn": "shop",
-       "jǐ": "what, how many",
-       "diǎn": "o'clock",
-       "kāi": "to open",
-       "mén": "door"
-      }
-     }
-    ],
-    "B": [
-     {
-      "word": "gǎi tiān",
-      "wordScript": "改天",
-      "pos": "adverb",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "some other day",
-      "note": "A soft way to postpone. Careful: «gǎi tiān zài shuō» ('let's talk about it another day') can also be a polite 'probably never'.",
-      "example": "Jīntiān tài lèi le, gǎi tiān zài jù ba.",
-      "exScript": "今天太累了，改天再聚吧。",
-      "exampleEn": "I'm too tired today, let's get together another day.",
-      "exGloss": {
-       "tài": "too",
-       "lèi": "tired",
-       "gǎi": "to change",
-       "tiān": "day",
-       "zài": "again",
-       "jù": "to get together"
-      }
-     },
-     {
-      "word": "làn",
-      "wordScript": "烂",
-      "pos": "slang",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "rubbish, terrible (literally 'rotten, mushy')",
-      "note": "Làn piàn is a terrible film; làn wěi ('rotten tail') is a project left unfinished or a story with a botched ending.",
-      "example": "Zhè bù diànyǐng tài làn le, wǒ kàn le yíbàn jiù zǒu le.",
-      "exScript": "这部电影太烂了，我看了一半就走了。",
-      "exampleEn": "This film was so bad I walked out halfway.",
-      "exGloss": {
-       "bù": "measure word for films",
-       "diànyǐng": "film",
-       "tài": "too",
-       "làn": "rubbish",
-       "kàn": "to watch",
-       "yíbàn": "half",
-       "zǒu": "to leave"
-      }
-     }
-    ],
-    "C": [
-     {
-      "word": "wéichí",
-      "wordScript": "维持",
-      "pos": "verb",
-      "region": "general",
-      "ties": "news",
-      "meaning": "to keep (at), maintain",
-      "note": "Common in the news and in daily talk: wéichí xiànzhuàng, 'keep things as they are'.",
-      "example": "Yībǎo jiāofèi míngnián wéichí bú biàn, nǎinai sōng le yì kǒu qì.",
-      "exScript": "医保缴费明年维持不变，奶奶松了一口气。",
-      "exampleEn": "The medical insurance fee is staying the same next year, and Grandma breathed a sigh of relief.",
-      "exGloss": {
-       "yībǎo": "medical insurance",
-       "jiāofèi": "fee, contribution",
-       "míngnián": "next year",
-       "wéichí": "to keep",
-       "biàn": "to change",
-       "nǎinai": "grandma",
-       "sōng": "to loosen",
-       "kǒu": "a mouthful",
-       "qì": "breath (sōng yì kǒu qì = sigh with relief)"
-      }
-     },
-     {
-      "word": "zǐ fēi yú",
-      "wordScript": "子非鱼",
-      "pos": "idiom",
-      "region": "general",
-      "ties": "quote",
-      "meaning": "you're not me, so how would you know how I feel",
-      "note": "Still used, often half-joking, when someone claims to know your feelings; the full line «Zǐ fēi yú, ān zhī yú zhī lè?» is just as common.",
-      "example": "Kàn zhe chí lǐ de yú, tā shuō: «Yú hěn kuàilè.» Wǒ xiào tā: «Zǐ fēi yú!»",
-      "exScript": "看着池里的鱼，他说：“鱼很快乐。”我笑他：“子非鱼！”",
-      "exampleEn": "Watching the fish in the pond, he said, 'The fish are happy.' I laughed at him: 'You're not a fish!'",
-      "exGloss": {
-       "kàn": "to look",
-       "zhe": "-ing",
-       "chí": "pond",
-       "lǐ": "inside",
-       "yú": "fish",
-       "shuō": "to say",
-       "kuàilè": "happy",
-       "xiào": "to laugh at",
-       "zǐ": "you (classical)",
-       "fēi": "are not"
-      }
-     }
-    ]
-   },
-   "quiz": [
-    {
-     "level": "A1",
-     "ref": "phrase1",
-     "q": "At the shop the clerk asks 'Yào dàizi ma?'. What are they asking?",
-     "options": [
-      "Do you need a bag?",
-      "Do you want a receipt?",
-      "Do you want it heated?",
-      "Do you have a card?"
-     ],
-     "answer": 0,
-     "why": "Dàizi is 'bag', and yào … ma? offers it: 'Want a bag?'",
-     "lesson": "Yào can sound like a demand ('you must'), but with ma at the end it is simply an offer; listen for the noun in the middle."
-    },
-    {
-     "level": "A2",
-     "ref": "news",
-     "q": "According to the headline, how much does each resident pay for medical insurance next year?",
-     "options": [
-      "40 yuan",
-      "4,000 yuan",
-      "400 yuan",
-      "14 yuan"
-     ],
-     "answer": 2,
-     "why": "Sìbǎi yuán: sì is four and bǎi is hundred, so 400 yuan.",
-     "lesson": "Sì (four) and shí (ten) are easy to mix up by ear, and bǎi gets confused with qiān (thousand); build the number piece by piece."
-    },
-    {
-     "level": "B1",
-     "ref": "phrase1",
-     "q": "Péngyou shuō «Méi shìr, nà gǎi tiān ba». Tā de yìsi shì shénme?",
-     "options": [
-      "Jīntiān yídìng yào lái",
-      "Huàn yì tiān zài jiànmiàn",
-      "Tā shēngqì le",
-      "Tā yě yào jiābān"
-     ],
-     "answer": 1,
-     "why": "Méi shìr means 'no problem' and gǎi tiān means 'another day': let's meet some other time.",
-     "lesson": "Gǎi means 'change', so some learners think the plan is being changed to today; gǎi tiān swaps the day out, it doesn't fix a new one."
-    },
-    {
-     "level": "B2",
-     "ref": "vocab2",
-     "q": "Yǒu rén shuō yí bù diànyǐng «tài làn le». Tā juéde zhè bù diànyǐng zěnmeyàng?",
-     "options": [
-      "Hěn chà",
-      "Hěn cháng",
-      "Hěn kěpà",
-      "Hěn hǎoxiào"
-     ],
-     "answer": 0,
-     "why": "Làn, literally 'rotten', is slang for 'rubbish': the film is bad.",
-     "lesson": "Làn also describes overcooked, mushy food, so 'too long' or 'dragging' can seem right; as a verdict on a film or a plan it simply means poor quality."
-    },
-    {
-     "level": "C1",
-     "ref": "news",
-     "q": "Guójiā Yībǎojú xuānbù, èr líng èr qī nián jūmín yībǎo gèrén jiāofèi biāozhǔn zěnmeyàng?",
-     "options": [
-      "Zhǎng dào wǔbǎi yuán",
-      "Wéichí sìbǎi yuán bú biàn",
-      "Jiàng dào sānbǎi yuán",
-      "Quánbù miǎnfèi"
-     ],
-     "answer": 1,
-     "why": "Wéichí sìbǎi yuán bú biàn: it stays at 400 yuan, unchanged.",
-     "lesson": "Headlines about fees usually report a rise, so readers expect zhǎng; wéichí … bú biàn is the set phrase for 'held where it was'."
-    },
-    {
-     "level": "C2",
-     "ref": "quote",
-     "q": "«Zǐ fēi yú, ān zhī yú zhī lè?» Zhè jù huà de yìsi shì shénme?",
-     "options": [
-      "Nǐ wèishénme bù chī yú?",
-      "Yú zài nǎr zuì kuàilè?",
-      "Nǐ shì yú, suǒyǐ nǐ kuàilè.",
-      "Nǐ bú shì yú, zěnme zhīdào yú kuàilè?"
-     ],
-     "answer": 3,
-     "why": "Zǐ is 'you', fēi is 'are not', ān zhī is 'how know': you aren't a fish, so how can you know its joy?",
-     "lesson": "In modern Mandarin zhī mostly means 'of', and ān suggests 'safe', so the line looks like it's about where fish are happy; in classical Chinese ān zhī is a rhetorical 'how could you know'."
-    }
-   ],
-   "tip": {
-    "title": "Ne: 'and what about…?'",
-    "text": "Put ne after a noun or pronoun to bounce a question back without repeating it: Wǒ hē chá, nǐ ne? 'I'm having tea, and you?' On its own, Wǒ de yàoshi ne? means 'Where are my keys?' Unlike ma, which turns a statement into a yes/no question, ne asks 'and this one?' and keeps the conversation flowing."
-   },
-   "fun": {
-    "kind": "joke",
-    "region": "general",
-    "text": "Lǎoshī: «Xiǎo Míng, nǐ zěnme yòu chídào le?» Xiǎo Míng: «Yīnwèi lù shang yǒu ge páizi xiězhe: Xuéxiào fùjìn, qǐng màn xíng.»",
-    "script": "老师：“小明，你怎么又迟到了？”小明：“因为路上有个牌子写着：学校附近，请慢行。”",
-    "gloss": {
-     "lǎoshī": "teacher",
-     "xiǎo": "little (Xiǎo Míng: the classic joke kid)",
-     "míng": "bright (a given name)",
-     "zěnme": "how come",
-     "yòu": "again",
-     "chídào": "to be late",
-     "yīnwèi": "because",
-     "lù": "road",
-     "shang": "on",
-     "páizi": "sign",
-     "xiězhe": "says, is written",
-     "xuéxiào": "school",
-     "fùjìn": "nearby",
-     "qǐng": "please",
-     "màn": "slowly",
-     "xíng": "to go, travel"
-    },
-    "literal": "Teacher: 'Xiao Ming, how come you're late again?' Xiao Ming: 'Because there's a sign on the road that says: School nearby, please go slowly.'",
-    "meaning": "Xiao Ming obeys a road sign meant for drivers and uses it as his excuse.",
-    "culture": "Xiǎo Míng ('Little Ming') is the everyman schoolboy of Chinese jokes and textbook maths problems; a whole genre of Xiǎo Míng jokes has him outwitting teachers and parents with literal-minded logic."
-   }
-  },
-  "ru": {
-   "news": [
-    {
-     "topic": "Vokzaly · Moskva",
-     "source": "https://www.vedomosti.ru/business/news/2026/12/12/1420319-yaroslavskii-zakroyut",
-     "levels": {
-      "A": {
-       "text": "V Moskve zakryvayut Yaroslavskiy vokzal na remont.",
-       "script": "В Москве закрывают Ярославский вокзал на ремонт.",
-       "en": "In Moscow, Yaroslavsky station is closing for repairs.",
-       "gloss": {
-        "zakryvayut": "they are closing",
-        "yaroslavskiy": "Yaroslavsky (named after the city of Yaroslavl)",
-        "vokzal": "railway station",
-        "remont": "repairs, renovation"
-       }
-      },
-      "B": {
-       "text": "Sobyanin napisal, chto s 15 dekabrya Yaroslavskiy vokzal zakroyut, no elektrichki i poyezda budut khodit kak obychno.",
-       "script": "Собянин написал, что с 15 декабря Ярославский вокзал закроют, но электрички и поезда будут ходить как обычно.",
-       "en": "Sobyanin wrote that Yaroslavsky station will close from 15 December, but suburban and long-distance trains will run as usual.",
-       "gloss": {
-        "sobyanin": "Sobyanin (Moscow's mayor)",
-        "napisal": "wrote",
-        "dekabrya": "of December",
-        "yaroslavskiy": "Yaroslavsky",
-        "vokzal": "railway station",
-        "zakroyut": "they will close",
-        "elektrichki": "suburban trains",
-        "poyezda": "trains",
-        "budut": "will",
-        "khodit": "to run, go",
-        "obychno": "usually (kak obychno = as usual)"
-       }
-      },
-      "C": {
-       "text": "Mer Moskvy Sergey Sobyanin soobshchil, chto s 15 dekabrya zdaniye Yaroslavskogo vokzala zakryvayetsya na masshtabnuyu rekonstruktsiyu: kassy i zaly ozhidaniya pereyedut na sosedniye Leningradskiy i Kazanskiy vokzaly, a obnovlyonnyy vokzal planiruyut otkryt do kontsa 2028 goda.",
-       "script": "Мэр Москвы Сергей Собянин сообщил, что с 15 декабря здание Ярославского вокзала закрывается на масштабную реконструкцию: кассы и залы ожидания переедут на соседние Ленинградский и Казанский вокзалы, а обновлённый вокзал планируют открыть до конца 2028 года.",
-       "en": "Moscow mayor Sergei Sobyanin said that from 15 December the Yaroslavsky station building closes for a large-scale reconstruction: ticket offices and waiting rooms will move to the neighbouring Leningradsky and Kazansky stations, and the renovated station is due to open by the end of 2028.",
-       "gloss": {
-        "mer": "mayor",
-        "moskvy": "of Moscow",
-        "sergey": "Sergei",
-        "sobyanin": "Sobyanin",
-        "soobshchil": "announced, reported",
-        "dekabrya": "of December",
-        "zdaniye": "building",
-        "yaroslavskogo": "Yaroslavsky (of)",
-        "vokzala": "of the station",
-        "zakryvayetsya": "closes",
-        "masshtabnuyu": "large-scale",
-        "rekonstruktsiyu": "reconstruction",
-        "kassy": "ticket offices",
-        "zaly": "halls",
-        "ozhidaniya": "of waiting (zaly ozhidaniya = waiting rooms)",
-        "pereyedut": "will move",
-        "sosedniye": "neighbouring",
-        "leningradskiy": "Leningradsky",
-        "kazanskiy": "Kazansky",
-        "vokzaly": "stations",
-        "obnovlyonnyy": "renovated",
-        "vokzal": "station",
-        "planiruyut": "they plan",
-        "otkryt": "to open",
-        "kontsa": "end (of)"
-       }
-      }
-     }
-    }
-   ],
-   "phrases": {
-    "A": [
-     {
-      "topic": "Taking a taxi",
-      "situation": "Getting into a taxi you booked on an app",
-      "region": "Moskva",
-      "lines": [
-       {
-        "who": "Driver",
-        "text": "Dobryy den! Vy na Tverskuyu?",
-        "script": "Добрый день! Вы на Тверскую?",
-        "en": "Good afternoon! Are you going to Tverskaya?",
-        "gloss": {
-         "dobryy": "good",
-         "den": "day (dobryy den = good afternoon)",
-         "tverskuyu": "Tverskaya (street)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Da, dom desyat, pozhaluysta.",
-        "script": "Да, дом десять, пожалуйста.",
-        "en": "Yes, number ten, please.",
-        "gloss": {
-         "dom": "building, house",
-         "desyat": "ten",
-         "pozhaluysta": "please"
-        }
-       },
-       {
-        "who": "Driver",
-        "text": "Khorosho. Pristegnites, pozhaluysta.",
-        "script": "Хорошо. Пристегнитесь, пожалуйста.",
-        "en": "OK. Fasten your seat belt, please.",
-        "gloss": {
-         "khorosho": "OK, good",
-         "pristegnites": "buckle up",
-         "pozhaluysta": "please"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Konechno. A dolgo yekhat?",
-        "script": "Конечно. А долго ехать?",
-        "en": "Of course. Is it a long drive?",
-        "gloss": {
-         "konechno": "of course",
-         "dolgo": "long (time)",
-         "yekhat": "to drive, ride"
-        }
-       },
-       {
-        "who": "Driver",
-        "text": "Minut dvadtsat, probki.",
-        "script": "Минут двадцать, пробки.",
-        "en": "About twenty minutes, there's traffic.",
-        "gloss": {
-         "minut": "minutes (putting it first = 'about')",
-         "dvadtsat": "twenty",
-         "probki": "traffic jams"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Nichego, ya ne speshu.",
-        "script": "Ничего, я не спешу.",
-        "en": "That's fine, I'm not in a hurry.",
-        "gloss": {
-         "nichego": "it's fine, no problem",
-         "speshu": "I'm hurrying"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "At the bakery",
-      "situation": "Buying pies and a bun at a bakery counter",
-      "region": "general",
-      "lines": [
-       {
-        "who": "Seller",
-        "text": "Zdravstvuyte! Chto vam?",
-        "script": "Здравствуйте! Что вам?",
-        "en": "Hello! What can I get you?",
-        "gloss": {
-         "zdravstvuyte": "hello",
-         "vam": "for you"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Dva pirozhka s kapustoy i odnu bulochku, pozhaluysta.",
-        "script": "Два пирожка с капустой и одну булочку, пожалуйста.",
-        "en": "Two cabbage pies and one bun, please.",
-        "gloss": {
-         "dva": "two",
-         "pirozhka": "small pies (pirozhok)",
-         "kapustoy": "cabbage",
-         "odnu": "one",
-         "bulochku": "bun, sweet roll",
-         "pozhaluysta": "please"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "S makom ili s koritsey?",
-        "script": "С маком или с корицей?",
-        "en": "Poppy seed or cinnamon?",
-        "gloss": {
-         "makom": "poppy seed",
-         "koritsey": "cinnamon"
-        }
-       },
-       {
-        "who": "You",
-        "text": "S koritsey. Skolko vsego?",
-        "script": "С корицей. Сколько всего?",
-        "en": "Cinnamon. How much altogether?",
-        "gloss": {
-         "koritsey": "cinnamon",
-         "skolko": "how much",
-         "vsego": "altogether"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "Dvesti sorok rubley.",
-        "script": "Двести сорок рублей.",
-        "en": "Two hundred and forty roubles.",
-        "gloss": {
-         "dvesti": "two hundred",
-         "sorok": "forty",
-         "rubley": "roubles"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Vot, pozhaluysta. Spasibo!",
-        "script": "Вот, пожалуйста. Спасибо!",
-        "en": "Here you are. Thanks!",
-        "gloss": {
-         "pozhaluysta": "please, here you are",
-         "spasibo": "thanks"
-        }
-       }
-      ]
-     }
-    ],
-    "B": [
-     {
-      "topic": "Flat problems: the heating barely works",
-      "situation": "Calling your landlady about a cold flat",
-      "region": "Moskva",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Allo, Tamara Petrovna? Eto Maksim, iz kvartiry na Profsoyuznoy.",
-        "script": "Алло, Тамара Петровна? Это Максим, из квартиры на Профсоюзной.",
-        "en": "Hello, Tamara Petrovna? It's Maksim, from the flat on Profsoyuznaya.",
-        "gloss": {
-         "allo": "hello (on the phone)",
-         "kvartiry": "flat (of)"
-        }
-       },
-       {
-        "who": "Landlady",
-        "text": "Da, Maksim, slushayu. Chto-to sluchilos?",
-        "script": "Да, Максим, слушаю. Что-то случилось?",
-        "en": "Yes, Maksim, go ahead. Has something happened?",
-        "gloss": {
-         "slushayu": "I'm listening (= go ahead)",
-         "chto-to": "something",
-         "sluchilos": "happened"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Da vot, batarei yele tyoplye, doma kholodina. Ya uzhe v svitere splyu.",
-        "script": "Да вот, батареи еле тёплые, дома холодина. Я уже в свитере сплю.",
-        "en": "Well, the radiators are barely warm, it's freezing at home. I'm already sleeping in a jumper.",
-        "gloss": {
-         "batarei": "radiators",
-         "yele": "barely",
-         "tyoplye": "warm",
-         "doma": "at home",
-         "kholodina": "freezing cold (colloquial)",
-         "svitere": "jumper, sweater",
-         "splyu": "I sleep"
-        }
-       },
-       {
-        "who": "Landlady",
-        "text": "Oy, nado zhe. A vy v upravlyayushchuyu kompaniyu zvonili?",
-        "script": "Ой, надо же. А вы в управляющую компанию звонили?",
-        "en": "Oh dear, fancy that. Have you called the management company?",
-        "gloss": {
-         "oy": "oh",
-         "nado": "needed (nado zhe = fancy that, oh dear)",
-         "zhe": "emphatic particle",
-         "upravlyayushchuyu": "managing",
-         "kompaniyu": "company",
-         "zvonili": "called"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Zvonil, govoryat: zhdite mastera. Uzhe tretiy den zhdu.",
-        "script": "Звонил, говорят: ждите мастера. Уже третий день жду.",
-        "en": "I did, they say: wait for the repairman. I've been waiting three days now.",
-        "gloss": {
-         "zvonil": "I called",
-         "govoryat": "they say",
-         "zhdite": "wait",
-         "mastera": "repairman",
-         "tretiy": "third",
-         "den": "day",
-         "zhdu": "I wait"
-        }
-       },
-       {
-        "who": "Landlady",
-        "text": "Ladno, ya sama im pozvonyu, razberyomsya. A poka vozmite obogrevatel iz kladovki.",
-        "script": "Ладно, я сама им позвоню, разберёмся. А пока возьмите обогреватель из кладовки.",
-        "en": "OK, I'll call them myself, we'll sort it out. Meanwhile take the heater from the storeroom.",
-        "gloss": {
-         "ladno": "OK, all right",
-         "sama": "myself",
-         "im": "them",
-         "pozvonyu": "I'll call",
-         "razberyomsya": "we'll sort it out",
-         "poka": "for now",
-         "vozmite": "take",
-         "obogrevatel": "heater",
-         "kladovki": "storeroom"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Spasibo vam ogromnoye!",
-        "script": "Спасибо вам огромное!",
-        "en": "Thank you so much!",
-        "gloss": {
-         "spasibo": "thanks",
-         "vam": "to you",
-         "ogromnoye": "huge"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Giving opinions: a new TV series",
-      "situation": "Chatting with a colleague at the coffee machine",
-      "region": "general",
-      "lines": [
-       {
-        "who": "Colleague",
-        "text": "Slushay, ty smotrel novyy serial pro vrachey?",
-        "script": "Слушай, ты смотрел новый сериал про врачей?",
-        "en": "Hey, have you watched the new series about doctors?",
-        "gloss": {
-         "slushay": "listen, hey",
-         "smotrel": "watched",
-         "novyy": "new",
-         "serial": "TV series",
-         "pro": "about",
-         "vrachey": "doctors"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Nu, dve serii posmotrel. Chestno govorya, tak sebe.",
-        "script": "Ну, две серии посмотрел. Честно говоря, так себе.",
-        "en": "Well, I watched two episodes. To be honest, it's so-so.",
-        "gloss": {
-         "nu": "well",
-         "dve": "two",
-         "serii": "episodes",
-         "posmotrel": "watched",
-         "chestno": "honestly",
-         "govorya": "speaking",
-         "sebe": "(tak sebe = so-so)"
-        }
-       },
-       {
-        "who": "Colleague",
-        "text": "Seryozno? A vse khvalyat.",
-        "script": "Серьёзно? А все хвалят.",
-        "en": "Seriously? Everyone's praising it.",
-        "gloss": {
-         "seryozno": "seriously",
-         "vse": "everyone",
-         "khvalyat": "praise"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Aktyory klassnye, ne sporyu. No syuzhet kakoy-to zatyanutyy.",
-        "script": "Актёры классные, не спорю. Но сюжет какой-то затянутый.",
-        "en": "The actors are great, I won't argue. But the plot drags somehow.",
-        "gloss": {
-         "aktyory": "actors",
-         "klassnye": "great (colloquial)",
-         "sporyu": "I argue",
-         "syuzhet": "plot",
-         "kakoy-to": "somehow, kind of",
-         "zatyanutyy": "dragged out"
-        }
-       },
-       {
-        "who": "Colleague",
-        "text": "Tak dalshe interesneye, ya tebe govoryu. Dosmotri khotya by do pyatoy.",
-        "script": "Так дальше интереснее, я тебе говорю. Досмотри хотя бы до пятой.",
-        "en": "But it gets better later, I'm telling you. Watch at least up to the fifth.",
-        "gloss": {
-         "dalshe": "further on",
-         "interesneye": "more interesting",
-         "tebe": "to you",
-         "govoryu": "I tell",
-         "dosmotri": "keep watching to",
-         "khotya": "at least (khotya by)",
-         "by": "(khotya by = at least)",
-         "pyatoy": "fifth"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ladno, ugovoril. Na vykhodnykh glyanu.",
-        "script": "Ладно, уговорил. На выходных гляну.",
-        "en": "OK, you've talked me into it. I'll take a look at the weekend.",
-        "gloss": {
-         "ladno": "OK",
-         "ugovoril": "you've persuaded (me)",
-         "vykhodnykh": "weekend",
-         "glyanu": "I'll take a look (colloquial)"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   "quote": {
-    "text": "Fakty — eto vozdukh uchyonogo.",
-    "script": "Факты — это воздух учёного.",
-    "en": "Facts are a scientist's air.",
-    "gloss": {
-     "fakty": "facts",
-     "vozdukh": "air",
-     "uchyonogo": "of a scientist"
-    },
-    "who": "Ivan Pavlov",
-    "when": "1930s",
-    "about": "The Nobel-winning physiologist wrote this in his letter to young scientists, comparing facts to the air a bird's wing must lean on to fly; Russian teachers still quote it to students starting out in science."
-   },
-   "lit": {
-    "text": "Svetit vsegda, svetit vezde, do dney poslednikh dontsa, svetit — i nikakikh gvozdey! Vot lozung moy — i solntsa!",
-    "script": "Светить всегда, светить везде, до дней последних донца, светить — и никаких гвоздей! Вот лозунг мой — и солнца!",
-    "en": "To shine always, to shine everywhere, to the very bottom of one's last days, to shine, and no nonsense! That's my motto, and the sun's!",
-    "gloss": {
-     "svetit": "to shine",
-     "vsegda": "always",
-     "vezde": "everywhere",
-     "dney": "days",
-     "poslednikh": "last",
-     "dontsa": "the very bottom",
-     "nikakikh": "no, none",
-     "gvozdey": "nails (i nikakikh gvozdey = and that's final)",
-     "lozung": "slogan, motto",
-     "moy": "my",
-     "solntsa": "the sun's"
-    },
-    "author": "Vladimir Mayakovskiy",
-    "work": "Neobychaynoye priklyucheniye, byvsheye s Vladimirom Mayakovskim letom na dache (An Extraordinary Adventure at the Dacha)",
-    "when": "1920",
-    "about": "In this playful poem Mayakovsky shouts at the sun to come down for tea at his dacha, and the two end up agreeing to shine together; its closing lines are among the most quoted in Russian."
-   },
-   "vocab": {
-    "A": [
-     {
-      "word": "probki",
-      "wordScript": "пробки",
-      "pos": "noun (plural)",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "traffic jams",
-      "note": "Singular probka, literally 'a cork'. A Moscow small-talk staple: ya stoyal v probke, 'I was stuck in traffic'.",
-      "example": "Utrom na Tverskoy vsegda probki.",
-      "exScript": "Утром на Тверской всегда пробки.",
-      "exampleEn": "There's always traffic on Tverskaya in the morning.",
-      "exGloss": {
-       "utrom": "in the morning",
-       "tverskoy": "Tverskaya (street)",
-       "vsegda": "always",
-       "probki": "traffic jams"
-      }
-     },
-     {
-      "word": "bulochka",
-      "wordScript": "булочка",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "a bun, a sweet roll",
-      "note": "Little form of bulka (a white loaf or bun). Bulochnaya, an older word for a bakery, is still seen on signs.",
-      "example": "Ya beru bulochku s makom k chayu.",
-      "exScript": "Я беру булочку с маком к чаю.",
-      "exampleEn": "I'll take a poppy-seed bun to go with my tea.",
-      "exGloss": {
-       "beru": "I take",
-       "bulochku": "bun",
-       "makom": "poppy seed",
-       "chayu": "tea"
-      }
-     }
-    ],
-    "B": [
-     {
-      "word": "kholodina",
-      "wordScript": "холодина",
-      "pos": "slang",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "freezing cold, bitter cold",
-      "note": "Spoken only; the neutral word is kholod. The hot-weather twin is zharishcha.",
-      "example": "Otopleniye ne rabotayet, v kvartire kholodina.",
-      "exScript": "Отопление не работает, в квартире холодина.",
-      "exampleEn": "The heating doesn't work, it's freezing in the flat.",
-      "exGloss": {
-       "otopleniye": "heating",
-       "rabotayet": "works",
-       "kvartire": "flat",
-       "kholodina": "freezing cold"
-      }
-     },
-     {
-      "word": "tak sebe",
-      "wordScript": "так себе",
-      "pos": "idiom",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "so-so, nothing special",
-      "note": "Said with a shrug about food, films or your mood: Kak dela? — Tak sebe.",
-      "example": "Serial tak sebe, no aktyory khoroshiye.",
-      "exScript": "Сериал так себе, но актёры хорошие.",
-      "exampleEn": "The series is so-so, but the actors are good.",
-      "exGloss": {
-       "serial": "TV series",
-       "sebe": "(tak sebe = so-so)",
-       "aktyory": "actors",
-       "khoroshiye": "good"
-      }
-     }
-    ],
-    "C": [
-     {
-      "word": "pereyekhat",
-      "wordScript": "переехать",
-      "pos": "verb",
-      "region": "general",
-      "ties": "news",
-      "meaning": "to move (house, office, premises)",
-      "note": "Perfective; the ongoing form is pereyezzhat, and a move is pereyezd. A popular saying claims odin pereyezd raven dvum pozharam, 'one move equals two fires'.",
-      "example": "Kassy vokzala pereyekhali v sosednee zdaniye.",
-      "exScript": "Кассы вокзала переехали в соседнее здание.",
-      "exampleEn": "The station's ticket offices have moved to the building next door.",
-      "exGloss": {
-       "kassy": "ticket offices",
-       "vokzala": "of the station",
-       "pereyekhali": "moved",
-       "sosednee": "neighbouring",
-       "zdaniye": "building"
-      }
-     },
-     {
-      "word": "i nikakikh gvozdey",
-      "wordScript": "и никаких гвоздей",
-      "pos": "idiom",
-      "region": "general",
-      "ties": "lit",
-      "meaning": "and that's final, no arguments",
-      "note": "Straight from Mayakovsky's poem; people still use it, often playfully, to close a discussion.",
-      "example": "Solntse skazalo: budu svetit kazhdyy den — i nikakikh gvozdey!",
-      "exScript": "Солнце сказало: буду светить каждый день — и никаких гвоздей!",
-      "exampleEn": "The sun said: I'll shine every day, and that's final!",
-      "exGloss": {
-       "solntse": "the sun",
-       "skazalo": "said",
-       "budu": "I will",
-       "svetit": "to shine",
-       "kazhdyy": "every",
-       "den": "day",
-       "nikakikh": "no",
-       "gvozdey": "nails"
-      }
-     }
-    ]
-   },
-   "quiz": [
-    {
-     "level": "A1",
-     "ref": "phrase2",
-     "q": "At the bakery you hear 'S makom ili s koritsey?'. What are you being asked?",
-     "options": [
-      "For here or to go?",
-      "Cash or card?",
-      "Poppy seed or cinnamon?",
-      "With milk or with sugar?"
-     ],
-     "answer": 2,
-     "why": "Mak is poppy seed and koritsa is cinnamon: the seller wants to know which bun you'd like.",
-     "lesson": "In a café 's … ili s …' often means milk or sugar, so learners guess drinks; here it follows a bun, and the two nouns are fillings."
-    },
-    {
-     "level": "A2",
-     "ref": "news",
-     "q": "According to the headline, why is Yaroslavsky station closing?",
-     "options": [
-      "Because of snow",
-      "For repairs",
-      "For a holiday",
-      "Because the trains have stopped"
-     ],
-     "answer": 1,
-     "why": "Na remont means 'for repairs, for renovation'.",
-     "lesson": "Remont looks like 'remount' or 'remove'; in Russian it is the everyday word for any repair job, from a flat to a railway station."
-    },
-    {
-     "level": "B1",
-     "ref": "phrase1",
-     "q": "Pochemu zhilets spit v svitere?",
-     "options": [
-      "Potomu chto on zabolel",
-      "Potomu chto doma kholodno",
-      "Potomu chto on lyubit etot sviter",
-      "Potomu chto okno slomano"
-     ],
-     "answer": 1,
-     "why": "Batarei yele tyoplye, doma kholodina: the radiators are barely warm, so it's freezing.",
-     "lesson": "Sleeping in a jumper might suggest being ill; the clue is kholodina, a colloquial word for bitter cold, not a symptom."
-    },
-    {
-     "level": "B2",
-     "ref": "vocab2",
-     "q": "Kollega govorit pro serial «tak sebe». Chto eto znachit?",
-     "options": [
-      "Ochen khorosho",
-      "Ochen strashno",
-      "Slishkom korotko",
-      "Nichego osobennogo, sredne"
-     ],
-     "answer": 3,
-     "why": "Tak sebe means 'so-so': nothing special.",
-     "lesson": "Sebe means 'oneself', so some read it as 'just for me, I liked it'; as a set phrase it's a lukewarm verdict."
-    },
-    {
-     "level": "C1",
-     "ref": "news",
-     "q": "Kuda pereyedut kassy i zaly ozhidaniya Yaroslavskogo vokzala?",
-     "options": [
-      "Na Leningradskiy i Kazanskiy vokzaly",
-      "Na Kurskiy vokzal",
-      "V metro",
-      "V aeroport"
-     ],
-     "answer": 0,
-     "why": "Kassy i zaly ozhidaniya pereyedut na sosedniye Leningradskiy i Kazanskiy vokzaly.",
-     "lesson": "Kursky is another big Moscow station and sounds just as likely; the key word is sosedniye, 'neighbouring': the three stations share Komsomolskaya Square."
-    },
-    {
-     "level": "C2",
-     "ref": "lit",
-     "q": "Chto znachit «i nikakikh gvozdey» v stikhakh Mayakovskogo?",
-     "options": [
-      "Nado zabit gvozdi",
-      "Bez instrumentov",
-      "I vsyo, nikakikh vozrazheniy",
-      "Solntse slomalos"
-     ],
-     "answer": 2,
-     "why": "It's an emphatic 'and that's final': shine, no excuses.",
-     "lesson": "Gvozdi are literally nails, so a building or tools reading is tempting; Mayakovsky's line turned it into an idiom for 'no ifs or buts'."
-    }
-   ],
-   "tip": {
-    "title": "Numbers choose the noun's ending",
-    "text": "After 1 a noun stays as it is: odin kot, one cat. After 2, 3 and 4 it takes the genitive singular: dva kota. From 5 to 20 it takes the genitive plural: pyat kotov. For bigger numbers the last digit decides, so 21 is dvadtsat odin kot and 22 is dvadtsat dva kota, but 11 to 14 always behave like 5."
-   },
-   "fun": {
-    "kind": "saying",
-    "region": "general",
-    "text": "Utro vechera mudreneye.",
-    "script": "Утро вечера мудренее.",
-    "gloss": {
-     "utro": "morning",
-     "vechera": "than the evening",
-     "mudreneye": "wiser"
-    },
-    "literal": "The morning is wiser than the evening.",
-    "meaning": "Sleep on it; things look clearer after a night's rest.",
-    "culture": "It comes from Russian fairy tales, where a wise heroine tells the worried hero to go to bed and face the impossible task in the morning. Today parents say it to children, and friends say it to anyone agonising over a decision late at night."
-   }
-  },
-  "fa": {
-   "news": [
-    {
-     "topic": "Havaa · Iraan",
-     "source": "https://www.mehrnews.com/news/7041085/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D9%87%D9%88%D8%A7%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B7-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%B1%D9%81-%DA%A9%D9%88%D9%84%D8%A7%DA%A9-%D9%88-%D8%B3%DB%8C%D9%84%D8%A7%D8%A8-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87",
-     "levels": {
-      "A": {
-       "text": "Emruz dar haft ostaan barf va baaraan-e ziyaad miaayad.",
-       "script": "امروز در هفت استان برف و باران زیاد می‌آید.",
-       "en": "Today heavy snow and rain are coming to seven provinces.",
-       "gloss": {
-        "haft": "seven",
-        "ostaan": "province",
-        "barf": "snow",
-        "baaraan-e": "rain (+ ezafe)",
-        "ziyaad": "a lot, heavy",
-        "miaayad": "comes, falls"
-       }
-      },
-      "B": {
-       "text": "Saazmaan-e havaashenaasi baraaye haft ostaan hoshdaar-e naarenji daad va goft mardom safar-e gheyr-e zaruri naravand.",
-       "script": "سازمان هواشناسی برای هفت استان هشدار نارنجی داد و گفت مردم سفر غیرضروری نروند.",
-       "en": "The weather service issued an orange warning for seven provinces and told people not to make unnecessary trips.",
-       "gloss": {
-        "saazmaan-e": "organisation (of)",
-        "havaashenaasi": "meteorology, weather service",
-        "haft": "seven",
-        "ostaan": "province",
-        "hoshdaar-e": "warning (+ ezafe)",
-        "naarenji": "orange",
-        "daad": "gave",
-        "goft": "said",
-        "mardom": "people",
-        "safar-e": "trip (+ ezafe)",
-        "gheyr-e": "non-, un-",
-        "zaruri": "necessary",
-        "naravand": "should not go"
-       }
-      },
-      "C": {
-       "text": "Saazmaan-e havaashenaasi-ye keshvar baa pishbini-ye tashdid-e faaliyat-e saamaane-ye baareshi, az ba'dazzohr-e yekshanbe taa seshanbe baraaye haft ostaan hoshdaar-e naarenji saader kard va nesbat be laghzandegi-ye jaadehaa va kolaak dar gardanehaa-ye kuhestaani hoshdaar daad.",
-       "script": "سازمان هواشناسی کشور با پیش‌بینی تشدید فعالیت سامانه بارشی، از بعدازظهر یکشنبه تا سه‌شنبه برای هفت استان هشدار نارنجی صادر کرد و نسبت به لغزندگی جاده‌ها و کولاک در گردنه‌های کوهستانی هشدار داد.",
-       "en": "Forecasting a stronger rain-and-snow system, Iran's weather service issued an orange warning for seven provinces from Sunday afternoon to Tuesday, cautioning about slippery roads and blizzards on mountain passes.",
-       "gloss": {
-        "saazmaan-e": "organisation (of)",
-        "havaashenaasi-ye": "meteorology (of)",
-        "keshvar": "the country",
-        "pishbini-ye": "forecast (of)",
-        "tashdid-e": "intensification (of)",
-        "faaliyat-e": "activity (of)",
-        "saamaane-ye": "system (of)",
-        "baareshi": "precipitation (adj.)",
-        "ba'dazzohr-e": "afternoon (of)",
-        "yekshanbe": "Sunday",
-        "seshanbe": "Tuesday",
-        "haft": "seven",
-        "ostaan": "province",
-        "hoshdaar-e": "warning (+ ezafe)",
-        "naarenji": "orange",
-        "saader": "issued",
-        "kard": "did (saader kard = issued)",
-        "nesbat": "regarding (nesbat be = about)",
-        "laghzandegi-ye": "slipperiness (of)",
-        "jaadehaa": "roads",
-        "kolaak": "blizzard",
-        "gardanehaa-ye": "mountain passes (of)",
-        "kuhestaani": "mountain (adj.)",
-        "hoshdaar": "warning",
-        "daad": "gave (hoshdaar daad = warned)"
-       }
-      }
-     }
-    }
-   ],
-   "phrases": {
-    "A": [
-     {
-      "topic": "Ordering tea at a teahouse",
-      "situation": "In a traditional teahouse",
-      "region": "Tehraan",
-      "lines": [
-       {
-        "who": "Waiter",
-        "text": "Khosh umadin! Chi meyl daarin?",
-        "script": "خوش اومدین! چی میل دارین؟",
-        "en": "Welcome! What would you like?",
-        "gloss": {
-         "khosh": "good, welcome",
-         "umadin": "you came (spoken; written aamadid)",
-         "meyl": "desire (meyl daashtan = to have, polite)",
-         "daarin": "you have (spoken; written daarid)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Ye chaay, lotfan. Baa nabaat.",
-        "script": "یه چای، لطفاً. با نبات.",
-        "en": "A tea, please. With rock candy.",
-        "gloss": {
-         "ye": "a, one (spoken yek)",
-         "chaay": "tea",
-         "lotfan": "please",
-         "nabaat": "rock candy"
-        }
-       },
-       {
-        "who": "Waiter",
-        "text": "Khormaa ham biyaaram?",
-        "script": "خرما هم بیارم؟",
-        "en": "Shall I bring some dates too?",
-        "gloss": {
-         "khormaa": "dates (fruit)",
-         "biyaaram": "shall I bring (spoken; written biyaavaram)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Na, mersi. Hamin bas-e.",
-        "script": "نه، مرسی. همین بسه.",
-        "en": "No, thanks. That's enough.",
-        "gloss": {
-         "mersi": "thanks (casual)",
-         "hamin": "just this",
-         "bas-e": "is enough (spoken; written bas ast)"
-        }
-       },
-       {
-        "who": "Waiter",
-        "text": "Chashm, alaan miaaram.",
-        "script": "چشم، الان میارم.",
-        "en": "Sure, bringing it now.",
-        "gloss": {
-         "chashm": "sure (literally 'eye')",
-         "alaan": "now",
-         "miaaram": "I bring (spoken; written miaavaram)"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Buying fruit",
-      "situation": "At a fruit stall",
-      "region": "Tehraan",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Aaghaa, porteghaal kiloyi chand-e?",
-        "script": "آقا، پرتقال کیلویی چنده؟",
-        "en": "Sir, how much are the oranges a kilo?",
-        "gloss": {
-         "aaghaa": "sir",
-         "porteghaal": "oranges",
-         "kiloyi": "per kilo",
-         "chand-e": "how much is (spoken)"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "Kiloyi hashtaad hezaar tomen.",
-        "script": "کیلویی هشتاد هزار تومن.",
-        "en": "Eighty thousand tomans a kilo.",
-        "gloss": {
-         "kiloyi": "per kilo",
-         "hashtaad": "eighty",
-         "hezaar": "thousand",
-         "tomen": "toman (spoken; written tomaan)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Do kilo bedin, lotfan.",
-        "script": "دو کیلو بدین، لطفاً.",
-        "en": "Two kilos, please.",
-        "gloss": {
-         "do": "two",
-         "kilo": "kilo",
-         "bedin": "give (spoken; written bedahid)",
-         "lotfan": "please"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "Sib ham daarim, taaze-st.",
-        "script": "سیب هم داریم، تازه‌ست.",
-        "en": "We've got apples too, they're fresh.",
-        "gloss": {
-         "sib": "apples",
-         "daarim": "we have",
-         "taaze-st": "it's fresh (spoken; written taaze ast)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Na, mamnun. Fe'lan hamin.",
-        "script": "نه، ممنون. فعلاً همین.",
-        "en": "No, thanks. Just this for now.",
-        "gloss": {
-         "mamnun": "thanks",
-         "fe'lan": "for now",
-         "hamin": "just this"
-        }
-       },
-       {
-        "who": "Seller",
-        "text": "Befarmaa, sad o shast hezaar mishe.",
-        "script": "بفرما، صد و شصت هزار می‌شه.",
-        "en": "Here you are, that's a hundred and sixty thousand.",
-        "gloss": {
-         "befarmaa": "here you are",
-         "sad": "hundred",
-         "o": "and",
-         "shast": "sixty",
-         "hezaar": "thousand",
-         "mishe": "it comes to (spoken; written mishavad)"
-        }
-       }
-      ]
-     }
-    ],
-    "B": [
-     {
-      "topic": "At the pharmacy: a dry cough",
-      "situation": "Asking the pharmacist for something for a cough",
-      "region": "Tehraan",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Salaam, khaste nabaashid. Ye sharbat-e sorfe mikhaastam.",
-        "script": "سلام، خسته نباشید. یه شربت سرفه می‌خواستم.",
-        "en": "Hello. I was looking for a cough syrup.",
-        "gloss": {
-         "salaam": "hello",
-         "khaste": "tired",
-         "nabaashid": "don't be (khaste nabaashid = greeting to someone at work)",
-         "ye": "a",
-         "sharbat-e": "syrup (of)",
-         "sorfe": "cough",
-         "mikhaastam": "I wanted (polite request)"
-        }
-       },
-       {
-        "who": "Pharmacist",
-        "text": "Sorfe-tun khoshk-e yaa khalt daare?",
-        "script": "سرفه‌تون خشکه یا خلط داره؟",
-        "en": "Is your cough dry, or is there phlegm?",
-        "gloss": {
-         "sorfe-tun": "your cough (spoken)",
-         "khoshk-e": "is dry (spoken)",
-         "khalt": "phlegm",
-         "daare": "has (spoken; written daarad)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Khoshk-e. Shabaa nemizaare bekhaabam.",
-        "script": "خشکه. شبا نمی‌ذاره بخوابم.",
-        "en": "Dry. At night it won't let me sleep.",
-        "gloss": {
-         "khoshk-e": "it's dry (spoken)",
-         "shabaa": "at night (spoken shab-haa)",
-         "nemizaare": "doesn't let (spoken; written nemigozaarad)",
-         "bekhaabam": "I sleep"
-        }
-       },
-       {
-        "who": "Pharmacist",
-        "text": "In sharbat ro shabi ye ghaashogh bokhorin. Tab ham daarin?",
-        "script": "این شربت رو شبی یه قاشق بخورین. تب هم دارین؟",
-        "en": "Take a spoonful of this syrup every night. Do you have a fever too?",
-        "gloss": {
-         "sharbat": "syrup",
-         "ro": "(object marker; spoken raa)",
-         "shabi": "every night",
-         "ye": "one",
-         "ghaashogh": "spoon",
-         "bokhorin": "take, eat (spoken; written bokhorid)",
-         "tab": "fever",
-         "daarin": "you have (spoken)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Na, khodaa ro shokr. Faghat galum ye kam misuze.",
-        "script": "نه، خدا رو شکر. فقط گلوم یه کم می‌سوزه.",
-        "en": "No, thank God. My throat just burns a little.",
-        "gloss": {
-         "khodaa": "God",
-         "ro": "(object marker, spoken)",
-         "shokr": "thanks (khodaa ro shokr = thank God)",
-         "faghat": "only",
-         "galum": "my throat (spoken; written galuyam)",
-         "ye": "a",
-         "kam": "little",
-         "misuze": "burns (spoken; written misuzad)"
-        }
-       },
-       {
-        "who": "Pharmacist",
-        "text": "Pas in ghors-e makidani ro ham bebarin.",
-        "script": "پس این قرص مکیدنی رو هم ببرین.",
-        "en": "Then take these lozenges as well.",
-        "gloss": {
-         "pas": "so, then",
-         "ghors-e": "tablet (of)",
-         "makidani": "for sucking (= lozenge)",
-         "ro": "(object marker, spoken)",
-         "bebarin": "take away (spoken; written bebarid)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Dast-etun dard nakone. Chand mishe?",
-        "script": "دستتون درد نکنه. چند می‌شه؟",
-        "en": "Thank you so much. How much is it?",
-        "gloss": {
-         "dast-etun": "your hand (spoken)",
-         "dard": "pain",
-         "nakone": "may it not do (spoken; dast-etun dard nakone = thanks)",
-         "chand": "how much",
-         "mishe": "does it come to (spoken)"
-        }
-       }
-      ]
-     },
-     {
-      "topic": "Asking a neighbour to move their car",
-      "situation": "In the building's car park, early morning",
-      "region": "Tehraan",
-      "lines": [
-       {
-        "who": "You",
-        "text": "Sobh bekheyr! Bebakhshid, maashin-etun posht-e maashin-e man-e.",
-        "script": "صبح بخیر! ببخشید، ماشینتون پشت ماشین منه.",
-        "en": "Good morning! Sorry, your car is behind mine.",
-        "gloss": {
-         "sobh": "morning",
-         "bekheyr": "good (sobh bekheyr = good morning)",
-         "bebakhshid": "excuse me, sorry",
-         "maashin-etun": "your car (spoken)",
-         "posht-e": "behind",
-         "maashin-e": "car (of)",
-         "man-e": "is mine (spoken)"
-        }
-       },
-       {
-        "who": "Neighbour",
-        "text": "Vaay, shermande! Dishab dir residam, jaa nabud.",
-        "script": "وای، شرمنده! دیشب دیر رسیدم، جا نبود.",
-        "en": "Oh, so sorry! I got back late last night and there was no space.",
-        "gloss": {
-         "vaay": "oh",
-         "shermande": "sorry (literally 'ashamed')",
-         "dishab": "last night",
-         "dir": "late",
-         "residam": "I arrived",
-         "jaa": "space, room",
-         "nabud": "there wasn't"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Eyb nadaare. Faghat man saa'at-e hasht baayad sar-e kaar baasham.",
-        "script": "عیب نداره. فقط من ساعت هشت باید سر کار باشم.",
-        "en": "No problem. It's just that I have to be at work at eight.",
-        "gloss": {
-         "eyb": "fault (eyb nadaare = no problem)",
-         "nadaare": "doesn't have (spoken)",
-         "faghat": "only, just",
-         "saa'at-e": "hour (of)",
-         "hasht": "eight",
-         "baayad": "must",
-         "sar-e": "at, on top of",
-         "kaar": "work",
-         "baasham": "I be"
-        }
-       },
-       {
-        "who": "Neighbour",
-        "text": "Hamin alaan miaam paayin. Ye daghighe sabr konin.",
-        "script": "همین الان میام پایین. یه دقیقه صبر کنین.",
-        "en": "I'm coming down right now. Give me a minute.",
-        "gloss": {
-         "hamin": "right (hamin alaan = right now)",
-         "alaan": "now",
-         "miaam": "I come (spoken; written miaayam)",
-         "paayin": "down",
-         "ye": "one",
-         "daghighe": "minute",
-         "sabr": "patience",
-         "konin": "do (spoken; sabr konin = wait)"
-        }
-       },
-       {
-        "who": "You",
-        "text": "Mamnun, lotf mikonin.",
-        "script": "ممنون، لطف می‌کنین.",
-        "en": "Thanks, that's kind of you.",
-        "gloss": {
-         "mamnun": "thanks",
-         "lotf": "kindness",
-         "mikonin": "you do (spoken)"
-        }
-       },
-       {
-        "who": "Neighbour",
-        "text": "Khaahesh mikonam. Dafe-ye ba'd havaas-am hast.",
-        "script": "خواهش می‌کنم. دفعه بعد حواسم هست.",
-        "en": "Not at all. Next time I'll be careful.",
-        "gloss": {
-         "khaahesh": "request (khaahesh mikonam = you're welcome)",
-         "mikonam": "I do",
-         "dafe-ye": "time (of)",
-         "ba'd": "next",
-         "havaas-am": "my attention (havaas-am hast = I'll watch out)"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   "quote": {
-    "text": "Biyaa taa jahaan raa be bad naspurim, be kushesh hame dast-e niki barim.",
-    "script": "بیا تا جهان را به بد نسپریم / به کوشش همه دست نیکی بریم",
-    "en": "Come, let us not hand the world over to evil; let us all strive and reach out a hand of goodness.",
-    "gloss": {
-     "biyaa": "come",
-     "jahaan": "world",
-     "bad": "evil, bad",
-     "naspurim": "let us not hand over",
-     "kushesh": "effort",
-     "hame": "all",
-     "dast-e": "hand (of)",
-     "niki": "goodness",
-     "barim": "let us bring, reach"
-    },
-    "who": "Ferdowsi",
-    "when": "c. 1000",
-    "about": "Ferdowsi spent decades on the Shahnameh, the epic of Iran's kings and heroes that kept Persian alive as a literary language; this couplet from it is quoted by Iranians as a simple call to do good together."
-   },
-   "lit": {
-    "text": "Del miravad ze dastam, saaheb-delaan khodaa raa; dardaa ke raaz-e penhaan khaahad shod aashkaaraa.",
-    "script": "دل می‌رود ز دستم صاحب‌دلان خدا را / دردا که راز پنهان خواهد شد آشکارا",
-    "en": "My heart is slipping from my hands, you who have hearts, for God's sake! Alas, the hidden secret will be revealed.",
-    "gloss": {
-     "del": "heart",
-     "miravad": "goes",
-     "ze": "from (old form of az)",
-     "dastam": "my hand",
-     "saaheb-delaan": "people of heart, the wise",
-     "khodaa": "God (khodaa raa = for God's sake)",
-     "dardaa": "alas",
-     "raaz-e": "secret (of)",
-     "penhaan": "hidden",
-     "khaahad": "will",
-     "shod": "become",
-     "aashkaaraa": "revealed (poetic form of aashkaar)"
-    },
-    "author": "Haafez (Hafez)",
-    "work": "Divaan-e Haafez, ghazal 5",
-    "when": "14th century",
-    "about": "The opening couplet of one of Hafez's best-loved ghazals, about a love that can no longer be kept secret; it is a favourite of singers and turns up often in fal-e Haafez, the custom of opening his Divan at random for advice."
-   },
-   "vocab": {
-    "A": [
-     {
-      "word": "nabaat",
-      "wordScript": "نبات",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "rock candy, crystal sugar",
-      "note": "Often on a stick and flavoured with saffron; Iranians stir it into tea and offer nabaat-tea to anyone feeling unwell.",
-      "example": "Maadar-bozorg chaay ro baa nabaat mikhore.",
-      "exScript": "مادربزرگ چای رو با نبات می‌خوره.",
-      "exampleEn": "Grandma drinks her tea with rock candy.",
-      "exGloss": {
-       "maadar-bozorg": "grandmother",
-       "chaay": "tea",
-       "ro": "(object marker, spoken)",
-       "nabaat": "rock candy",
-       "mikhore": "drinks (literally 'eats'; spoken mikhorad)"
-      }
-     },
-     {
-      "word": "porteghaal",
-      "wordScript": "پرتقال",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase2",
-      "meaning": "orange (the fruit)",
-      "note": "Named after Portugal, which brought sweet oranges east; the colour orange is naarenji, from naarenj, the bitter orange.",
-      "example": "Porteghaal-e shomaal kheyli shirin-e.",
-      "exScript": "پرتقال شمال خیلی شیرینه.",
-      "exampleEn": "Oranges from the north are really sweet.",
-      "exGloss": {
-       "porteghaal-e": "oranges (of)",
-       "shomaal": "the north (the Caspian provinces)",
-       "kheyli": "very",
-       "shirin-e": "is sweet (spoken)"
-      }
-     }
-    ],
-    "B": [
-     {
-      "word": "shermande",
-      "wordScript": "شرمنده",
-      "pos": "adjective / interjection",
-      "region": "Tehraan",
-      "ties": "phrase2",
-      "meaning": "sorry (literally 'ashamed')",
-      "note": "Sounds heavy but is an everyday apology in Tehran; shermande-am nakon ('don't make me ashamed') is how you protest someone's generosity.",
-      "example": "Shermande, maashin-am jaa-ye shomaa ro gereft.",
-      "exScript": "شرمنده، ماشینم جای شما رو گرفت.",
-      "exampleEn": "Sorry, my car took your spot.",
-      "exGloss": {
-       "shermande": "sorry",
-       "maashin-am": "my car",
-       "jaa-ye": "place (of)",
-       "ro": "(object marker, spoken)",
-       "gereft": "took"
-      }
-     },
-     {
-      "word": "sorfe",
-      "wordScript": "سرفه",
-      "pos": "noun",
-      "region": "general",
-      "ties": "phrase1",
-      "meaning": "a cough",
-      "note": "Sorfe kardan is 'to cough'; sharbat-e sorfe is cough syrup, and a dry cough is sorfe-ye khoshk.",
-      "example": "Bachche-am az dishab sorfe mikone.",
-      "exScript": "بچه‌م از دیشب سرفه می‌کنه.",
-      "exampleEn": "My child has been coughing since last night.",
-      "exGloss": {
-       "bachche-am": "my child (spoken)",
-       "dishab": "last night",
-       "sorfe": "cough",
-       "mikone": "does (spoken; sorfe kardan = to cough)"
-      }
-     }
-    ],
-    "C": [
-     {
-      "word": "kolaak",
-      "wordScript": "کولاک",
-      "pos": "noun",
-      "region": "general",
-      "ties": "news",
-      "meaning": "a blizzard, a snowstorm with strong wind",
-      "note": "Weather reports pair it with barf; people also say barf o buraan for a snowstorm.",
-      "example": "Tu gardane kolaak bud, majbur shodim bargardim.",
-      "exScript": "تو گردنه کولاک بود، مجبور شدیم برگردیم.",
-      "exampleEn": "There was a blizzard on the mountain pass, so we had to turn back.",
-      "exGloss": {
-       "tu": "in (spoken)",
-       "gardane": "mountain pass",
-       "kolaak": "blizzard",
-       "bud": "was",
-       "majbur": "forced",
-       "shodim": "we became (majbur shodim = we had to)",
-       "bargardim": "we turn back"
-      }
-     },
-     {
-      "word": "del az dast daadan",
-      "wordScript": "دل از دست دادن",
-      "pos": "idiom",
-      "region": "general",
-      "ties": "lit",
-      "meaning": "to lose one's heart, fall for someone or something",
-      "note": "Hafez's version is del miravad ze dastam, 'my heart is slipping from my hand'; ze is the old, poetic form of az.",
-      "example": "Baa didan-e Shiraaz dar bahaar, del az dast daadam.",
-      "exScript": "با دیدن شیراز در بهار، دل از دست دادم.",
-      "exampleEn": "Seeing Shiraz in spring, I lost my heart.",
-      "exGloss": {
-       "didan-e": "seeing (of)",
-       "bahaar": "spring",
-       "del": "heart",
-       "dast": "hand",
-       "daadam": "I gave"
-      }
-     }
-    ]
-   },
-   "quiz": [
-    {
-     "level": "A1",
-     "ref": "phrase1",
-     "q": "In the teahouse you ask for chaay 'baa nabaat'. What do you want with your tea?",
-     "options": [
-      "Milk",
-      "Rock candy",
-      "Lemon",
-      "Dates"
-     ],
-     "answer": 1,
-     "why": "Nabaat is rock candy, the crystal sugar Iranians stir into tea.",
-     "lesson": "The waiter also offers khormaa (dates), so 'dates' is tempting; baa nabaat is the sugar you ordered yourself."
-    },
-    {
-     "level": "A2",
-     "ref": "news",
-     "q": "What does the headline say is coming to seven provinces today?",
-     "options": [
-      "Hot sunshine",
-      "Strong wind only",
-      "Heavy snow and rain",
-      "Fog"
-     ],
-     "answer": 2,
-     "why": "Barf va baaraan-e ziyaad: a lot of snow and rain.",
-     "lesson": "Baaraan and barf look alike; barf is snow and baaraan is rain, and the headline has both."
-    },
-    {
-     "level": "B1",
-     "ref": "phrase2",
-     "q": "Hamsaaye chera maashin-esh ro posht-e maashin-e shomaa paark kard?",
-     "options": [
-      "Chon dishab dir resid va jaa nabud",
-      "Chon maashin-esh kharaab bud",
-      "Chon mikhaast shomaa ro bebine",
-      "Chon paarking ta'til bud"
-     ],
-     "answer": 0,
-     "why": "Dishab dir residam, jaa nabud: they got back late and there was no space.",
-     "lesson": "Shermande can make it sound like something went wrong with the car; it's just 'sorry', and the reason follows straight after."
-    },
-    {
-     "level": "B2",
-     "ref": "vocab1",
-     "q": "Vaghti kasi migeh «shermande», ma'mulan chi mikhaad bege?",
-     "options": [
-      "Kheyli asabaani-am",
-      "Bebakhshid",
-      "Khodaahaafez",
-      "Kheyli khoshhaal-am"
-     ],
-     "answer": 1,
-     "why": "In everyday Tehran speech shermande is a common way to say sorry.",
-     "lesson": "The dictionary meaning 'ashamed' sounds too dramatic for a parking mix-up, so learners hunt for a stronger feeling; in speech it's as light as 'sorry'."
-    },
-    {
-     "level": "C1",
-     "ref": "news",
-     "q": "Saazmaan-e havaashenaasi baraaye kodaam ruz-haa hoshdaar-e naarenji daad?",
-     "options": [
-      "Shanbe taa doshanbe",
-      "Faghat jom'e",
-      "Az ba'dazzohr-e yekshanbe taa seshanbe",
-      "Kol-e hafte"
-     ],
-     "answer": 2,
-     "why": "Az ba'dazzohr-e yekshanbe taa seshanbe: from Sunday afternoon to Tuesday.",
-     "lesson": "Shanbe, yekshanbe, doshanbe and seshanbe are numbered from Saturday, so it's easy to shift by a day; yek-shanbe is day one after Saturday, Sunday."
-    },
-    {
-     "level": "C2",
-     "ref": "lit",
-     "q": "Dar she'r-e Haafez, «ze dastam» yaa'ni chi?",
-     "options": [
-      "Baa dast-e man",
-      "Dast-e raast-am",
-      "Zir-e dast-am",
-      "Az dast-e man"
-     ],
-     "answer": 3,
-     "why": "Ze is the poetic short form of az, 'from': the heart slips from my hand.",
-     "lesson": "Ze looks like nothing in modern speech, so readers guess 'with' or 'under'; in classical poetry ze and az are interchangeable."
-    }
-   ],
-   "tip": {
-    "title": "Mi-: 'I'm doing' and 'I usually do'",
-    "text": "Put mi- before a present stem and one form covers both 'I eat' and 'I'm eating': mikhoram. Context sorts it out; for a clear 'right now', spoken Farsi adds daashtan: daaram mikhoram, 'I'm eating right now'. Put the same mi- on a past stem and you get 'used to' or 'was doing': mikhordam."
-   },
-   "fun": {
-    "kind": "idiom",
-    "region": "general",
-    "text": "Mu laa-ye derz-esh nemire.",
-    "script": "مو لای درزش نمی‌ره.",
-    "gloss": {
-     "mu": "hair",
-     "laa-ye": "into, between (of)",
-     "derz-esh": "its seam",
-     "nemire": "doesn't go (spoken; written nemiravad)"
-    },
-    "literal": "Not a hair goes into its seam.",
-    "meaning": "It's flawless, done with perfect precision.",
-    "culture": "Iranians say it of meticulous work, from a tailor's stitching to a well-kept set of accounts, and of a careful person who never slips up: kaar-esh mu laa-ye derz-esh nemire."
-   }
-  }
- },
  "2026-12-14": {
   "es": {
    "news": [
@@ -66316,6 +61698,2049 @@ var LINGUA_DAILY = {
     "literal": "Doing a job well comes from doing it a lot.",
     "meaning": "Practice makes perfect.",
     "culture": "It's what teachers, music masters and grandparents say to anyone fed up with calligraphy drills, setaar practice or a new language. The rhyme of kardan with por kardan makes it easy to remember, and it often hangs on classroom walls."
+   }
+  }
+ },
+ "2026-12-27": {
+  "zh": {
+   "news": [
+    {
+     "topic": "Jiùyè · Húběi",
+     "source": "https://english.news.cn/20261225/185d1a2ae6564982828c787fb38d7d2b/c.html",
+     "levels": {
+      "A": {
+       "text": "Guówù wěiyuán zài Húběi shuō: yào ràng gèng duō rén yǒu gōngzuò.",
+       "script": "国务委员在湖北说：要让更多人有工作。",
+       "en": "A state councilor in Hubei says more people must have jobs.",
+       "gloss": {
+        "guówù": "state affairs",
+        "wěiyuán": "member (guówù wěiyuán: state councilor)",
+        "húběi": "Hubei (province)",
+        "shuō": "says",
+        "yào": "must, need to",
+        "ràng": "let, make",
+        "gèng": "more",
+        "duō": "many",
+        "gōngzuò": "job, work"
+       }
+      },
+      "B": {
+       "text": "Guówù wěiyuán Shèn Yíqín zài Shíyàn hé Wǔhàn kǎochá shí shuō, yào kuòdà jiùyè, bǎochí jiùyè wěndìng.",
+       "script": "国务委员谌贻琴在十堰和武汉考察时说，要扩大就业，保持就业稳定。",
+       "en": "State Councilor Shen Yiqin said on a visit to Shiyan and Wuhan that jobs must be expanded and employment kept stable.",
+       "gloss": {
+        "guówù": "state affairs",
+        "wěiyuán": "member (guówù wěiyuán: state councilor)",
+        "shèn": "Shen (surname)",
+        "yíqín": "Yiqin (given name)",
+        "shíyàn": "Shiyan (city)",
+        "wǔhàn": "Wuhan (city)",
+        "kǎochá": "inspect, visit to inspect",
+        "shí": "when, during",
+        "shuō": "said",
+        "yào": "must",
+        "kuòdà": "expand",
+        "jiùyè": "employment",
+        "bǎochí": "keep, maintain",
+        "wěndìng": "stable"
+       }
+      },
+      "C": {
+       "text": "Guówù wěiyuán Shèn Yíqín zài Húběi Shíyàn, Wǔhàn kǎochá shí qiángdiào, yào kuòdà jiùyè, yōuhuà jiùyè jiégòu, jiāqiáng zhèngcè zhīchí hé fúwù, bìng tuīdòng jiāzhèng fúwùyè tízhì shēngjí.",
+       "script": "国务委员谌贻琴在湖北十堰、武汉考察时强调，要扩大就业、优化就业结构、加强政策支持和服务，并推动家政服务业提质升级。",
+       "en": "State Councilor Shen Yiqin, inspecting Shiyan and Wuhan in Hubei, stressed the need to expand employment, improve its structure, strengthen policy support and services, and push the household-services industry to raise its quality.",
+       "gloss": {
+        "guówù": "state affairs",
+        "wěiyuán": "member (guówù wěiyuán: state councilor)",
+        "shèn": "Shen (surname)",
+        "yíqín": "Yiqin (given name)",
+        "húběi": "Hubei (province)",
+        "shíyàn": "Shiyan (city)",
+        "wǔhàn": "Wuhan (city)",
+        "kǎochá": "inspect",
+        "shí": "when, during",
+        "qiángdiào": "stressed, emphasised",
+        "yào": "must, need to",
+        "kuòdà": "expand",
+        "jiùyè": "employment",
+        "yōuhuà": "optimise, improve",
+        "jiégòu": "structure",
+        "jiāqiáng": "strengthen",
+        "zhèngcè": "policy",
+        "zhīchí": "support",
+        "fúwù": "service(s)",
+        "bìng": "and also",
+        "tuīdòng": "push forward, promote",
+        "jiāzhèng": "household services, housekeeping",
+        "fúwùyè": "service industry",
+        "tízhì": "raise quality",
+        "shēngjí": "upgrade"
+       }
+      }
+     }
+    }
+   ],
+   "phrases": {
+    "A": [
+     {
+      "topic": "Shopping: a winter scarf",
+      "situation": "At a clothes stall on a shopping street",
+      "region": "mainland China",
+      "lines": [
+       {
+        "who": "Shop assistant",
+        "text": "Huānyíng guānglín! Nín xiǎng mǎi shénme?",
+        "script": "欢迎光临！您想买什么？",
+        "en": "Welcome! What would you like to buy?",
+        "gloss": {
+         "huānyíng": "welcome",
+         "guānglín": "your presence (set shop greeting)",
+         "nín": "you (polite)",
+         "xiǎng": "would like",
+         "mǎi": "buy",
+         "shénme": "what"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Wǒ xiǎng mǎi yì tiáo wéijīn.",
+        "script": "我想买一条围巾。",
+        "en": "I'd like to buy a scarf.",
+        "gloss": {
+         "xiǎng": "would like",
+         "mǎi": "buy",
+         "tiáo": "(measure word for long, thin things)",
+         "wéijīn": "scarf"
+        }
+       },
+       {
+        "who": "Shop assistant",
+        "text": "Zhè tiáo hóngsè de zěnmeyàng? Hěn nuǎnhuo.",
+        "script": "这条红色的怎么样？很暖和。",
+        "en": "How about this red one? It's very warm.",
+        "gloss": {
+         "tiáo": "(measure word for long things)",
+         "hóngsè": "red",
+         "zěnmeyàng": "how about it",
+         "nuǎnhuo": "warm"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Duōshao qián?",
+        "script": "多少钱？",
+        "en": "How much is it?",
+        "gloss": {
+         "duōshao": "how much",
+         "qián": "money"
+        }
+       },
+       {
+        "who": "Shop assistant",
+        "text": "Bāshí kuài.",
+        "script": "八十块。",
+        "en": "Eighty yuan.",
+        "gloss": {
+         "bāshí": "eighty",
+         "kuài": "yuan (spoken)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Hǎo, wǒ yào zhè tiáo.",
+        "script": "好，我要这条。",
+        "en": "OK, I'll take this one.",
+        "gloss": {
+         "hǎo": "OK, good",
+         "yào": "want, will take",
+         "tiáo": "(measure word)"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Asking the way to a pharmacy",
+      "situation": "On a street corner, asking a passer-by",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Qǐngwèn, fùjìn yǒu yàodiàn ma?",
+        "script": "请问，附近有药店吗？",
+        "en": "Excuse me, is there a pharmacy nearby?",
+        "gloss": {
+         "qǐngwèn": "excuse me (may I ask)",
+         "fùjìn": "nearby",
+         "yàodiàn": "pharmacy"
+        }
+       },
+       {
+        "who": "Passer-by",
+        "text": "Yǒu. Yìzhí zǒu, dào hónglǜdēng wǎng yòu guǎi.",
+        "script": "有。一直走，到红绿灯往右拐。",
+        "en": "Yes. Go straight, and at the traffic lights turn right.",
+        "gloss": {
+         "yìzhí": "straight on",
+         "zǒu": "walk, go",
+         "dào": "get to",
+         "hónglǜdēng": "traffic lights",
+         "wǎng": "towards",
+         "yòu": "right",
+         "guǎi": "turn"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Yuǎn ma?",
+        "script": "远吗？",
+        "en": "Is it far?",
+        "gloss": {
+         "yuǎn": "far"
+        }
+       },
+       {
+        "who": "Passer-by",
+        "text": "Bù yuǎn, zǒu lù wǔ fēnzhōng.",
+        "script": "不远，走路五分钟。",
+        "en": "Not far, five minutes on foot.",
+        "gloss": {
+         "yuǎn": "far",
+         "zǒu": "walk",
+         "lù": "road (zǒu lù: on foot)",
+         "wǔ": "five",
+         "fēnzhōng": "minutes"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Xièxie nín!",
+        "script": "谢谢您！",
+        "en": "Thank you!",
+        "gloss": {
+         "xièxie": "thank you",
+         "nín": "you (polite)"
+        }
+       },
+       {
+        "who": "Passer-by",
+        "text": "Bú kèqi.",
+        "script": "不客气。",
+        "en": "You're welcome.",
+        "gloss": {
+         "kèqi": "polite, standing on ceremony (bú kèqi: you're welcome)"
+        }
+       }
+      ]
+     }
+    ],
+    "B": [
+     {
+      "topic": "Making plans: a New Year's Day trip",
+      "situation": "Two friends chatting about the holiday",
+      "region": "northern China",
+      "lines": [
+       {
+        "who": "Friend",
+        "text": "Éi, Yuándàn fàng jià nǐ yǒu shénme ānpái?",
+        "script": "诶，元旦放假你有什么安排？",
+        "en": "Hey, got any plans for the New Year's Day holiday?",
+        "gloss": {
+         "éi": "hey",
+         "yuándàn": "New Year's Day",
+         "fàng": "let out",
+         "jià": "holiday (fàng jià: be on holiday)",
+         "shénme": "what, any",
+         "ānpái": "plans, arrangements"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Hái méi xiǎng hǎo ne. Zěnme le?",
+        "script": "还没想好呢。怎么了？",
+        "en": "Haven't decided yet. Why, what's up?",
+        "gloss": {
+         "méi": "not (yet)",
+         "xiǎng": "think",
+         "hǎo": "done (xiǎng hǎo: decide)",
+         "zěnme": "how",
+         "zěnme le": "what's up?"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Yào bù zánmen qù Hā'ěrbīn kàn bīngdēng ba? Tīngshuō tèbié zhuàngguān.",
+        "script": "要不咱们去哈尔滨看冰灯吧？听说特别壮观。",
+        "en": "How about we go to Harbin to see the ice lanterns? I hear they're really spectacular.",
+        "gloss": {
+         "yào": "want (yào bù: how about)",
+         "zánmen": "we, you and I (northern, colloquial)",
+         "hā'ěrbīn": "Harbin (city)",
+         "kàn": "see, look at",
+         "bīngdēng": "ice lanterns",
+         "tīngshuō": "I hear, people say",
+         "tèbié": "especially, really",
+         "zhuàngguān": "spectacular"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Hǎo shì hǎo, kěshì nàr tài lěng le, wǒ pà dòng chéng bīnggùnr.",
+        "script": "好是好，可是那儿太冷了，我怕冻成冰棍儿。",
+        "en": "Sounds good, but it's so cold there, I'm scared I'll freeze into an ice lolly.",
+        "gloss": {
+         "hǎo": "good (hǎo shì hǎo: good, but…)",
+         "kěshì": "but",
+         "nàr": "there",
+         "tài": "too",
+         "lěng": "cold",
+         "pà": "be afraid",
+         "dòng": "freeze",
+         "chéng": "into",
+         "bīnggùnr": "ice lolly, popsicle"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Méi shìr, duō chuān diǎnr jiù xíng. Wǒ lái dìng piào?",
+        "script": "没事儿，多穿点儿就行。我来订票？",
+        "en": "No worries, just wear a bit more. Shall I book the tickets?",
+        "gloss": {
+         "méi": "not have",
+         "shìr": "matter (méi shìr: no problem)",
+         "duō": "more",
+         "chuān": "wear",
+         "diǎnr": "a bit",
+         "xíng": "OK, fine",
+         "lái": "(I'll) do it",
+         "dìng": "book",
+         "piào": "ticket(s)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Xíng, nà jiù zhème dìng le! Wǒ wǎnshang bǎ qián zhuǎn gěi nǐ.",
+        "script": "行，那就这么定了！我晚上把钱转给你。",
+        "en": "OK, it's settled then! I'll transfer you the money tonight.",
+        "gloss": {
+         "xíng": "OK",
+         "zhème": "like this",
+         "dìng": "settle, fix",
+         "wǎnshang": "evening, tonight",
+         "bǎ": "(puts the object before the verb)",
+         "qián": "money",
+         "zhuǎn": "transfer",
+         "gěi": "to"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Voice message: asking a friend to pick you up",
+      "situation": "Sending a WeChat voice message from the train",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Wèi, Xiǎo Lǐ, wǒ zài gāotiě shang ne, dàgài liù diǎn bàn dào.",
+        "script": "喂，小李，我在高铁上呢，大概六点半到。",
+        "en": "Hey, Xiao Li, I'm on the high-speed train, I'll get in at about half six.",
+        "gloss": {
+         "wèi": "hello, hey (on the phone)",
+         "xiǎo": "little (friendly before a surname)",
+         "lǐ": "Li (surname)",
+         "gāotiě": "high-speed train",
+         "shang": "on",
+         "dàgài": "about, probably",
+         "liù": "six",
+         "diǎn": "o'clock",
+         "bàn": "half",
+         "dào": "arrive"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Nǐ fāngbiàn de huà, néng lái chēzhàn jiē wǒ yíxià ma? Xíngli tài chén le.",
+        "script": "你方便的话，能来车站接我一下吗？行李太沉了。",
+        "en": "If it suits you, could you come and pick me up at the station? My luggage is really heavy.",
+        "gloss": {
+         "fāngbiàn": "convenient",
+         "huà": "words (de huà: if)",
+         "néng": "can",
+         "chēzhàn": "station",
+         "jiē": "pick up, meet",
+         "yíxià": "(softens a request)",
+         "xíngli": "luggage",
+         "tài": "too, so",
+         "chén": "heavy (colloquial)"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Méi wèntí! Wǒ kāi chē guòqu, zài chūzhàn kǒu děng nǐ.",
+        "script": "没问题！我开车过去，在出站口等你。",
+        "en": "No problem! I'll drive over and wait for you at the exit.",
+        "gloss": {
+         "méi": "no",
+         "wèntí": "problem",
+         "kāi": "drive",
+         "chē": "car",
+         "guòqu": "go over",
+         "chūzhàn": "leaving the station",
+         "kǒu": "opening (chūzhàn kǒu: station exit)",
+         "děng": "wait for"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Tài gǎnxiè le! Wǎnfàn wǒ qǐng.",
+        "script": "太感谢了！晚饭我请。",
+        "en": "Thanks so much! Dinner's on me.",
+        "gloss": {
+         "tài": "so, too",
+         "gǎnxiè": "thank",
+         "wǎnfàn": "dinner",
+         "qǐng": "treat, invite"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Gēn wǒ hái kèqi shénme! Dào le gěi wǒ fā ge wèizhì.",
+        "script": "跟我还客气什么！到了给我发个位置。",
+        "en": "No need to be so formal with me! Send me your location when you get in.",
+        "gloss": {
+         "gēn": "with",
+         "kèqi": "be formal, stand on ceremony",
+         "shénme": "what (here: why bother)",
+         "dào": "arrive",
+         "gěi": "to",
+         "fā": "send",
+         "wèizhì": "location"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "quote": {
+    "text": "Xué rú bù jí, yóu kǒng shī zhī.",
+    "script": "学如不及，犹恐失之。",
+    "en": "Learn as if you could never catch up, and still fear losing what you have learned.",
+    "gloss": {
+     "xué": "learn, study",
+     "rú": "as if",
+     "jí": "reach, catch up",
+     "yóu": "still",
+     "kǒng": "fear",
+     "shī": "lose",
+     "zhī": "it (what is learned)"
+    },
+    "who": "Kǒngzǐ (Confucius)",
+    "when": "5th century BC",
+    "about": "From the Analects (8.17), Confucius's picture of the restless learner who never feels done is still quoted by teachers and parents to urge steady study."
+   },
+   "lit": {
+    "text": "Yǎo dìng qīng shān bú fàngsōng, lì gēn yuán zài pò yán zhōng.",
+    "script": "咬定青山不放松，立根原在破岩中。",
+    "en": "It bites into the green mountain and will not let go; its roots were set in a cracked rock from the start.",
+    "gloss": {
+     "yǎo": "bite",
+     "dìng": "firmly",
+     "qīng": "green",
+     "shān": "mountain",
+     "fàngsōng": "loosen, let go",
+     "lì": "set, stand",
+     "gēn": "root(s)",
+     "yuán": "originally, from the start",
+     "pò": "broken, cracked",
+     "yán": "rock",
+     "zhōng": "in, inside"
+    },
+    "author": "Zhèng Xiè (Zhèng Bǎnqiáo)",
+    "work": "Zhú shí (Bamboo and Rock)",
+    "when": "18th century",
+    "about": "The Qing painter-poet Zheng Banqiao, famous for his bamboo paintings, wrote this quatrain about bamboo clinging to rock; schoolchildren learn it, and its first line is used as a motto for perseverance."
+   },
+   "vocab": {
+    "A": [
+     {
+      "word": "gōngzuò",
+      "wordScript": "工作",
+      "pos": "noun / verb",
+      "region": "general",
+      "ties": "news",
+      "meaning": "job; to work",
+      "note": "As a verb: Nǐ zài nǎr gōngzuò? 'Where do you work?'",
+      "example": "Wǒ gēge zài Wǔhàn zhǎo dào le xīn gōngzuò.",
+      "exScript": "我哥哥在武汉找到了新工作。",
+      "exampleEn": "My older brother found a new job in Wuhan.",
+      "exGloss": {
+       "gēge": "older brother",
+       "wǔhàn": "Wuhan",
+       "zhǎo": "look for",
+       "dào": "(result: found)",
+       "xīn": "new",
+       "gōngzuò": "job"
+      }
+     },
+     {
+      "word": "yàodiàn",
+      "wordScript": "药店",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "pharmacy, chemist's",
+      "note": "Also yàofáng 药房. Yào alone means 'medicine'.",
+      "example": "Wǒ gǎnmào le, xiān qù yàodiàn mǎi diǎnr yào.",
+      "exScript": "我感冒了，先去药店买点儿药。",
+      "exampleEn": "I've caught a cold, so I'll go to the pharmacy first and buy some medicine.",
+      "exGloss": {
+       "gǎnmào": "catch a cold",
+       "xiān": "first",
+       "yàodiàn": "pharmacy",
+       "mǎi": "buy",
+       "diǎnr": "a bit, some",
+       "yào": "medicine"
+      }
+     }
+    ],
+    "B": [
+     {
+      "word": "yào bù",
+      "wordScript": "要不",
+      "pos": "conjunction (colloquial)",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "how about…; or else",
+      "note": "Used to float a suggestion, usually with ba at the end. Also yào bùrán.",
+      "example": "Huǒchē piào mài wán le, yào bù zánmen zuò fēijī qù ba?",
+      "exScript": "火车票卖完了，要不咱们坐飞机去吧？",
+      "exampleEn": "The train tickets are sold out, so how about we fly?",
+      "exGloss": {
+       "huǒchē": "train",
+       "piào": "ticket",
+       "mài": "sell",
+       "wán": "finished (mài wán: sold out)",
+       "yào": "(yào bù: how about)",
+       "zánmen": "we (you and I)",
+       "zuò": "take (transport)",
+       "fēijī": "plane"
+      }
+     },
+     {
+      "word": "jiē",
+      "wordScript": "接",
+      "pos": "verb",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "to pick up, meet (someone arriving)",
+      "note": "The opposite is sòng 送 'to see off'. Jiē diànhuà means 'to answer the phone'.",
+      "example": "Wǒ māma xià ge yuè lái, wǒ yào qù jīchǎng jiē tā.",
+      "exScript": "我妈妈下个月来，我要去机场接她。",
+      "exampleEn": "My mum is coming next month, and I'll go to the airport to pick her up.",
+      "exGloss": {
+       "māma": "mum",
+       "xià": "next",
+       "yuè": "month",
+       "yào": "will",
+       "jīchǎng": "airport",
+       "jiē": "pick up"
+      }
+     }
+    ],
+    "C": [
+     {
+      "word": "jiùyè",
+      "wordScript": "就业",
+      "pos": "noun / verb",
+      "region": "general",
+      "ties": "news",
+      "meaning": "employment; to get a job",
+      "note": "Everyday in talk about graduates: jiùyè nán 'jobs are hard to find'. Gōngzuò is the plain word for a job.",
+      "example": "Jīnnián bìyèshēng tài duō, jiùyè yālì hěn dà.",
+      "exScript": "今年毕业生太多，就业压力很大。",
+      "exampleEn": "There are so many graduates this year that the pressure to find work is huge.",
+      "exGloss": {
+       "jīnnián": "this year",
+       "bìyèshēng": "graduates",
+       "tài": "too",
+       "duō": "many",
+       "jiùyè": "employment",
+       "yālì": "pressure",
+       "dà": "big"
+      }
+     },
+     {
+      "word": "yǎo dìng",
+      "wordScript": "咬定",
+      "pos": "verb",
+      "region": "general",
+      "ties": "lit",
+      "meaning": "to stick firmly to, insist on (lit. bite down on)",
+      "note": "Still common: tā yǎo dìng shuō… 'he insists that…'. The whole line yǎo dìng qīng shān bú fàngsōng is a motto for perseverance.",
+      "example": "Tā yǎo dìng yí ge mùbiāo, shí nián dōu méi fàngqì.",
+      "exScript": "他咬定一个目标，十年都没放弃。",
+      "exampleEn": "He stuck to one goal and didn't give up for ten years.",
+      "exGloss": {
+       "yǎo": "bite",
+       "dìng": "firmly",
+       "mùbiāo": "goal",
+       "shí": "ten",
+       "méi": "not",
+       "fàngqì": "give up"
+      }
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "level": "A1",
+     "ref": "phrase1",
+     "q": "In the scarf shop, which line asks the price?",
+     "options": [
+      "Zěnmeyàng?",
+      "Huānyíng guānglín!",
+      "Duōshao qián?",
+      "Wǒ yào zhè tiáo."
+     ],
+     "answer": 2,
+     "why": "«Duōshao qián?» means 'how much money?', the everyday way to ask a price.",
+     "lesson": "Zěnmeyàng also ends in a question mark and asks 'how about it?', but it asks for an opinion, not a number."
+    },
+    {
+     "level": "A2",
+     "ref": "news",
+     "q": "The headline says more people must have what?",
+     "options": [
+      "houses",
+      "jobs",
+      "holidays",
+      "cars"
+     ],
+     "answer": 1,
+     "why": "«gèng duō rén yǒu gōngzuò»: more people have work. Gōngzuò is 'job, work'.",
+     "lesson": "Yǒu means 'have', so people guess something you own, like a house. Here what they should have is gōngzuò, a job."
+    },
+    {
+     "level": "B1",
+     "ref": "phrase1",
+     "q": "Péngyou shuō «Yào bù zánmen qù Hā'ěrbīn kàn bīngdēng ba?» Tā zài zuò shénme?",
+     "options": [
+      "Jùjué",
+      "Tíyì",
+      "Dàoqiàn",
+      "Fù qián"
+     ],
+     "answer": 1,
+     "why": "Yào bù … ba floats a suggestion: tíyì, 'to suggest'.",
+     "lesson": "Yào bù contains bù 'not', so it can look like a refusal (jùjué). Together, yào bù means 'how about…'."
+    },
+    {
+     "level": "B2",
+     "ref": "news",
+     "q": "Tóutiáo li, Shèn Yíqín zài nǎr kǎochá?",
+     "options": [
+      "Běijīng hé Shànghǎi",
+      "Chóngqìng hé Chéngdū",
+      "Guǎngzhōu hé Shēnzhèn",
+      "Shíyàn hé Wǔhàn"
+     ],
+     "answer": 3,
+     "why": "The headline says «zài Shíyàn hé Wǔhàn kǎochá»: both cities are in Hubei.",
+     "lesson": "With a national job policy, people expect the big-name cities. Kǎochá trips go to the provinces, and the headline names them."
+    },
+    {
+     "level": "C1",
+     "ref": "lit",
+     "q": "«Yǎo dìng qīng shān bú fàngsōng» yòng «yǎo dìng» xiě zhúzi de shénme tèdiǎn?",
+     "options": [
+      "Jiānchí bú fàng",
+      "Zhǎng de hěn kuài",
+      "Yánsè hěn qīng",
+      "Hěn róngyì duàn"
+     ],
+     "answer": 0,
+     "why": "Yǎo dìng, 'bite down hard', plus bú fàngsōng 'won't let go' paints bamboo as tenacious: jiānchí bú fàng.",
+     "lesson": "Qīng sits right after yǎo dìng, so readers fix on colour. Qīng belongs to the mountain, qīng shān; the verb is about grip."
+    },
+    {
+     "level": "C2",
+     "ref": "quote",
+     "q": "«Xué rú bù jí, yóu kǒng shī zhī» lǐ, «shī zhī» de «zhī» zhǐ shénme?",
+     "options": [
+      "xuéshēng",
+      "lǎoshī",
+      "suǒ xué de dōngxi",
+      "shíjiān"
+     ],
+     "answer": 2,
+     "why": "In Classical Chinese zhī here is an object pronoun, 'it': what you have learned, which you fear losing.",
+     "lesson": "In modern Chinese zhī is mostly the 'of' particle, so learners hunt for a missing noun. In this line it stands for the object of shī, 'lose'."
+    }
+   ],
+   "tip": {
+    "title": "Shì … de: pointing at the detail",
+    "text": "To stress when, where or how something already happened, wrap that detail in shì … de: Wǒ shì zuótiān dào de, 'It was yesterday that I arrived.' Everyone knows you arrived; shì points at the part that's news. In casual speech shì often drops out: Nǐ zěnme lái de? 'How did you get here?'"
+   },
+   "fun": {
+    "kind": "joke",
+    "region": "general",
+    "text": "«Bàba, wǒ zhè cì kǎoshì yígòng kǎo le yìbǎi fēn!» «Zhēn bàng! Nǎ yì mén?» «Yǔwén sìshí, shùxué liùshí.»",
+    "script": "«爸爸，我这次考试一共考了一百分！»«真棒！哪一门？»«语文四十，数学六十。»",
+    "gloss": {
+     "bàba": "dad",
+     "cì": "time, occasion",
+     "kǎoshì": "exam",
+     "yígòng": "in total",
+     "kǎo": "score (in an exam)",
+     "yìbǎi": "one hundred",
+     "fēn": "points",
+     "zhēn": "really",
+     "bàng": "great",
+     "nǎ": "which",
+     "mén": "(measure word for school subjects)",
+     "yǔwén": "Chinese (school subject)",
+     "sìshí": "forty",
+     "shùxué": "maths",
+     "liùshí": "sixty"
+    },
+    "literal": "'Dad, in this exam I got a hundred points in total!' 'Great! In which subject?' 'Chinese forty, maths sixty.'",
+    "meaning": "The child adds up two poor marks to reach the magic 100.",
+    "culture": "Chinese schools mark out of 100, and yìbǎi fēn is the full mark every parent hopes to hear. Exam scores are a constant family topic, so jokes about children dodging them are a favourite genre."
+   }
+  },
+  "ru": {
+   "news": [
+    {
+     "topic": "Zdravookhraneniye · Rossiya",
+     "source": "https://ria.ru/20261225/sovfed-2141339181.html",
+     "levels": {
+      "A": {
+       "text": "Novyy zakon: soglasiye na lecheniye mozhno podpisat v «Makse».",
+       "script": "Новый закон: согласие на лечение можно подписать в «Максе».",
+       "en": "A new law: you can sign consent to medical treatment in the Max app.",
+       "gloss": {
+        "novyy": "new",
+        "zakon": "law",
+        "soglasiye": "consent",
+        "lecheniye": "treatment",
+        "mozhno": "you can, it's possible",
+        "podpisat": "to sign",
+        "makse": "Max (the messenger app; in Max)"
+       }
+      },
+      "B": {
+       "text": "Sovet Federatsii odobril zakon: patsiyenty smogut podpisyvat soglasiye na meditsinskoye vmeshatelstvo cherez platformu «Maks».",
+       "script": "Совет Федерации одобрил закон: пациенты смогут подписывать согласие на медицинское вмешательство через платформу «Макс».",
+       "en": "The Federation Council approved a law: patients will be able to sign consent to medical procedures through the Max platform.",
+       "gloss": {
+        "sovet": "council",
+        "federatsii": "of the Federation",
+        "odobril": "approved",
+        "zakon": "law",
+        "patsiyenty": "patients",
+        "smogut": "will be able",
+        "podpisyvat": "to sign",
+        "soglasiye": "consent",
+        "meditsinskoye": "medical",
+        "vmeshatelstvo": "intervention, procedure",
+        "cherez": "through",
+        "platformu": "platform",
+        "maks": "Max (the messenger app)"
+       }
+      },
+      "C": {
+       "text": "Senatory odobrili zakon, razreshayushchiy podpisyvat informirovannoye dobrovolnoye soglasiye na meditsinskoye vmeshatelstvo cherez platformu «Maks».",
+       "script": "Сенаторы одобрили закон, разрешающий подписывать информированное добровольное согласие на медицинское вмешательство через платформу «Макс».",
+       "en": "Senators approved a law allowing informed voluntary consent to medical intervention to be signed through the Max platform.",
+       "gloss": {
+        "senatory": "senators",
+        "odobrili": "approved",
+        "zakon": "law",
+        "razreshayushchiy": "allowing",
+        "podpisyvat": "to sign",
+        "informirovannoye": "informed",
+        "dobrovolnoye": "voluntary",
+        "soglasiye": "consent",
+        "meditsinskoye": "medical",
+        "vmeshatelstvo": "intervention",
+        "cherez": "through",
+        "platformu": "platform",
+        "maks": "Max (the messenger app)"
+       }
+      }
+     }
+    }
+   ],
+   "phrases": {
+    "A": [
+     {
+      "topic": "Shopping: a New Year present",
+      "situation": "In a gift shop, looking for something for your mum",
+      "region": "Moskva",
+      "lines": [
+       {
+        "who": "Shop assistant",
+        "text": "Zdravstvuyte! Vam pomoch?",
+        "script": "Здравствуйте! Вам помочь?",
+        "en": "Hello! Can I help you?",
+        "gloss": {
+         "zdravstvuyte": "hello (polite)",
+         "vam": "you (to you)",
+         "pomoch": "to help"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Da, ya ishchu podarok dlya mamy.",
+        "script": "Да, я ищу подарок для мамы.",
+        "en": "Yes, I'm looking for a present for my mum.",
+        "gloss": {
+         "ishchu": "I'm looking for",
+         "podarok": "present",
+         "mamy": "mum (for mum)"
+        }
+       },
+       {
+        "who": "Shop assistant",
+        "text": "Vot krasivaya kruzhka. Ochen populyarnaya.",
+        "script": "Вот красивая кружка. Очень популярная.",
+        "en": "Here's a pretty mug. It's very popular.",
+        "gloss": {
+         "krasivaya": "pretty, beautiful",
+         "kruzhka": "mug",
+         "populyarnaya": "popular"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Skolko stoit?",
+        "script": "Сколько стоит?",
+        "en": "How much is it?",
+        "gloss": {
+         "skolko": "how much",
+         "stoit": "costs"
+        }
+       },
+       {
+        "who": "Shop assistant",
+        "text": "Pyatsot rubley.",
+        "script": "Пятьсот рублей.",
+        "en": "Five hundred roubles.",
+        "gloss": {
+         "pyatsot": "five hundred",
+         "rubley": "roubles"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Khorosho, beru. Mozhno kartoy?",
+        "script": "Хорошо, беру. Можно картой?",
+        "en": "OK, I'll take it. Can I pay by card?",
+        "gloss": {
+         "khorosho": "good, OK",
+         "beru": "I'll take (it)",
+         "mozhno": "may I, is it possible",
+         "kartoy": "by card"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Getting around: which bus to the centre",
+      "situation": "At a bus stop in St Petersburg",
+      "region": "Sankt-Peterburg",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Izvinite, kakoy avtobus idyot v tsentr?",
+        "script": "Извините, какой автобус идёт в центр?",
+        "en": "Excuse me, which bus goes to the centre?",
+        "gloss": {
+         "izvinite": "excuse me",
+         "kakoy": "which",
+         "avtobus": "bus",
+         "idyot": "goes",
+         "tsentr": "centre"
+        }
+       },
+       {
+        "who": "Woman",
+        "text": "Sedmoy. Vot ostanovka.",
+        "script": "Седьмой. Вот остановка.",
+        "en": "The number seven. Here's the stop.",
+        "gloss": {
+         "sedmoy": "(number) seven",
+         "ostanovka": "stop"
+        }
+       },
+       {
+        "who": "You",
+        "text": "A dolgo yekhat?",
+        "script": "А долго ехать?",
+        "en": "Is it a long ride?",
+        "gloss": {
+         "dolgo": "long (time)",
+         "yekhat": "to go, ride"
+        }
+       },
+       {
+        "who": "Woman",
+        "text": "Net, minut pyatnadtsat.",
+        "script": "Нет, минут пятнадцать.",
+        "en": "No, about fifteen minutes.",
+        "gloss": {
+         "minut": "minutes (minut pyatnadtsat: about fifteen minutes)",
+         "pyatnadtsat": "fifteen"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Spasibo bolshoye!",
+        "script": "Спасибо большое!",
+        "en": "Thanks a lot!",
+        "gloss": {
+         "spasibo": "thank you",
+         "bolshoye": "big (spasibo bolshoye: thanks a lot)"
+        }
+       },
+       {
+        "who": "Woman",
+        "text": "Ne za chto.",
+        "script": "Не за что.",
+        "en": "You're welcome.",
+        "gloss": {}
+       }
+      ]
+     }
+    ],
+    "B": [
+     {
+      "topic": "Making plans: who brings what to the New Year party",
+      "situation": "Phoning a friend a few days before 31 December",
+      "lines": [
+       {
+        "who": "Sveta",
+        "text": "Slushay, nu chto, tridtsat pervogo u menya, da? Davay reshim, kto chto prinosit.",
+        "script": "Слушай, ну что, тридцать первого у меня, да? Давай решим, кто что приносит.",
+        "en": "Listen, so, the 31st at my place, right? Let's sort out who's bringing what.",
+        "gloss": {
+         "slushay": "listen",
+         "nu": "well, so",
+         "tridtsat": "thirty",
+         "pervogo": "first (tridtsat pervogo: on the 31st)",
+         "davay": "let's",
+         "reshim": "decide",
+         "prinosit": "brings"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Davay. Ya mogu sdelat olivye — bez nego kakoy Novyy god?",
+        "script": "Давай. Я могу сделать оливье — без него какой Новый год?",
+        "en": "Sure. I can make Olivier salad — what's New Year without it?",
+        "gloss": {
+         "davay": "OK, sure",
+         "mogu": "can",
+         "sdelat": "make",
+         "olivye": "Olivier (potato) salad",
+         "nego": "it",
+         "kakoy": "what kind of",
+         "novyy": "new (Novyy god: New Year)"
+        }
+       },
+       {
+        "who": "Sveta",
+        "text": "Otlichno! A Dima obeshchal shampanskoye i mandariny.",
+        "script": "Отлично! А Дима обещал шампанское и мандарины.",
+        "en": "Great! And Dima promised champagne and tangerines.",
+        "gloss": {
+         "otlichno": "great",
+         "obeshchal": "promised",
+         "shampanskoye": "champagne",
+         "mandariny": "tangerines"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Slushay, a mozhet, eshchyo selyodku pod shuboy? Ili eto uzhe perebor?",
+        "script": "Слушай, а может, ещё селёдку под шубой? Или это уже перебор?",
+        "en": "Listen, what about herring under a fur coat too? Or is that overkill?",
+        "gloss": {
+         "slushay": "listen",
+         "mozhet": "maybe",
+         "eshchyo": "also, as well",
+         "selyodku": "herring",
+         "pod": "under",
+         "shuboy": "fur coat (selyodka pod shuboy: layered herring salad)",
+         "perebor": "overkill (colloquial)"
+        }
+       },
+       {
+        "who": "Sveta",
+        "text": "Kakoy perebor! Selyodka pod shuboy — eto svyatoye. Delay!",
+        "script": "Какой перебор! Селёдка под шубой — это святое. Делай!",
+        "en": "Overkill? No way! Herring under a fur coat is sacred. Make it!",
+        "gloss": {
+         "kakoy": "what (kakoy perebor: no way is it overkill)",
+         "perebor": "overkill",
+         "selyodka": "herring",
+         "pod": "under",
+         "shuboy": "fur coat",
+         "svyatoye": "sacred",
+         "delay": "do it, make it"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Dogovorilis. Togda do tridtsat pervogo!",
+        "script": "Договорились. Тогда до тридцать первого!",
+        "en": "Deal. See you on the 31st, then!",
+        "gloss": {
+         "dogovorilis": "deal, agreed",
+         "togda": "then",
+         "tridtsat": "thirty",
+         "pervogo": "first"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Phone call: cancelling a gym membership",
+      "situation": "Calling the front desk of a fitness club",
+      "lines": [
+       {
+        "who": "Receptionist",
+        "text": "Fitnes-klub «Energiya», zdravstvuyte. Chem mogu pomoch?",
+        "script": "Фитнес-клуб «Энергия», здравствуйте. Чем могу помочь?",
+        "en": "Energiya fitness club, hello. How can I help?",
+        "gloss": {
+         "fitnes-klub": "fitness club",
+         "energiya": "Energy (club name)",
+         "zdravstvuyte": "hello",
+         "chem": "with what",
+         "mogu": "can (I)",
+         "pomoch": "help"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Zdravstvuyte. Ya by khotel otmenit abonement. Chestno govorya, ya s oktyabrya ni razu ne byl.",
+        "script": "Здравствуйте. Я бы хотел отменить абонемент. Честно говоря, я с октября ни разу не был.",
+        "en": "Hello. I'd like to cancel my membership. To be honest, I haven't been once since October.",
+        "gloss": {
+         "zdravstvuyte": "hello",
+         "by": "would",
+         "khotel": "wanted (by khotel: I'd like)",
+         "otmenit": "to cancel",
+         "abonement": "membership, pass",
+         "chestno": "honestly",
+         "govorya": "speaking",
+         "oktyabrya": "October",
+         "ni": "not a single",
+         "razu": "time",
+         "byl": "was, have been"
+        }
+       },
+       {
+        "who": "Receptionist",
+        "text": "Ponyatno. A mozhet, zamorozim na mesyats? Posle prazdnikov vernyotes.",
+        "script": "Понятно. А может, заморозим на месяц? После праздников вернётесь.",
+        "en": "I see. How about we freeze it for a month instead? You'll be back after the holidays.",
+        "gloss": {
+         "ponyatno": "I see",
+         "mozhet": "maybe",
+         "zamorozim": "(we'll) freeze",
+         "mesyats": "month",
+         "posle": "after",
+         "prazdnikov": "holidays",
+         "vernyotes": "you'll come back"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Da net, spasibo, ne vernus. Ya luchshe budu begat v parke.",
+        "script": "Да нет, спасибо, не вернусь. Я лучше буду бегать в парке.",
+        "en": "Nah, thanks, I won't. I'd rather go running in the park.",
+        "gloss": {
+         "da net": "nah, no really",
+         "spasibo": "thanks",
+         "vernus": "I'll come back",
+         "luchshe": "rather, better",
+         "budu": "will",
+         "begat": "run",
+         "parke": "park"
+        }
+       },
+       {
+        "who": "Receptionist",
+        "text": "Khorosho. Togda nuzhno napisat zayavleniye, mozhno onlayn.",
+        "script": "Хорошо. Тогда нужно написать заявление, можно онлайн.",
+        "en": "All right. Then you need to fill in a request; you can do it online.",
+        "gloss": {
+         "khorosho": "all right",
+         "togda": "then",
+         "nuzhno": "need to",
+         "napisat": "write",
+         "zayavleniye": "written request, application",
+         "mozhno": "can",
+         "onlayn": "online"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Otlichno, ssylku prishlite, pozhaluysta.",
+        "script": "Отлично, ссылку пришлите, пожалуйста.",
+        "en": "Great, send me the link, please.",
+        "gloss": {
+         "otlichno": "great",
+         "ssylku": "link",
+         "prishlite": "send",
+         "pozhaluysta": "please"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "quote": {
+    "text": "Voruyut.",
+    "script": "Воруют.",
+    "en": "They steal.",
+    "gloss": {
+     "voruyut": "they steal"
+    },
+    "who": "Nikolay Karamzin (attributed)",
+    "when": "early 19th century",
+    "about": "Karamzin, author of the monumental History of the Russian State, is said to have summed up his homeland in this single word when asked what was going on in Russia, and Russians still quote it whenever talk turns to officials helping themselves."
+   },
+   "lit": {
+    "text": "Akh! zlye yazyki strashneye pistoleta.",
+    "script": "Ах! злые языки страшнее пистолета.",
+    "en": "Ah! Wicked tongues are more frightening than a pistol.",
+    "gloss": {
+     "akh": "ah",
+     "zlye": "wicked, spiteful",
+     "yazyki": "tongues",
+     "strashneye": "more frightening (than)",
+     "pistoleta": "a pistol (than a pistol)"
+    },
+    "author": "Aleksandr Griboyedov",
+    "work": "Gore ot uma (Woe from Wit)",
+    "when": "1824",
+    "about": "Griboyedov's verse comedy skewers Moscow high society, and the timid secretary Molchalin's fear of gossip became one of the dozens of lines from it that Russians use as everyday sayings."
+   },
+   "vocab": {
+    "A": [
+     {
+      "word": "podarok",
+      "wordScript": "подарок",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "present, gift",
+      "note": "Plural podarki. Na Novyy god means 'for New Year'.",
+      "example": "Ya kupil mame podarok na Novyy god.",
+      "exScript": "Я купил маме подарок на Новый год.",
+      "exampleEn": "I bought my mum a present for New Year.",
+      "exGloss": {
+       "kupil": "bought",
+       "mame": "for mum",
+       "podarok": "present",
+       "novyy": "new (Novyy god: New Year)"
+      }
+     },
+     {
+      "word": "zakon",
+      "wordScript": "закон",
+      "pos": "noun",
+      "region": "general",
+      "ties": "news",
+      "meaning": "law",
+      "note": "Prinyat zakon means 'to pass a law'.",
+      "example": "Etot zakon nachnyot rabotat v sleduyushchem godu.",
+      "exScript": "Этот закон начнёт работать в следующем году.",
+      "exampleEn": "This law will start working next year.",
+      "exGloss": {
+       "zakon": "law",
+       "nachnyot": "will start",
+       "rabotat": "to work",
+       "sleduyushchem": "next",
+       "godu": "year"
+      }
+     }
+    ],
+    "B": [
+     {
+      "word": "perebor",
+      "wordScript": "перебор",
+      "pos": "slang",
+      "region": "general",
+      "ties": "phrase1",
+      "meaning": "overkill, too much",
+      "note": "From the card game 'twenty-one', where it means going bust. Eto uzhe perebor! 'That's going too far!'",
+      "example": "Pyat salatov na chetyryokh chelovek — eto perebor.",
+      "exScript": "Пять салатов на четырёх человек — это перебор.",
+      "exampleEn": "Five salads for four people is overkill.",
+      "exGloss": {
+       "pyat": "five",
+       "salatov": "salads",
+       "chetyryokh": "four",
+       "chelovek": "people",
+       "perebor": "overkill"
+      }
+     },
+     {
+      "word": "otmenit",
+      "wordScript": "отменить",
+      "pos": "verb",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "to cancel",
+      "note": "The imperfective is otmenyat. Otmena reysa means 'flight cancellation'.",
+      "example": "Mne prishlos otmenit trenirovku: ya zabolel.",
+      "exScript": "Мне пришлось отменить тренировку: я заболел.",
+      "exampleEn": "I had to cancel my workout: I fell ill.",
+      "exGloss": {
+       "mne": "to me",
+       "prishlos": "had to (mne prishlos: I had to)",
+       "otmenit": "cancel",
+       "trenirovku": "workout, training session",
+       "zabolel": "fell ill"
+      }
+     }
+    ],
+    "C": [
+     {
+      "word": "soglasiye",
+      "wordScript": "согласие",
+      "pos": "noun",
+      "region": "general",
+      "ties": "news",
+      "meaning": "consent; agreement",
+      "note": "Everyday too: s vashego soglasiya 'with your permission'; the proverb Molchaniye — znak soglasiya 'silence means yes'.",
+      "example": "Pered operatsiyey vrach poprosil podpisat soglasiye.",
+      "exScript": "Перед операцией врач попросил подписать согласие.",
+      "exampleEn": "Before the operation the doctor asked me to sign a consent form.",
+      "exGloss": {
+       "pered": "before",
+       "operatsiyey": "operation",
+       "vrach": "doctor",
+       "poprosil": "asked",
+       "podpisat": "to sign",
+       "soglasiye": "consent"
+      }
+     },
+     {
+      "word": "zlye yazyki",
+      "wordScript": "злые языки",
+      "pos": "idiom",
+      "region": "general",
+      "ties": "lit",
+      "meaning": "gossips, wagging tongues",
+      "note": "Still common, often ironic: Zlye yazyki govoryat, chto… 'Rumour has it that…'.",
+      "example": "Zlye yazyki uzhe govoryat, chto on zhenitsya na dochke nachalnika.",
+      "exScript": "Злые языки уже говорят, что он женится на дочке начальника.",
+      "exampleEn": "Gossips are already saying he's marrying the boss's daughter.",
+      "exGloss": {
+       "zlye": "wicked",
+       "yazyki": "tongues",
+       "govoryat": "say",
+       "zhenitsya": "is getting married",
+       "dochke": "daughter",
+       "nachalnika": "boss's"
+      }
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "level": "A1",
+     "ref": "phrase1",
+     "q": "In the gift shop, which line means 'I'll take it'?",
+     "options": [
+      "Skolko stoit?",
+      "Beru.",
+      "Mozhno kartoy?",
+      "Vot krasivaya kruzhka."
+     ],
+     "answer": 1,
+     "why": "«Beru» is literally 'I take': the short, normal way to say you'll buy something.",
+     "lesson": "«Mozhno kartoy?» comes right after it and is about paying, so it feels like the buying line. It only asks whether a card is OK."
+    },
+    {
+     "level": "A2",
+     "ref": "news",
+     "q": "According to the headline, where can you sign consent for treatment?",
+     "options": [
+      "at the post office",
+      "at the bank",
+      "at a court",
+      "in the Max app"
+     ],
+     "answer": 3,
+     "why": "«v Makse»: in Max, the messenger app. The -e ending means 'in'.",
+     "lesson": "«Makse» doesn't look like «Maks» because the ending changed; Russian adds -e after v 'in'. Look for the word inside the ending."
+    },
+    {
+     "level": "B1",
+     "ref": "phrase2",
+     "q": "Administrator predlagayet «zamorozit» abonement. Chto eto znachit?",
+     "options": [
+      "Otmenit navsegda",
+      "Prodat drugu",
+      "Priostanovit na vremya",
+      "Oplatit vperyod"
+     ],
+     "answer": 2,
+     "why": "Zamorozit 'to freeze' a membership means pausing it for a while: priostanovit na vremya.",
+     "lesson": "The caller wants to cancel, so it's tempting to read freeze as cancel. Freezing keeps the membership; it just stops the clock."
+    },
+    {
+     "level": "B2",
+     "ref": "phrase1",
+     "q": "Sveta otvechayet «Kakoy perebor!» Chto ona imeyet v vidu?",
+     "options": [
+      "Eto ne perebor, delay",
+      "Eto slishkom mnogo",
+      "Ona ne lyubit selyodku",
+      "Ona ne znayet, chto eto"
+     ],
+     "answer": 0,
+     "why": "«Kakoy perebor!» is an exclamation of disagreement: 'overkill? not at all!'. She then says «Delay!», 'make it'.",
+     "lesson": "Kakoy usually means 'which' or 'what kind', so it can sound like agreement ('what overkill!'). As an exclamation it waves the idea away."
+    },
+    {
+     "level": "C1",
+     "ref": "lit",
+     "q": "V stroke «Akh! zlye yazyki strashneye pistoleta» chto takoye «zlye yazyki»?",
+     "options": [
+      "Inostrannye yazyki",
+      "Grubye slova",
+      "Spletniki i ikh razgovory",
+      "Ostrye blyuda"
+     ],
+     "answer": 2,
+     "why": "Yazyk is both 'tongue' and 'language'; here zlye yazyki are spiteful tongues, the people who gossip.",
+     "lesson": "Yazyki first brings to mind 'languages', hence foreign languages. Strashneye pistoleta shows it's people who can harm you."
+    },
+    {
+     "level": "C2",
+     "ref": "quote",
+     "q": "Na vopros, chto delayetsya v Rossii, Karamzin otvetil: «Voruyut». Na chto on namekal?",
+     "options": [
+      "Na plokhuyu pogodu",
+      "Na moshennikov na rynke",
+      "Na plokhiye dorogi",
+      "Na kaznokradstvo chinovnikov"
+     ],
+     "answer": 3,
+     "why": "The quip is remembered as a verdict on officials stealing from the state, which is why it resurfaces in talk about corruption.",
+     "lesson": "Voruyut is a plain verb, 'they steal', so it can sound like petty street crime. Its fame comes from being the historian's one-word summary of how the country was run."
+    }
+   ],
+   "tip": {
+    "title": "'There's no…' takes the genitive",
+    "text": "To say something is missing, Russian uses net plus the genitive case, so the noun's ending changes. Vot chay, 'here's tea', becomes Chaya net, 'there's no tea'. Vot ruchka, 'here's a pen', becomes Ruchki net, 'there's no pen'. The thing that's absent never stays in its dictionary form."
+   },
+   "fun": {
+    "kind": "saying",
+    "region": "general",
+    "text": "Kak Novyy god vstretish, tak yego i provedyosh.",
+    "script": "Как Новый год встретишь, так его и проведёшь.",
+    "gloss": {
+     "novyy": "new (Novyy god: New Year)",
+     "vstretish": "you meet, greet",
+     "yego": "it",
+     "provedyosh": "you'll spend"
+    },
+    "literal": "However you greet the New Year, that's how you'll spend it.",
+    "meaning": "The mood of New Year's Eve sets the tone for the whole year.",
+    "culture": "New Year is Russia's biggest family holiday, so people quote this to justify a generous table, new clothes and a cheerful night, and to settle quarrels before the clock strikes twelve."
+   }
+  },
+  "fa": {
+   "news": [
+    {
+     "topic": "Terafik · Tehraan",
+     "source": "https://7sobh.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-67/60185283-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%B2%D9%88%D8%AC-%D9%88-%D9%81%D8%B1%D8%AF-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-6-%D8%AF%DB%8C-1405-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AA%D8%B1%D8%AF%D8%AF-%D9%85%D9%85%D9%86%D9%88%D8%B9-%D8%A7%D8%B3%D8%AA",
+     "levels": {
+      "A": {
+       "text": "Emruz dar Tehraan maashin-e pelaak-e zowj nabaayad biroon beravad.",
+       "script": "امروز در تهران ماشین پلاک زوج نباید بیرون برود.",
+       "en": "Today in Tehran, cars with even number plates must not go out.",
+       "gloss": {
+        "maashin-e": "car (of)",
+        "pelaak-e": "number plate (of)",
+        "zowj": "even (number)",
+        "nabaayad": "must not",
+        "biroon": "out",
+        "beravad": "go"
+       }
+      },
+      "B": {
+       "text": "Emruz, yekshanbe 6 Dey, tarh-e zowj o fard dar Tehraan az dar-e manaazel ejraa mishavad va maashinhaa-ye pelaak-e zowj nemitavaanand taraddod konand.",
+       "script": "امروز، یکشنبه ۶ دی، طرح زوج و فرد در تهران از درِ منازل اجرا می‌شود و ماشین‌های پلاک زوج نمی‌توانند تردد کنند.",
+       "en": "Today, Sunday 6 Dey, Tehran's odd-even scheme applies right from people's front doors, and cars with even plates can't drive.",
+       "gloss": {
+        "yekshanbe": "Sunday",
+        "dey": "Dey (the tenth Persian month)",
+        "tarh-e": "scheme, plan (of)",
+        "zowj": "even",
+        "o": "and",
+        "fard": "odd",
+        "dar-e": "door (of)",
+        "manaazel": "homes",
+        "ejraa": "carrying out",
+        "mishavad": "is (done)",
+        "maashinhaa-ye": "cars (of)",
+        "pelaak-e": "number plate (of)",
+        "nemitavaanand": "cannot",
+        "taraddod": "travel, driving",
+        "konand": "do"
+       }
+      },
+      "C": {
+       "text": "Tarh-e zowj o fard-e Tehraan emruz niz az dar-e manaazel ejraa mishavad va dar aan khodrohaa-ye daaraa-ye pelaak-e zowj mojaaz be taraddod nistand, ammaa otobushaa, minibushaa, khodrohaa-ye emdaadi va servishaa-ye madaares-e daaraa-ye mojavvez az in mahdudiyat mostasnaa hastand.",
+       "script": "طرح زوج و فرد تهران امروز نیز از درِ منازل اجرا می‌شود و در آن خودروهای دارای پلاک زوج مجاز به تردد نیستند، اما اتوبوس‌ها، مینی‌بوس‌ها، خودروهای امدادی و سرویس‌های مدارسِ دارای مجوز از این محدودیت مستثنا هستند.",
+       "en": "Tehran's odd-even scheme again applies from residents' front doors today: vehicles with even plates may not be driven, but buses, minibuses, emergency vehicles and licensed school services are exempt from the restriction.",
+       "gloss": {
+        "tarh-e": "scheme (of)",
+        "zowj": "even",
+        "o": "and",
+        "fard-e": "odd (of)",
+        "niz": "also, again",
+        "dar-e": "door (of)",
+        "manaazel": "homes",
+        "ejraa": "carrying out",
+        "mishavad": "is (done)",
+        "khodrohaa-ye": "vehicles (of)",
+        "daaraa-ye": "having",
+        "pelaak-e": "number plate (of)",
+        "mojaaz": "permitted",
+        "taraddod": "travel, driving",
+        "nistand": "are not",
+        "otobushaa": "buses",
+        "minibushaa": "minibuses",
+        "emdaadi": "emergency",
+        "servishaa-ye": "services (of)",
+        "madaares-e": "schools (of)",
+        "mojavvez": "licence, permit",
+        "mahdudiyat": "restriction",
+        "mostasnaa": "exempt",
+        "hastand": "are"
+       }
+      }
+     }
+    }
+   ],
+   "phrases": {
+    "A": [
+     {
+      "topic": "Greetings and goodbyes: leaving a friend's house",
+      "situation": "Saying goodbye after dinner at a friend's home",
+      "region": "Shiraaz",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Khayli mamnun, shaam khayli khoshmaze bud.",
+        "script": "خیلی ممنون، شام خیلی خوشمزه بود.",
+        "en": "Thanks so much, dinner was really delicious.",
+        "gloss": {
+         "mamnun": "thanks, grateful",
+         "shaam": "dinner",
+         "khoshmaze": "delicious"
+        }
+       },
+       {
+        "who": "Host",
+        "text": "Khaahesh mikonam! Hanuz zud-e, beshin.",
+        "script": "خواهش می‌کنم! هنوز زوده، بشین.",
+        "en": "You're welcome! It's still early, sit down.",
+        "gloss": {
+         "khaahesh": "request (khaahesh mikonam: you're welcome)",
+         "mikonam": "I do",
+         "hanuz": "still",
+         "zud-e": "it's early (casual for zud ast)",
+         "beshin": "sit (casual for beneshin)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Na, mersi, dige baayad beram. Fardaa kaar daaram.",
+        "script": "نه، مرسی، دیگه باید برم. فردا کار دارم.",
+        "en": "No, thanks, I really have to go. I've got work tomorrow.",
+        "gloss": {
+         "mersi": "thanks",
+         "dige": "now, any more (casual for digar)",
+         "baayad": "must",
+         "beram": "I go (casual for beravam)",
+         "fardaa": "tomorrow",
+         "kaar": "work",
+         "daaram": "I have"
+        }
+       },
+       {
+        "who": "Host",
+        "text": "Baashe, be salaamat. Baaz biaa!",
+        "script": "باشه، به سلامت. باز بیا!",
+        "en": "OK, go safely. Come again!",
+        "gloss": {
+         "baashe": "OK",
+         "salaamat": "health, safety (be salaamat: go safely)",
+         "baaz": "again",
+         "biaa": "come"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Chashm. Khodaa haafez!",
+        "script": "چشم. خداحافظ!",
+        "en": "I will. Goodbye!",
+        "gloss": {
+         "chashm": "sure, I will (lit. eye)",
+         "khodaa": "God",
+         "haafez": "protector (khodaa haafez: goodbye)"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "Shopping: a phone case",
+      "situation": "At a mobile-phone accessories shop",
+      "region": "Tehraan",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Salaam, ghaab-e gushi daarin?",
+        "script": "سلام، قاب گوشی دارین؟",
+        "en": "Hi, do you have phone cases?",
+        "gloss": {
+         "salaam": "hello",
+         "ghaab-e": "case (of)",
+         "gushi": "phone",
+         "daarin": "do you have (casual for daarid)"
+        }
+       },
+       {
+        "who": "Seller",
+        "text": "Bale, che model-i?",
+        "script": "بله، چه مدلی؟",
+        "en": "Yes, which model?",
+        "gloss": {
+         "che": "what, which",
+         "model-i": "model"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Ye ghaab-e meshki mikhaam.",
+        "script": "یه قاب مشکی می‌خوام.",
+        "en": "I want a black case.",
+        "gloss": {
+         "ghaab-e": "case (of)",
+         "meshki": "black",
+         "mikhaam": "I want (casual for mikhaaham)"
+        }
+       },
+       {
+        "who": "Seller",
+        "text": "Befarmaayin. Sisad hezaar tomaan-e.",
+        "script": "بفرمایین. سیصد هزار تومنه.",
+        "en": "Here you are. It's three hundred thousand tomans.",
+        "gloss": {
+         "befarmaayin": "here you are (casual for befarmaayid)",
+         "sisad": "three hundred",
+         "hezaar": "thousand",
+         "tomaan-e": "it's … tomans (casual tomane)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Baashe, mikharam. Kaart mizanam.",
+        "script": "باشه، می‌خرم. کارت می‌زنم.",
+        "en": "OK, I'll buy it. I'll pay by card.",
+        "gloss": {
+         "baashe": "OK",
+         "mikharam": "I'll buy",
+         "kaart": "card",
+         "mizanam": "I swipe (lit. hit)"
+        }
+       }
+      ]
+     }
+    ],
+    "B": [
+     {
+      "topic": "Making plans: the cinema on Thursday night",
+      "situation": "Texting a friend about the weekend",
+      "region": "Tehraan",
+      "lines": [
+       {
+        "who": "Friend",
+        "text": "Che khabar? Panjshanbe shab bikaari?",
+        "script": "چه خبر؟ پنجشنبه شب بیکاری؟",
+        "en": "What's up? Are you free Thursday night?",
+        "gloss": {
+         "che": "what",
+         "khabar": "news (che khabar: what's up)",
+         "panjshanbe": "Thursday",
+         "shab": "night",
+         "bikaari": "are you free (lit. are you jobless)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Aare, chetor mage?",
+        "script": "آره، چطور مگه؟",
+        "en": "Yeah, why, what's up?",
+        "gloss": {
+         "aare": "yeah",
+         "chetor": "how",
+         "mage": "(chetor mage: how come?)"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Ye film-e jadid umade, hame migan aali-e. Berim sinamaa?",
+        "script": "یه فیلم جدید اومده، همه میگن عالیه. بریم سینما؟",
+        "en": "A new film's out, everyone says it's great. Shall we go to the cinema?",
+        "gloss": {
+         "ye": "a (casual for yek)",
+         "film-e": "film (of)",
+         "jadid": "new",
+         "umade": "has come out (casual for aamade ast)",
+         "hame": "everyone",
+         "migan": "say (casual for miguyand)",
+         "aali-e": "is great (casual for aali ast)",
+         "berim": "shall we go (casual for beravim)",
+         "sinamaa": "cinema"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Paaye-am! Faghat saans dir nabaashe, jom'e sobh kelaas daaram.",
+        "script": "پایه‌ام! فقط سانس دیر نباشه، جمعه صبح کلاس دارم.",
+        "en": "I'm in! Just not a late showing, I've got a class Friday morning.",
+        "gloss": {
+         "paaye-am": "I'm in, I'm up for it (slang)",
+         "faghat": "only, just",
+         "saans": "showing, screening",
+         "dir": "late",
+         "nabaashe": "shouldn't be (casual for nabaashad)",
+         "jom'e": "Friday",
+         "sobh": "morning",
+         "kelaas": "class",
+         "daaram": "I have"
+        }
+       },
+       {
+        "who": "Friend",
+        "text": "Baashe, saans-e haft ro migiram. Belit-haa ro onlaayn mikharam.",
+        "script": "باشه، سانس هفت رو می‌گیرم. بلیت‌ها رو آنلاین می‌خرم.",
+        "en": "OK, I'll get the seven o'clock showing. I'll buy the tickets online.",
+        "gloss": {
+         "baashe": "OK",
+         "saans-e": "showing (of)",
+         "haft": "seven",
+         "ro": "(object marker, casual for raa)",
+         "migiram": "I'll get",
+         "belit-haa": "tickets",
+         "onlaayn": "online",
+         "mikharam": "I'll buy"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Damet garm! Pas panjshanbe mibinamet.",
+        "script": "دمت گرم! پس پنجشنبه می‌بینمت.",
+        "en": "Nice one! See you Thursday, then.",
+        "gloss": {
+         "damet": "your breath",
+         "garm": "warm (damet garm: nice one, cheers)",
+         "pas": "so, then",
+         "panjshanbe": "Thursday",
+         "mibinamet": "I'll see you"
+        }
+       }
+      ]
+     },
+     {
+      "topic": "At the mechanic's: the car won't start in the cold",
+      "situation": "At a garage on a freezing morning",
+      "lines": [
+       {
+        "who": "You",
+        "text": "Aaghaa, sobh maashin rowshan nemishe. Faghat tagh-tagh mikone.",
+        "script": "آقا، صبح ماشین روشن نمی‌شه. فقط تق‌تق می‌کنه.",
+        "en": "Sir, the car won't start in the morning. It just goes click-click.",
+        "gloss": {
+         "aaghaa": "sir, mister",
+         "sobh": "morning",
+         "maashin": "car",
+         "rowshan": "on, started",
+         "nemishe": "doesn't become (casual for nemishavad)",
+         "faghat": "only, just",
+         "tagh-tagh": "click-click",
+         "mikone": "does (casual for mikonad)"
+        }
+       },
+       {
+        "who": "Mechanic",
+        "text": "Ehtemaalan baatri-e. Tu in sarmaa ziyaad pish miyaad.",
+        "script": "احتمالاً باتریه. تو این سرما زیاد پیش میاد.",
+        "en": "It's probably the battery. Happens a lot in this cold.",
+        "gloss": {
+         "ehtemaalan": "probably",
+         "baatri-e": "it's the battery (casual for baatri ast)",
+         "tu": "in (casual for dar)",
+         "sarmaa": "cold",
+         "ziyaad": "a lot, often",
+         "pish": "forward (pish umadan: to happen)",
+         "miyaad": "comes (casual for miaayad)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Avaz kardan-esh chand darmiyaad?",
+        "script": "عوض کردنش چند درمیاد؟",
+        "en": "How much would it come to to replace it?",
+        "gloss": {
+         "avaz": "change",
+         "kardan-esh": "doing it",
+         "chand": "how much",
+         "darmiyaad": "comes to (casual for darmiaayad)"
+        }
+       },
+       {
+        "who": "Mechanic",
+        "text": "Bastegi be maark-esh daare. Avval ye baar shaarzh-esh mikonam, shaayad dorost beshe.",
+        "script": "بستگی به مارکش داره. اول یه بار شارژش می‌کنم، شاید درست بشه.",
+        "en": "Depends on the brand. First I'll charge it once; maybe that'll fix it.",
+        "gloss": {
+         "bastegi": "dependence (bastegi daare: it depends)",
+         "maark-esh": "its brand",
+         "daare": "has (casual for daarad)",
+         "avval": "first",
+         "ye": "a, one",
+         "baar": "time",
+         "shaarzh-esh": "charge it",
+         "mikonam": "I do",
+         "shaayad": "maybe",
+         "dorost": "right, fixed",
+         "beshe": "become (casual for beshavad)"
+        }
+       },
+       {
+        "who": "You",
+        "text": "Mersi. Taa kay haazer mishe?",
+        "script": "مرسی. تا کی حاضر می‌شه؟",
+        "en": "Thanks. When will it be ready?",
+        "gloss": {
+         "mersi": "thanks",
+         "haazer": "ready",
+         "mishe": "becomes (casual for mishavad)"
+        }
+       },
+       {
+        "who": "Mechanic",
+        "text": "Taa zohr. Ye chaay bokhor, zud tamum mishe.",
+        "script": "تا ظهر. یه چای بخور، زود تموم می‌شه.",
+        "en": "By noon. Have a cup of tea, it'll be done soon.",
+        "gloss": {
+         "zohr": "noon",
+         "ye": "a",
+         "chaay": "tea",
+         "bokhor": "drink, have",
+         "zud": "soon, quickly",
+         "tamum": "finished (casual for tamaam)",
+         "mishe": "becomes"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "quote": {
+    "text": "Eyb-e rendaan makon ey zaahed-e paakize-seresht / ke gonaah-e degaraan bar to nakhaahand nevesht",
+    "script": "عیب رندان مکن ای زاهد پاکیزه‌سرشت / که گناه دگران بر تو نخواهند نوشت",
+    "en": "Don't find fault with the free spirits, O pure-natured ascetic, / for the sins of others will not be written against you.",
+    "gloss": {
+     "eyb-e": "fault (of); eyb kardan: to find fault with",
+     "rendaan": "free spirits, rogues",
+     "makon": "don't (do)",
+     "ey": "O",
+     "zaahed-e": "ascetic, pious man (of)",
+     "paakize-seresht": "pure by nature",
+     "gonaah-e": "sin(s) (of)",
+     "degaraan": "others",
+     "bar": "on, against",
+     "nakhaahand": "they will not",
+     "nevesht": "write"
+    },
+    "who": "Haafez (Hafez)",
+    "when": "14th century",
+    "about": "The Shiraz poet Hafez mocked showy piety and sided with the rend, the honest free spirit, and Iranians still quote this couplet to tell a judgemental person to mind their own conscience."
+   },
+   "lit": {
+    "text": "Man az aan ruz ke dar band-e to-am aazaad-am / paadeshaah-am ke be dast-e to asir oftaadam",
+    "script": "من از آن روز که دربند توام آزادم / پادشاهم که به دست تو اسیر افتادم",
+    "en": "From the day I was bound to you, I have been free; / I am a king, for I have fallen captive into your hands.",
+    "gloss": {
+     "ruz": "day",
+     "band-e": "bond, chain (dar band: bound, captive)",
+     "to-am": "I am (of) you",
+     "aazaad-am": "I am free",
+     "paadeshaah-am": "I am a king",
+     "dast-e": "hand (of)",
+     "asir": "captive",
+     "oftaadam": "I fell, I have fallen"
+    },
+    "author": "Sa'di",
+    "work": "Ghazaliyyaat (the ghazals)",
+    "when": "13th century",
+    "about": "Sa'di of Shiraz, master of the love ghazal, turns captivity into freedom in this opening couplet, and it is one of his most sung and quoted lines, a favourite of classical singers."
+   },
+   "vocab": {
+    "A": [
+     {
+      "word": "pelaak",
+      "wordScript": "پلاک",
+      "pos": "noun",
+      "region": "general",
+      "ties": "news",
+      "meaning": "number plate; house number",
+      "note": "Pelaak-e zowj / fard means an even / odd plate. It is also the number on a front door: pelaak-e 12.",
+      "example": "Pelaak-e maashin-e man fard-e, emruz mitunam beram.",
+      "exScript": "پلاک ماشین من فرده، امروز می‌تونم برم.",
+      "exampleEn": "My car's plate is odd, so I can go out today.",
+      "exGloss": {
+       "pelaak-e": "number plate (of)",
+       "maashin-e": "car (of)",
+       "fard-e": "is odd (casual for fard ast)",
+       "mitunam": "I can (casual for mitavaanam)",
+       "beram": "go (casual for beravam)"
+      }
+     },
+     {
+      "word": "ghaab",
+      "wordScript": "قاب",
+      "pos": "noun",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "case; frame",
+      "note": "Ghaab-e gushi is a phone case; ghaab-e aks is a picture frame.",
+      "example": "Ghaab-e gushi-am shekast, ye jadid-esh ro mikhaam.",
+      "exScript": "قاب گوشی‌ام شکست، یه جدیدش رو می‌خوام.",
+      "exampleEn": "My phone case broke, I want a new one.",
+      "exGloss": {
+       "ghaab-e": "case (of)",
+       "gushi-am": "my phone",
+       "shekast": "broke",
+       "ye": "a",
+       "jadid-esh": "a new one (of it)",
+       "ro": "(object marker, casual)",
+       "mikhaam": "I want (casual)"
+      }
+     }
+    ],
+    "B": [
+     {
+      "word": "paaye",
+      "wordScript": "پایه",
+      "pos": "slang",
+      "region": "Tehraan",
+      "ties": "phrase1",
+      "meaning": "up for it, game",
+      "note": "Literally 'leg, base'. Paaye-i? 'Are you in?' Paaye-am! 'I'm in!' Young people's slang across Iran.",
+      "example": "Emshab konsert hast, kasi paaye-st?",
+      "exScript": "امشب کنسرت هست، کسی پایه‌ست؟",
+      "exampleEn": "There's a concert tonight, is anyone up for it?",
+      "exGloss": {
+       "emshab": "tonight",
+       "konsert": "concert",
+       "kasi": "anyone",
+       "paaye-st": "is up for it (casual for paaye ast)"
+      }
+     },
+     {
+      "word": "dorost shodan",
+      "wordScript": "درست شدن",
+      "pos": "verb",
+      "region": "general",
+      "ties": "phrase2",
+      "meaning": "to get fixed; to work out",
+      "note": "Dorost kardan means 'to fix' or 'to make' (food too). Dorost mishe! 'It'll be fine!' is an everyday reassurance.",
+      "example": "Mekaanik goft maashin taa fardaa dorost mishe.",
+      "exScript": "مکانیک گفت ماشین تا فردا درست می‌شه.",
+      "exampleEn": "The mechanic said the car will be fixed by tomorrow.",
+      "exGloss": {
+       "mekaanik": "mechanic",
+       "goft": "said",
+       "maashin": "car",
+       "fardaa": "tomorrow",
+       "dorost": "fixed, right",
+       "mishe": "becomes (casual for mishavad)"
+      }
+     }
+    ],
+    "C": [
+     {
+      "word": "rend",
+      "wordScript": "رند",
+      "pos": "noun / adjective",
+      "region": "general",
+      "ties": "quote",
+      "meaning": "free spirit who scorns hypocrisy; in today's speech, a sly, street-smart person",
+      "note": "Hafez's lofty sense is literary. In everyday talk «Che rend-i!» means 'What a crafty one!'",
+      "example": "Dar she'r-e Haafez, rend az zaahed-e riyaakaar raastgutar ast.",
+      "exScript": "در شعر حافظ، رند از زاهد ریاکار راستگوتر است.",
+      "exampleEn": "In Hafez's poetry, the free spirit is more honest than the hypocritical ascetic.",
+      "exGloss": {
+       "she'r-e": "poetry (of)",
+       "haafez": "Hafez",
+       "rend": "free spirit",
+       "zaahed-e": "ascetic (of)",
+       "riyaakaar": "hypocritical",
+       "raastgutar": "more honest"
+      }
+     },
+     {
+      "word": "asir",
+      "wordScript": "اسیر",
+      "pos": "adjective / noun",
+      "region": "general",
+      "ties": "lit",
+      "meaning": "captive; stuck with",
+      "note": "Everyday too: asir-e terafik shodim 'we got stuck in traffic'; asir-e kaar 'tied down by work'.",
+      "example": "Az vaghti didamesh, asir-e cheshmhaa-sh shodam.",
+      "exScript": "از وقتی دیدمش، اسیر چشم‌هاش شدم.",
+      "exampleEn": "Ever since I saw them, I've been captive to their eyes.",
+      "exGloss": {
+       "vaghti": "when (az vaghti: ever since)",
+       "didamesh": "I saw them",
+       "asir-e": "captive (of)",
+       "cheshmhaa-sh": "their eyes",
+       "shodam": "I became"
+      }
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "level": "A1",
+     "ref": "phrase1",
+     "q": "How do you say goodbye at the end of the visit?",
+     "options": [
+      "Khaahesh mikonam",
+      "Khodaa haafez",
+      "Salaam",
+      "Beshin"
+     ],
+     "answer": 1,
+     "why": "«Khodaa haafez», literally 'God (be your) protector', is the standard goodbye.",
+     "lesson": "Khaahesh mikonam is also a polite set phrase, so it feels like a farewell. It answers a thank-you: 'you're welcome'."
+    },
+    {
+     "level": "A2",
+     "ref": "news",
+     "q": "Which cars must stay at home today in Tehran?",
+     "options": [
+      "cars with odd number plates",
+      "all taxis",
+      "cars with even number plates",
+      "buses"
+     ],
+     "answer": 2,
+     "why": "«maashin-e pelaak-e zowj nabaayad biroon beravad»: zowj means 'even'.",
+     "lesson": "Zowj and fard come as a pair, and many learners mix them up. Zowj (even) is also the word for a couple or pair: things that come in twos."
+    },
+    {
+     "level": "B1",
+     "ref": "phrase1",
+     "q": "Vaghti dustet mige «Paaye-am!», yaani chi?",
+     "options": [
+      "Hastam, miaam",
+      "Khaste-am",
+      "Paa-m dard mikone",
+      "Vaght nadaaram"
+     ],
+     "answer": 0,
+     "why": "Paaye-am is slang for 'I'm in': hastam, miaam, 'count me in, I'll come'.",
+     "lesson": "Paaye looks like paa 'foot, leg', so a sore foot seems logical. As slang, being someone's paaye means being up for the plan."
+    },
+    {
+     "level": "B2",
+     "ref": "phrase2",
+     "q": "Mekaanik fekr mikone moshkel-e maashin chie?",
+     "options": [
+      "Laastik",
+      "Baatri",
+      "Benzin",
+      "Tormoz"
+     ],
+     "answer": 1,
+     "why": "He says «Ehtemaalan baatri-e»: it's probably the battery, common in cold weather.",
+     "lesson": "A car that won't start makes people think of petrol (benzin). The click-click sound and the cold point to a flat battery."
+    },
+    {
+     "level": "C1",
+     "ref": "lit",
+     "q": "Dar beyt-e Sa'di, «dar band-e to» yaani chi?",
+     "options": [
+      "Dar khaane-ye to",
+      "Dar shahr-e to",
+      "Dur az to",
+      "Asir va del-baste-ye to"
+     ],
+     "answer": 3,
+     "why": "Band is a bond or chain; dar band-e to means captive to you, which the poet paradoxically calls freedom.",
+     "lesson": "Dar 'in' makes readers look for a place, like your house or city. Band is the chain of love, and that's why the next word, aazaad, is a surprise."
+    },
+    {
+     "level": "C2",
+     "ref": "quote",
+     "q": "Haafez be zaahed mige «gonaah-e degaraan bar to nakhaahand nevesht». Manzur-esh chie?",
+     "options": [
+      "Gonaah-e digaraan be to rabti nadaare",
+      "To ham gonaahkaari",
+      "Gonaah-haa ro benevis",
+      "Digaraan to ro mibakhshand"
+     ],
+     "answer": 0,
+     "why": "No one will write others' sins in your account, so they're none of your business: stop judging.",
+     "lesson": "Nevesht 'write' tempts a literal reading about writing sins down. It is the heavenly ledger: each person answers only for their own deeds."
+    }
+   ],
+   "tip": {
+    "title": "Two stems for every verb",
+    "text": "Each verb has a past stem, the infinitive minus -an (khordan 'to eat' → khord-: khordam, I ate), and a present stem you have to learn (khor-: mikhoram, I eat). Some barely look related: didan 'to see' gives did- (didam, I saw) but bin- (mibinam, I see). Learn both stems with each new verb."
+   },
+   "fun": {
+    "kind": "joke",
+    "region": "general",
+    "text": "Khar-e Mollaa gom shod. Mollaa shoru kard be shokr kardan. Goftand: «Baraaye che shokr mikoni?» Goft: «Khodaa raa shokr ke savaar-esh nabudam, vagarna man ham gom shode budam!»",
+    "script": "خر ملا گم شد. ملا شروع کرد به شکر کردن. گفتند: «برای چه شکر می‌کنی؟» گفت: «خدا را شکر که سوارش نبودم، وگرنه من هم گم شده بودم!»",
+    "gloss": {
+     "khar-e": "donkey (of)",
+     "mollaa": "Mulla (Nasreddin)",
+     "gom": "lost",
+     "shod": "became, got",
+     "shoru": "start",
+     "kard": "did",
+     "shokr": "thanks (to God)",
+     "kardan": "doing",
+     "goftand": "they said",
+     "che": "what",
+     "mikoni": "you do",
+     "goft": "he said",
+     "khodaa": "God",
+     "savaar-esh": "riding it",
+     "nabudam": "I wasn't",
+     "vagarna": "otherwise",
+     "shode": "become",
+     "budam": "I had (been)"
+    },
+    "literal": "The Mulla's donkey got lost. The Mulla began giving thanks. They said: 'Why are you giving thanks?' He said: 'Thank God I wasn't riding it, or I'd be lost too!'",
+    "meaning": "The Mulla's upside-down logic finds a bright side in any mishap.",
+    "culture": "Mulla Nasreddin stories are told from Turkey to Central Asia, and Iranian children grow up on them; his donkey is his constant companion and the cause of half his troubles."
    }
   }
  }
